@@ -372,6 +372,46 @@ input[type="text"], textarea, select {
   border: 1px solid var(--line);
 }
 
+[hidden] { display: none !important; }
+.unit-list { display: grid; gap: 10px; }
+.unit-link {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 12px 14px;
+}
+.unit-link:hover { border-color: var(--green); }
+.unit-link b { display: block; }
+.gap {
+  display: inline-block;
+  min-width: 140px;
+  max-width: 100%;
+  margin: 0 4px;
+  padding: 4px 8px;
+  border-radius: 8px;
+  border: 1px solid #b7d8c9;
+  background: #f4fbf7;
+}
+.gap.ok { border-color: #1f8a5b; background: #e7f8ef; }
+.gap.no { border-color: #d27b7b; background: #fdecec; }
+.bank { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0; }
+.bank span {
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 4px 8px;
+  font-size: 13px;
+}
+.qa { margin: 12px 0; }
+.qa label { display: block; font-weight: 700; margin-bottom: 6px; }
+.pager { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0; }
+.schule-text { white-space: pre-wrap; }
+#unit-view .scorebox { position: static; margin-top: 12px; }
+#page-map { margin-bottom: 12px; }
+
 @media (max-width: 760px) {
   .grid, .points, .player-layout, .vocab-grid, .ad-grid { grid-template-columns: 1fr; }
   .topbar .wrap { align-items: flex-start; padding: 10px 0; flex-direction: column; }

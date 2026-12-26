@@ -1,4 +1,11 @@
 _extract_lesen.txt
+_extract_full.txt
 _playlist.html
+data/schule_pages.json
+data/schule_extracted.json
+data/_need_b.txt
+data/_need_c.txt
+data/_tr_mine_*.json
+data/_units_b_texts.txt
 .DS_Store
 Thumbs.db

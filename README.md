@@ -33,6 +33,7 @@ http://localhost:8080
 - `hoeren.html` Ablauf, Fallen, ein Player für 24 Übungstests
 - `schreiben.html` 4 Leitpunkte, informell und halbformell
 - `wortschatz.html` Wörter mit Bedeutung und Beispiel
-- `pdfs/` dieselben Inhalte zum Drucken
+- `schule.html` alle 56 Seiten aus dem Schulheft Oxford / El Kari, interaktiv
+- `pdfs/` dieselben Inhalte zum Drucken, plus das Original-Schul-PDF
 
 Hörtexte: Playlist von Orhan Yigit. Dieses Projekt ist inoffizielle Übung, kein telc-Material.

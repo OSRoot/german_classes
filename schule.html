@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Schule · Oxford Lesen B1</title>
+  <link rel="stylesheet" href="css/app.css?v=2">
+</head>
+<body data-page="schule">
+  <main class="wrap wrap-wide">
+    <section class="hero" id="school-hero">
+      <div class="kicker">Schulheft Oxford · El Kari Mohamed · 56 Seiten</div>
+      <h1>Alle Texte, Lücken und Fragen aus dem Schul-PDF</h1>
+      <div id="intro"></div>
+      <p>
+        <a class="btn" href="pdfs/schule-lesen.pdf" download>Original-PDF</a>
+      </p>
+    </section>
+    <section class="card" id="unit-catalog">
+      <h2>Alle 56 Seiten</h2>
+      <div class="bank" id="page-map"></div>
+      <input class="search" id="unit-search" type="text" placeholder="Suche: Petra, EU, Sport, WG...">
+      <div class="toolbar" id="unit-filters"></div>
+      <p class="muted" id="unit-count"></p>
+      <div class="unit-list" id="unit-list"></div>
+    </section>
+    <section class="card section" id="unit-view" hidden></section>
+  </main>
+  <script src="js/ui.js?v=2"></script>
+  <script src="js/schule-data.js?v=2"></script>
+  <script src="js/schule.js?v=3"></script>
+</body>
+</html>
