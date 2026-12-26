@@ -19,6 +19,7 @@
       ["bausteine.html", "Bausteine", "bausteine"],
       ["hoeren.html", "Hören", "hoeren"],
       ["schreiben.html", "Schreiben", "schreiben"],
+      ["email.html", "E-Mail", "email"],
       ["schule.html", "Schule", "schule"],
       ["wortschatz.html", "Wörter", "wortschatz"],
       ["pdfs.html", "PDFs", "pdfs"]

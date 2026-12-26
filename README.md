@@ -32,6 +32,7 @@ http://localhost:8080
 - `bausteine.html` Grammatik und Wortschatzlücken
 - `hoeren.html` Ablauf, Fallen, ein Player für 24 Übungstests
 - `schreiben.html` 4 Leitpunkte, informell und halbformell
+- `email.html` E-Mail Schritt für Schritt: Aufbau, du/Sie, Sätze, Wörter, Übungen
 - `wortschatz.html` Wörter mit Bedeutung und Beispiel
 - `schule.html` alle 56 Seiten aus dem Schulheft Oxford / El Kari, interaktiv
 - `pdfs/` dieselben Inhalte zum Drucken, plus das Original-Schul-PDF

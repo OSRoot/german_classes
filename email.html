@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>E-Mail üben · TELC B1</title>
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body data-page="email">
+  <main class="wrap wrap-wide">
+    <section class="hero">
+      <div class="kicker">Schreiben · E-Mail Schritt für Schritt</div>
+      <h1>Eine E-Mail hat immer denselben Aufbau</h1>
+      <div id="email-intro"></div>
+      <div id="email-simple"></div>
+      <p>
+        <a class="btn" href="#ueben">Direkt üben</a>
+        <a class="btn secondary" href="schreiben.html">Prüfung Schreiben</a>
+      </p>
+    </section>
+
+    <nav class="toolbar" id="email-steps">
+      <a class="chip" href="#aufbau">1 Aufbau</a>
+      <a class="chip" href="#register">2 du oder Sie</a>
+      <a class="chip" href="#saetze">3 Sätze</a>
+      <a class="chip" href="#woerter">4 Wörter</a>
+      <a class="chip" href="#ueben">5 Üben</a>
+    </nav>
+
+    <section class="card section" id="aufbau">
+      <h2>1. Die fünf Teile</h2>
+      <div class="toolbar" id="email-parts"></div>
+      <div id="part-detail"></div>
+    </section>
+
+    <section class="card section" id="register">
+      <h2>2. du oder Sie?</h2>
+      <div id="register-intro"></div>
+      <div id="register-quiz"></div>
+    </section>
+
+    <section class="card section" id="saetze">
+      <h2>3. Fertige Sätze</h2>
+      <div id="saetze-intro"></div>
+      <div id="phrase-list"></div>
+    </section>
+
+    <section class="card section" id="woerter">
+      <h2>4. Wörter für die E-Mail</h2>
+      <input class="search" id="email-word-search" type="text" placeholder="Suche: Anrede, Termin, weil...">
+      <p class="muted" id="email-word-count"></p>
+      <div class="vocab-grid" id="email-words"></div>
+    </section>
+
+    <section class="card section" id="ueben">
+      <h2>5. Eine E-Mail schreiben</h2>
+      <div class="toolbar" id="task-chips"></div>
+      <div id="task-info"></div>
+      <div id="ueben-intro"></div>
+      <div class="bank" id="phrase-insert"></div>
+      <div class="email-form">
+        <label>1. Anrede<textarea id="f-anrede" rows="2"></textarea></label>
+        <label>2. Einleitung<textarea id="f-einleitung" rows="3"></textarea></label>
+        <label>3. Leitpunkt 1<textarea id="f-p1" rows="3"></textarea></label>
+        <label>4. Leitpunkt 2<textarea id="f-p2" rows="3"></textarea></label>
+        <label>5. Leitpunkt 3<textarea id="f-p3" rows="3"></textarea></label>
+        <label>6. Leitpunkt 4<textarea id="f-p4" rows="3"></textarea></label>
+        <label>7. Bitte um Antwort<textarea id="f-schluss" rows="2"></textarea></label>
+        <label>8. Gruß und Name<textarea id="f-gruss" rows="2"></textarea></label>
+      </div>
+      <p>
+        <button class="btn" type="button" id="btn-check">E-Mail prüfen</button>
+        <button class="btn secondary" type="button" id="btn-model">Muster zeigen</button>
+        <button class="btn ghost" type="button" id="btn-clear">Neu anfangen</button>
+      </p>
+      <p class="muted" id="email-count">0 Wörter</p>
+      <div class="model" id="email-preview">Die E-Mail erscheint hier.</div>
+      <div id="email-check"></div>
+      <div id="email-model" hidden></div>
+    </section>
+  </main>
+  <script src="js/ui.js"></script>
+  <script src="js/email-data.js"></script>
+  <script src="js/email.js"></script>
+</body>
+</html>
