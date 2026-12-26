@@ -7,12 +7,11 @@
   <link rel="stylesheet" href="css/app.css">
 </head>
 <body data-page="hoeren">
-  <main class="wrap">
+  <main class="wrap wrap-wide">
     <section class="hero">
       <div class="kicker">Hörverstehen · 75 Punkte · ca. 30 Minuten</div>
-      <h1>Hören: 3 Teile, immer richtig oder falsch</h1>
+      <h1>Hören: 3 Teile, 20 Aufgaben, immer richtig oder falsch</h1>
       <div id="intro"></div>
-      <p><a class="btn" href="https://www.youtube.com/playlist?list=PLfFAuCcpV83pUqKXLq5A7ShIkw9gOkoP6" target="_blank" rel="noopener">Playlist öffnen</a></p>
     </section>
 
     <section class="card">
@@ -20,6 +19,13 @@
       <div id="h1"></div>
       <div id="h2"></div>
       <div id="h3"></div>
+      <div id="h4"></div>
+    </section>
+
+    <section class="card">
+      <h2>Ablauf wie in der Prüfung</h2>
+      <div id="ablauf"></div>
+      <div id="lesenzeit"></div>
     </section>
 
     <section class="card">
@@ -28,138 +34,185 @@
       <div id="f2"></div>
       <div id="f3"></div>
       <div id="f4"></div>
+      <div id="f5"></div>
       <div id="quiz-horen"></div>
     </section>
 
     <section class="section">
-      <h2>24 Hörtests mit Lösungen</h2>
+      <h2>Übungstests mit Lösungen</h2>
       <div id="pl"></div>
-      <div id="videos"></div>
+      <div class="player-layout">
+        <div class="playlist" id="playlist"></div>
+        <div>
+          <div class="player-stage" id="stage"></div>
+          <div class="player-meta card" id="player-meta"></div>
+        </div>
+      </div>
+      <p class="muted"><a href="https://www.youtube.com/playlist?list=PLfFAuCcpV83pUqKXLq5A7ShIkw9gOkoP6" target="_blank" rel="noopener">Original-Playlist auf YouTube</a></p>
     </section>
   </main>
   <script src="js/ui.js"></script>
   <script>
     fillTri("#intro",
-      "Zuerst hören wie in der Prüfung. Danach den deutschen Satz noch einmal mit Darija und Tmaziɣt lesen. Die Lösungen stehen am Ende jedes YouTube-Videos.",
-      "سمع اللول بحال فالامتحان. من بعد عاود قرا الجملة بالألمانية مع الدارجة وتمازيغت. الحلول كاينين داخل كل فيديو.",
-      "Smeḥses d amezwaru am deg imtiḥan. Ssyen ɣer tikkelt nniḍen tafyirt s Talmanit akked Ddarija d Tmaziɣt. Tiririt tella deg kra n video."
+      "Hören hat 20 Aufgaben und 75 Punkte. Jede Aufgabe ist richtig oder falsch. Auf dem Antwortbogen steht plus für richtig und minus für falsch. Das Band läuft ohne Pause.",
+      "الاستماع فيه 20 سؤالا و75 نقطة. كل سؤال صحيح أو خطأ. في ورقة الأجوبة زائد للصحيح وناقص للخطأ. التسجيل يمر بلا توقف.",
+      "Hören ɣur-s 20 n iseqsiyen d 75 n tneqqiḍin. Kra n useqsi ṣṣaḥ neɣ lexḍa. Deg tferkit n tiririt plus i ṣṣaḥ, minus i lexḍa. Asekles itteddu bla abedd."
     );
     fillTri("#h1",
-      "Teil 1: 5 kurze Texte, nur einmal hören. Aufgaben 41–45. Je 5 Punkte.",
-      "الجزء 1: 5 نصوص قصيرة، مرة وحدة. الأسئلة 41–45. كل وحدة 5 نقط.",
-      "Teil 1: 5 n yeḍrisen imecṭaḥ, yiwet n tikkelt. Iseqsiyen 41–45. 5 n tneqqiḍin i yal yiwen."
+      "Teil 1: 5 kurze Texte, Aufgaben 41–45, nur einmal hören. Je 5 Punkte. Ziel: die Hauptidee.",
+      "الجزء 1: 5 نصوص قصيرة، الأسئلة 41–45، الاستماع مرة واحدة. كل سؤال 5 نقط. الهدف: الفكرة الرئيسية.",
+      "Teil 1: 5 n yeḍrisen imecṭaḥ, iseqsiyen 41–45, asmeḥses kan yiwet n tikkelt. 5 n tneqqiḍin i yal yiwen. Iswan: tikti tagejdant."
     );
     fillTri("#h2",
-      "Teil 2: ein längeres Gespräch, zweimal hören. Aufgaben 46–55. Je 2,5 Punkte.",
-      "الجزء 2: حوار طويل، جوج مرات. الأسئلة 46–55. كل وحدة 2.5 نقطة.",
-      "Teil 2: yiwet n tdiwennit ɣezzifen, snat n tikal. Iseqsiyen 46–55. 2.5 n tneqqiḍin."
+      "Teil 2: ein längeres Gespräch, Aufgaben 46–55, zweimal hören. Je 2,5 Punkte. Ziel: Details.",
+      "الجزء 2: حوار أطول، الأسئلة 46–55، الاستماع مرتين. كل سؤال 2.5 نقطة. الهدف: التفاصيل.",
+      "Teil 2: tadiwennit ɣezzifen, iseqsiyen 46–55, asmeḥses snat n tikal. 2.5 n tneqqiḍin. Iswan: tilɣa."
     );
     fillTri("#h3",
-      "Teil 3: 5 Durchsagen, zweimal hören. Aufgaben 56–60. Zahlen, Uhrzeiten und Orte sind wichtig.",
-      "الجزء 3: 5 إعلانات، جوج مرات. الأسئلة 56–60. الأرقام والوقت والبلاصة مهمين.",
-      "Teil 3: 5 n yilan, snat n tikal. Iseqsiyen 56–60. Uṭṭunen, lweqt, d wadeg muhimen."
+      "Teil 3: 5 Durchsagen, Aufgaben 56–60, zweimal hören. Je 5 Punkte. Zahlen, Uhrzeiten, Orte und Änderungen sind wichtig.",
+      "الجزء 3: 5 إعلانات، الأسئلة 56–60، الاستماع مرتين. كل سؤال 5 نقط. الأرقام والأوقات والأماكن والتغييرات مهمة.",
+      "Teil 3: 5 n yilan s ssut, iseqsiyen 56–60, asmeḥses snat n tikal. 5 n tneqqiḍin. Uṭṭunen, lweqt, imukan d ibeddilen muhimen."
+    );
+    fillTri("#h4",
+      "Vor jedem Teil gibt es kurze Zeit zum Lesen der Aufgaben. Danach beginnt der Hörtext. Während des Hörens die Lösung sofort markieren.",
+      "قبل كل جزء وقت قصير لقراءة الأسئلة. بعدها يبدأ النص المسموع. أثناء الاستماع توضع العلامة فورا.",
+      "Send kra n uḥric lweqt ameẓyan i tɣuri n iseqsiyen. Ssyen ad ibdu uḍris. Deg usmeḥses acreḍ n tifrat imiren."
+    );
+    fillTri("#ablauf",
+      "Reihenfolge: Aufgaben lesen, hören, plus oder minus markieren, erst danach die Lösung prüfen. In der echten Prüfung gibt es die Lösung nicht während des Hörens.",
+      "الترتيب: قراءة الأسئلة، الاستماع، وضع زائد أو ناقص، وبعد ذلك فقط مراجعة الحل. في الامتحان الحقيقي لا يظهر الحل أثناء الاستماع.",
+      "Asettef: taɣuri n iseqsiyen, asmeḥses, acreḍ n plus neɣ minus, ssyen kan asenqed n tifrat. Deg imtiḥan n tidet tifrat ur tettban deg usmeḥses."
+    );
+    fillTri("#lesenzeit",
+      "Die Sätze in den Aufgaben sind oft kürzer als der Hörtext. Ein gleiches Wort im Satz und im Audio bedeutet nicht automatisch richtig.",
+      "جمل الأسئلة غالبا أقصر من النص المسموع. نفس الكلمة في السؤال وفي الصوت لا تعني تلقائيا أن الجواب صحيح.",
+      "Tifyar n iseqsiyen aṭas n tikkal d tiwezzlanin ɣef uḍris. Yiwen wawal deg useqsi d deg ssut ur d ṣṣaḥ srid."
     );
     fillTri("#f1",
       "nicht, kein, nie, niemand machen den Satz negativ. Ein kleines Wort kann richtig zu falsch machen.",
-      "nicht، kein، nie، niemand كيقلبو الجملة للنفي. كلمة صغيرة تقدر تبدل صحيح لخطأ.",
-      "nicht, kein, nie, niemand ttarrant tafyirt d tibawt. Awal amecṭuḥ izmer ad ibeddel richtig ɣer falsch."
+      "nicht وkein وnie وniemand تقلب الجملة إلى النفي. كلمة صغيرة يمكن أن تحول الصحيح إلى خطأ.",
+      "nicht, kein, nie, niemand ttarrant tafyirt d tibawt. Awal amecṭuḥ izmer ad ibeddel ṣṣaḥ ɣer lexḍa."
     );
     fillTri("#f2",
-      "schon, erst, noch, früher, jetzt ändern die Zeit. Auf die echte Zeit hören.",
-      "schon، erst، noch، früher، jetzt كيبدلو الوقت. سمع الوقت الحقيقي.",
-      "schon, erst, noch, früher, jetzt ttbeddilen lweqt. Smeḥses i lweqt n tidet."
+      "schon, erst, noch, früher, jetzt ändern die Zeit. Die echte Uhrzeit im Audio zählt.",
+      "schon وerst وnoch وfrüher وjetzt تغير الوقت. الوقت الحقيقي في الصوت هو المعتمد.",
+      "schon, erst, noch, früher, jetzt ttbeddilen lweqt. Lweqt n tidet deg ssut i iḥesben."
     );
     fillTri("#f3",
-      "Wenn der Hörtext vielleicht oder ich glaube sagt, ist der Aufgabensatz oft zu sicher. Dann ist die Lösung falsch.",
-      "إلا الصوت قال vielleicht ولا ich glaube، جملة السؤال غالبا متأكدة بزاف. إذن خطأ.",
-      "Ma yella ssut yenna vielleicht neɣ ich glaube, tafyirt n useqsi tella d tmettant aṭas. Dɣa falsch."
+      "Wenn der Hörtext vielleicht oder ich glaube sagt, ist der Aufgabensatz oft zu sicher. Dann ist die Lösung meist falsch.",
+      "إذا قال الصوت vielleicht أو ich glaube، فجملة السؤال غالبا واثقة أكثر من اللازم. إذن الحل غالبا خطأ.",
+      "Ma yella ssut yenna vielleicht neɣ ich glaube, tafyirt n useqsi tella d tmettant aṭas. Dɣa tifrat s umata d lexḍa."
     );
     fillTri("#f4",
-      "Dasselbe Wort kann vorkommen, aber die Bedeutung ist anders. Beispiel: Man hört Auto, aber die Person fährt Bus.",
-      "نفس الكلمة تقدر تبان، ولكن المعنى مختلف. مثال: كيهضرو على الطوموبيل، ولكن الشخص كيركب الطوبيس.",
-      "Yiwen wawal izmer ad iban, maca lmeɛna texḍa. Amedya: ttmeslayen ɣef ṭṭumubil, maca netta yuli abus."
+      "Dasselbe Wort kann vorkommen, aber die Bedeutung ist anders. Beispiel: Im Audio fällt das Wort Auto, die Person fährt aber Bus.",
+      "نفس الكلمة قد تظهر، لكن المعنى مختلف. مثال: في الصوت كلمة سيارة، لكن الشخص يركب الحافلة.",
+      "Yiwen wawal izmer ad iban, maca lmeɛna texḍa. Amedya: deg ssut awal ṭṭumubil, maca bnadem yuli abus."
+    );
+    fillTri("#f5",
+      "nicht ... sondern, zuerst ... dann, statt, nur und außer ändern die Information. Die zweite Angabe ist oft die richtige.",
+      "nicht ... sondern وzuerst ... dann وstatt وnur وaußer تغير المعلومة. المعلومة الثانية غالبا هي الصحيحة.",
+      "nicht ... sondern, zuerst ... dann, statt, nur d außer ttbeddilen talɣut. Talɣut tis snat s umata d tin n ṣṣaḥ."
     );
     fillTri("#pl",
-      "In dieser Reihenfolge arbeiten: Aufgaben lesen, hören, Antworten markieren, dann die Lösung ansehen. Mit Video 1 beginnen.",
-      "خدم بهاد الترتيب: قرا الأسئلة، سمع، علّم الأجوبة، من بعد شوف الحل. بدا بالفيديو 1.",
-      "Xdem s usettef-agi: ɣer iseqsiyen, smeḥses, creḍ tiririt, ssyen wali tifrat. Bdu s video 1."
+      "Ein Player für alle 24 Tests. Zuerst den Test wie in der Prüfung hören, plus oder minus notieren, danach die Lösung am Ende des Videos prüfen. Mit Test 1 beginnen.",
+      "مشغل واحد لكل الاختبارات الـ 24. أولا الاستماع كما في الامتحان، تسجيل زائد أو ناقص، ثم مراجعة الحل في آخر الفيديو. البداية بالاختبار 1.",
+      "Yiwen n umaɣras i 24 n yikayaden. Amezwaru asmeḥses am deg imtiḥan, tira n plus neɣ minus, ssyen asenqed n tifrat ɣer taggara n video. Tazwara s ukayad 1."
     );
 
     mountQuiz("#quiz-horen", [
       {
         de: "Audio: Ich fahre jeden Tag mit dem Auto. Bus? Darüber habe ich noch nie nachgedacht. Aufgabe: Die Person fährt oft mit dem Bus.",
-        da: "الصوت: كنسوق الطوموبيل كل نهار. الطوبيس؟ عمري فكرت فيه. السؤال: الشخص كيركب الطوبيس بزاف.",
-        tf: "Ssut: Ttṣewwaqeɣ ṭṭumubil ku ass. Abus? Ur ǧǧin xemmmeɣ fell-as. Aseqsi: bnadem yuli abus aṭas.",
+        da: "الصوت: الركوب كل يوم بالسيارة. الحافلة؟ لم يسبق التفكير فيها. السؤال: الشخص يركب الحافلة كثيرا.",
+        tf: "Ssut: Tikkin ku ass s ṭṭumubil. Abus? Ur ǧǧin axemmem fell-as. Aseqsi: bnadem yuli abus aṭas.",
         choices: [
-          { de: "richtig", da: "صحيح", tf: "richtig / ṣṣaḥ" },
-          { de: "falsch", da: "خطأ", tf: "falsch / lexḍa" }
+          { de: "richtig", da: "صحيح", tf: "ṣṣaḥ" },
+          { de: "falsch", da: "خطأ", tf: "lexḍa" }
         ],
         answer: 1,
         whyDe: "Die Person fährt Auto und denkt nicht an den Bus. Die Aufgabe ist falsch.",
-        whyDa: "الشخص كيسوق الطوموبيل وما كيفكرش فالطوبيس. السؤال خطأ.",
-        whyTf: "Bnadem iṣewwaq ṭṭumubil, ur ixemmem ɣef ubus. Aseqsi d lexḍa."
+        whyDa: "الشخص يركب السيارة ولا يفكر في الحافلة. السؤال خطأ.",
+        whyTf: "Bnadem yuli ṭṭumubil, ur ixemmem ɣef ubus. Aseqsi d lexḍa."
       },
       {
         de: "Audio: Die Lieferung kommt nicht am Dienstag, sondern am Mittwoch. Aufgabe: Die Lieferung kommt am Dienstag.",
-        da: "الصوت: التوصيل ماشي الثلاثاء، راه الأربعاء. السؤال: التوصيل نهار الثلاثاء.",
+        da: "الصوت: التوصيل ليس يوم الثلاثاء، بل يوم الأربعاء. السؤال: التوصيل يوم الثلاثاء.",
         tf: "Ssut: Asiweḍ ur d-yettili tlata, maca larbɛa. Aseqsi: asiweḍ ass n tlata.",
         choices: [
-          { de: "richtig", da: "صحيح", tf: "richtig / ṣṣaḥ" },
-          { de: "falsch", da: "خطأ", tf: "falsch / lexḍa" }
+          { de: "richtig", da: "صحيح", tf: "ṣṣaḥ" },
+          { de: "falsch", da: "خطأ", tf: "lexḍa" }
         ],
         answer: 1,
         whyDe: "Nicht am Dienstag, sondern am Mittwoch. Deshalb falsch.",
-        whyDa: "ماشي الثلاثاء، الأربعاء. إذن خطأ.",
+        whyDa: "ليس الثلاثاء، بل الأربعاء. إذن خطأ.",
         whyTf: "Ur yelli tlata, maca larbɛa. Dɣa lexḍa."
       },
       {
-        de: "Audio: Der Film beginnt um 20 Uhr. Kommen Sie 15 Minuten früher. Aufgabe: Man soll um 19.45 Uhr da sein.",
-        da: "الصوت: الفيلم كيبدا مع 20:00. جي 15 دقيقة قبل. السؤال: خاص تكون مع 19:45.",
-        tf: "Ssut: Film ad ibdu ɣef 20:00. As-d 15 n dqayeq send. Aseqsi: ittxessa ad tiliḍ ɣef 19:45.",
+        de: "Audio: Der Film beginnt um 20 Uhr. Bitte 15 Minuten früher kommen. Aufgabe: Man soll um 19.45 Uhr da sein.",
+        da: "الصوت: الفيلم يبدأ الساعة 20. الحضور قبل ذلك بـ 15 دقيقة. السؤال: الموعد الساعة 19.45.",
+        tf: "Ssut: Film ad ibdu ɣef 20. Tawada 15 n dqayeq send. Aseqsi: lweqt 19.45.",
         choices: [
-          { de: "richtig", da: "صحيح", tf: "richtig / ṣṣaḥ" },
-          { de: "falsch", da: "خطأ", tf: "falsch / lexḍa" }
+          { de: "richtig", da: "صحيح", tf: "ṣṣaḥ" },
+          { de: "falsch", da: "خطأ", tf: "lexḍa" }
         ],
         answer: 0,
         whyDe: "20 Uhr minus 15 Minuten ist 19.45 Uhr. Richtig.",
-        whyDa: "20:00 ناقص 15 دقيقة هي 19:45. صحيح.",
-        whyTf: "20:00 minus 15 n dqayeq d 19:45. Ṣṣaḥ."
+        whyDa: "20 ناقص 15 دقيقة هي 19.45. صحيح.",
+        whyTf: "20 minus 15 n dqayeq d 19.45. Ṣṣaḥ."
+      },
+      {
+        de: "Audio: Der Kurs beginnt nicht um 18 Uhr, sondern erst um 18.30 Uhr. Aufgabe: Der Kurs beginnt um 18 Uhr.",
+        da: "الصوت: الكور لا يبدأ الساعة 18، بل الساعة 18.30. السؤال: الكور يبدأ الساعة 18.",
+        tf: "Ssut: Aɣerbaz ur ibeddu ɣef 18, maca ɣef 18.30. Aseqsi: aɣerbaz ad ibdu ɣef 18.",
+        choices: [
+          { de: "richtig", da: "صحيح", tf: "ṣṣaḥ" },
+          { de: "falsch", da: "خطأ", tf: "lexḍa" }
+        ],
+        answer: 1,
+        whyDe: "erst um 18.30 Uhr. Die Aufgabe mit 18 Uhr ist falsch.",
+        whyDa: "فقط الساعة 18.30. السؤال بـ 18 خطأ.",
+        whyTf: "Ɛad ɣef 18.30. Aseqsi s 18 d lexḍa."
+      },
+      {
+        de: "Audio: Vielleicht fahren wir am Samstag an den See. Aufgabe: Der Ausflug an den See ist sicher.",
+        da: "الصوت: ربما الذهاب يوم السبت إلى البحيرة. السؤال: الخرجة إلى البحيرة مؤكدة.",
+        tf: "Ssut: Ahat tikkin ass n ssebt ɣer ugelmim. Aseqsi: uffuɣ ɣer ugelmim d umettan.",
+        choices: [
+          { de: "richtig", da: "صحيح", tf: "ṣṣaḥ" },
+          { de: "falsch", da: "خطأ", tf: "lexḍa" }
+        ],
+        answer: 1,
+        whyDe: "Vielleicht ist unsicher. Sicher ist zu stark. Falsch.",
+        whyDa: "ربما غير مؤكد. مؤكد أقوى من اللازم. خطأ.",
+        whyTf: "Ahat ur d umettan. Umettan iɛedda tilas. Lexḍa."
       }
     ], "hoeren");
 
-    const videos = [
-      ["rCg-T8dt2wQ", "1 · Arbeitsweg · Frau Reiter"],
-      ["YB6k0ibd3Bc", "2 · Computer im Alltag · Herr Bachinger"],
-      ["Q2Thzefyku8", "3 · Interview · Verein UKI"],
-      ["D-Sz2hyzqEs", "4 · Eltern und Familie · Frau Schäfer"],
-      ["0GpsswgsuPw", "5 · Eltern und Kinder · Spielpark"],
-      ["AXWrJfpfD3I", "6 · Eltern im Berufsleben · Computer"],
-      ["Dm8JKKbY_qM", "7 · Urlaub · Taxifahrer"],
-      ["Fhox5on_hYo", "8 · Radwege · Verein"],
-      ["M0e-erwQEDc", "9 · Kultur · Klassenfahrt"],
-      ["MPcvoti5yGc", "10 · Radwege · Herr Bachinger"],
-      ["V5KYcYCZ-XU", "11 · Online-Einkauf · Feuerwehr"],
-      ["iDS38XNAPwk", "12 · Handys · Filmbühne"],
-      ["r5waH1nQltw", "13 · Fremdsprachen · Lieferung"],
-      ["w3tlJRvRnMQ", "14 · Auto · Torgau · Schloss"],
-      ["xmgAVAKYHX0", "15 · Familie · Freizeitpark"],
-      ["yKBSOummUOo", "16 · Jennifer und Anne"],
-      ["ys3wEzxP4Ko", "17 · Eva"],
-      ["uiqvsn8U0qk", "18 · Moritz"],
-      ["AboFtVSsFQU", "19 · Andreas"],
-      ["wp6pwPGRSZ8", "20 · Caroline und Nora"],
-      ["LgL0isAVmpQ", "21 · Rita"],
-      ["NOqyXI70RMc", "22 · Laura"],
-      ["wwi5Et7zaOM", "23 · Nadia"],
-      ["_XyBeEyGZmo", "24 · Annika"]
-    ];
-    document.getElementById("videos").innerHTML = videos.map(function (v) {
-      return '<article class="video-card"><h3>' + v[1] + "</h3>" +
-        tri("Den Test hören, richtig oder falsch markieren, danach die Lösung am Ende des Videos prüfen.",
-            "شوف التمرين، علّم صحيح أو خطأ، من بعد راجع الحل فآخر الفيديو.",
-            "Wali aselmed, creḍ richtig neɣ falsch, ssyen senqed tifrat ɣer taggara n video.") +
-        '<iframe src="https://www.youtube.com/embed/' + v[0] + '" title="' + v[1] + '" allowfullscreen loading="lazy"></iframe></article>';
-    }).join("");
+    mountPlayer("#playlist", "#stage", [
+      { id: "rCg-T8dt2wQ", title: "Arbeitsweg · Frau Reiter" },
+      { id: "YB6k0ibd3Bc", title: "Computer im Alltag · Herr Bachinger" },
+      { id: "Q2Thzefyku8", title: "Interview · Verein UKI" },
+      { id: "D-Sz2hyzqEs", title: "Eltern und Familie · Frau Schäfer" },
+      { id: "0GpsswgsuPw", title: "Eltern und Kinder · Spielpark" },
+      { id: "AXWrJfpfD3I", title: "Eltern im Berufsleben · Computer" },
+      { id: "Dm8JKKbY_qM", title: "Urlaub · Taxifahrer" },
+      { id: "Fhox5on_hYo", title: "Radwege · Verein" },
+      { id: "M0e-erwQEDc", title: "Kultur · Klassenfahrt" },
+      { id: "MPcvoti5yGc", title: "Radwege · Herr Bachinger" },
+      { id: "V5KYcYCZ-XU", title: "Online-Einkauf · Feuerwehr" },
+      { id: "iDS38XNAPwk", title: "Handys · Filmbühne" },
+      { id: "r5waH1nQltw", title: "Fremdsprachen · Lieferung" },
+      { id: "w3tlJRvRnMQ", title: "Auto · Torgau · Schloss" },
+      { id: "xmgAVAKYHX0", title: "Familie · Freizeitpark" },
+      { id: "yKBSOummUOo", title: "Jennifer und Anne" },
+      { id: "ys3wEzxP4Ko", title: "Eva" },
+      { id: "uiqvsn8U0qk", title: "Moritz" },
+      { id: "AboFtVSsFQU", title: "Andreas" },
+      { id: "wp6pwPGRSZ8", title: "Caroline und Nora" },
+      { id: "LgL0isAVmpQ", title: "Rita" },
+      { id: "NOqyXI70RMc", title: "Laura" },
+      { id: "wwi5Et7zaOM", title: "Nadia" },
+      { id: "_XyBeEyGZmo", title: "Annika" }
+    ]);
   </script>
 </body>
 </html>

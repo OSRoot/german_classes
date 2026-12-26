@@ -1,0 +1,50 @@
+die Prüfung|الامتحان|imtiḥan|Die Prüfung beginnt um 9 Uhr.|الامتحان كيبدا مع 9.|Imtiḥan ad ibdu ɣef 9.|pruefung
+bestehen|النجاح|ernu / ɛeddi|Zum Bestehen braucht man 135 Punkte.|للنجاح المطلوب 135 نقطة.|I umerni ittxessa 135 n tneqqiḍin.|pruefung
+durchfallen|الرسوب|ɣli / ur ɛeddi|Unter 135 Punkten ist die Prüfung nicht bestanden.|تحت 135 النقطة الامتحان غير ناجح.|Ddaw 135 n tneqqiḍin imtiḥan ur iɛedda.|pruefung
+die Aufgabe|السؤال / المهمة|aseqsi|Zuerst die Aufgabe lesen, dann hören.|قراءة السؤال أولا، ثم الاستماع.|Amezwaru taɣuri n useqsi, ssyen asmeḥses.|pruefung
+die Lösung|الحل|tifrat|Die Lösung steht am Ende des Videos.|الحل موجود في آخر الفيديو.|Tifrat tella ɣer taggara n video.|pruefung
+richtig|صحيح|ṣṣaḥ|Die Aussage ist richtig.|الجملة صحيحة.|Tafyirt d ṣṣaḥ.|pruefung
+falsch|خطأ|lexḍa|Die Aussage ist falsch.|الجملة خطأ.|Tafyirt d lexḍa.|pruefung
+der Punkt|النقطة|taneqqiṭ|Lesen bringt 75 Punkte.|القراءة فيها 75 نقطة.|Lesen tesɛa 75 n tneqqiḍin.|pruefung
+die Zeit|الوقت|lweqt|Lesen und Bausteine dauern zusammen 90 Minuten.|القراءة والقواعد معا 90 دقيقة.|Lesen d Bausteine jmiɛ 90 n dqayeq.|pruefung
+die Pause|الاستراحة|astirahat|In der schriftlichen Prüfung gibt es keine Pause.|في الامتحان الكتابي لا توجد استراحة.|Deg imtiḥan n tira ur tella astirahat.|pruefung
+der Antwortbogen|ورقة الأجوبة|taferkit n tiririt|Alle Antworten kommen auf den Antwortbogen.|كل الأجوبة توضع في ورقة الأجوبة.|Akk tiriritin ttruḥent ɣer tferkit n tiririt.|pruefung
+das Aufgabenheft|كراسة الأسئلة|adlis n iseqsiyen|Im Aufgabenheft stehen die Texte und Fragen.|في كراسة الأسئلة النصوص والأسئلة.|Deg udlis n iseqsiyen llan yeḍrisen d iseqsiyen.|pruefung
+das Wörterbuch|القاموس|amawal|Ein Wörterbuch ist in der Prüfung nicht erlaubt.|القاموس ممنوع في الامتحان.|Amawal ur ittwassirig deg imtiḥan.|pruefung
+das Hilfsmittel|وسيلة مساعدة|allal|Handys und Wörterbücher gelten als Hilfsmittel.|الهاتف والقاموس من الوسائل الممنوعة.|Tilifun d umawal d allalen ur nesriḥ.|pruefung
+die Aufsicht|المراقب|amḍaf n imtiḥan|Die Aufsicht sammelt die Antwortbögen ein.|المراقب يجمع أوراق الأجوبة.|Amḍaf n imtiḥan ijmeɛ tiferkitin n tiririt.|pruefung
+markieren|يضع علامة|creḍ|Die Lösung auf dem Antwortbogen markieren.|وضع علامة الحل في ورقة الأجوبة.|Acreḍ n tifrat deg tferkit n tiririt.|pruefung
+die Aussage|الجملة / العبارة|tafyirt|Jede Aussage ist richtig oder falsch.|كل عبارة إما صحيحة أو خطأ.|Kra n tefyirt d ṣṣaḥ neɣ d lexḍa.|pruefung
+die schriftliche Prüfung|الامتحان الكتابي|imtiḥan n tira|Die schriftliche Prüfung hat 225 Punkte.|الامتحان الكتابي فيه 225 نقطة.|Imtiḥan n tira ɣur-s 225 n tneqqiḍin.|pruefung
+die mündliche Prüfung|الامتحان الشفوي|imtiḥan n umeslay|Die mündliche Prüfung heißt Sprechen.|الامتحان الشفوي اسمه Sprechen.|Imtiḥan n umeslay isem-is Sprechen.|pruefung
+der Ergebnisbogen|ورقة النتيجة|taferkit n nnatija|Den Ergebnisbogen von Sprechen mitbringen.|إحضار ورقة نتيجة الشفوي.|Awi n tferkit n nnatija n Sprechen.|pruefung
+gültig|ساري المفعول|iṣeḥḥan|Das Ergebnis von Sprechen gilt meist 12 Monate.|نتيجة الشفوي تبقى سارية غالبا 12 شهرا.|Natija n Sprechen tettɣima 12 n wayyuren.|pruefung
+der Subtest|جزء الامتحان|aḥric n imtiḥan|Lesen ist ein Subtest der schriftlichen Prüfung.|القراءة جزء من الامتحان الكتابي.|Lesen d aḥric n imtiḥan n tira.|pruefung
+die Punktzahl|مجموع النقط|aseṭṭa n tneqqiḍin|Ab 135 Punkten ist die schriftliche Prüfung bestanden.|من 135 نقطة الامتحان الكتابي ناجح.|Seg 135 n tneqqiḍin imtiḥan n tira iɛedda.|pruefung
+zuordnen|يربط / يطابق|semyetti|In Teil 1 ordnet man Überschriften zu.|في الجزء 1 تتم مطابقة العناوين.|Deg Teil 1 asemyetti n yizenwalen.|pruefung
+Multiple Choice|اختيار من متعدد|afran gar tiriritin|Lesen Teil 2 hat Multiple-Choice-Aufgaben.|الجزء 2 من القراءة اختيار من متعدد.|Lesen Teil 2 ɣur-s afran gar tiriritin.|pruefung
+die Überschrift|العنوان|azenwel|Die Überschrift zeigt das Thema.|العنوان يبيّن الموضوع.|Azenwel isskan asentel.|lesen
+der Text|النص|aḍris|Der Text ist kurz und klar.|النص قصير وواضح.|Aḍris d ameẓyan, d ameɛqul.|lesen
+die Anzeige|الإعلان|ilan|Diese Anzeige passt zu Situation 3.|هذا الإعلان يناسب الحالة 3.|Ilan-agi imṣaḍa i tɣimit 3.|lesen
+die Situation|الحالة|taɣimit|Zu jeder Situation gehört eine Anzeige oder X.|لكل حالة إعلان أو X.|I kra n tɣimit illa yilan neɣ X.|lesen
+die Hauptidee|الفكرة الرئيسية|tikti tagejdant|Teil 1 fragt nach der Hauptidee.|الجزء 1 يسأل عن الفكرة الرئيسية.|Teil 1 isseqsa ɣef tiktit tagejdant.|lesen
+das Detail|التفصيل|tilɣa|Teil 2 fragt nach Details im Text.|الجزء 2 يسأل عن تفاصيل النص.|Teil 2 isseqsa ɣef tilɣa deg uḍris.|lesen
+passen|يناسب|mṣaḍa|Welche Überschrift passt zu Text A?|أي عنوان يناسب النص A؟|Anwa azenwel i imṣaḍan i uḍris A?|lesen
+übrig bleiben|يبقى|qqim|Fünf Überschriften bleiben übrig.|خمسة عناوين تبقى دون استعمال.|Semmus n yizenwalen ad qqimen.|lesen
+der Absatz|الفقرة|taseqqart|Die Antwort steht im zweiten Absatz.|الجواب في الفقرة الثانية.|Tiririt tella deg tseqqart tis snat.|lesen
+die Meinung|الرأي|rray|Im Text steht eine persönliche Meinung.|في النص رأي شخصي.|Deg uḍris tella rray n yiwen.|lesen
+der Vorteil|الميزة|lfayda|Ein Vorteil von Homeoffice ist die Zeitersparnis.|ميزة العمل من البيت توفير الوقت.|Lfayda n lxedmet deg uxxam d usekcem n lweqt.|lesen
+der Nachteil|العيب|lxssa|Ein Nachteil ist der fehlende Kontakt.|عيب هو غياب التواصل.|Lxssa d nnuqṣan n unermis.|lesen
+global verstehen|يفهم الفكرة العامة|fhem s umata|Teil 1 prüft globales Verstehen.|الجزء 1 يختبر الفهم العام.|Teil 1 ittziri lfahm s umata.|lesen
+selektiv verstehen|يفهم المعلومة المطلوبة|fhem min ittwaxsen|Teil 3 ist selektives Verstehen.|الجزء 3 فهم انتقائي للمعلومة.|Teil 3 d lfahm n wayen ittwaxsen.|lesen
+die Zeitschrift|المجلة|taɣamsa n ussan|Der Text stammt aus einer Zeitschrift.|النص مأخوذ من مجلة.|Aḍris yusa-d seg tɣamsa n ussan.|lesen
+der Leserbrief|رسالة قارئ|tabrat n umɣer|In Teil 2 steht oft ein Leserbrief.|في الجزء 2 غالبا رسالة قارئ.|Deg Teil 2 aṭas n tikkal tella tebrat n umɣer.|lesen
+der Artikel|المقال|amagrad|Der Artikel handelt vom Wohnen in der Stadt.|المقال عن السكن في المدينة.|Amagrad ɣef tnezduɣt deg temdint.|lesen
+das Thema|الموضوع|asentel|Das Thema des Textes ist Freizeit.|موضوع النص هو وقت الفراغ.|Asentel n uḍris d lweqt n urami.|lesen
+die Information|المعلومة|talɣut|Welche Information steht im Text?|أي معلومة موجودة في النص؟|Anta talɣut i yellan deg uḍris?|lesen
+erwähnen|يذكر|ader|Der Text erwähnt den Preis nicht.|النص لا يذكر الثمن.|Aḍris ur d-yudir ssuma.|lesen
+vergleichen|يقارن|semyif|Zwei Meinungen im Text vergleichen.|مقارنة رأيين في النص.|Asemyif n snat n rrayat deg uḍris.|lesen
+die Überschrift zuordnen|يطابق العنوان|semyetti azenwel|Zu jedem Text eine Überschrift zuordnen.|مطابقة عنوان لكل نص.|Asemyetti n uzenwel i kra n uḍris.|lesen
+X wählen|يختار X|fren X|Wenn keine Anzeige passt, wählt man X.|إذا لم يناسب أي إعلان، الاختيار X.|Ma yella ulac ilan i imṣaḍan, afran n X.|lesen
+überfliegen|يمسح النص بسرعة|ẓer s tazzla|Die Anzeigen zuerst überfliegen.|مسح الإعلانات بسرعة أولا.|Aẓer n yilan s tazzla d amezwaru.|lesen
+genau lesen|يقرأ بدقة|ɣer s telqayt|Die passende Anzeige genau lesen.|قراءة الإعلان المناسب بدقة.|Taɣuri n yilan i imṣaḍan s telqayt.|lesen

@@ -9,148 +9,250 @@
 <body data-page="lesen">
   <main class="wrap">
     <section class="hero">
-      <div class="kicker">Leseverstehen · 75 Punkte</div>
-      <h1>Lesen: 3 Teile, 90 Minuten zusammen mit Bausteinen</h1>
+      <div class="kicker">Leseverstehen · 75 Punkte · mit Bausteinen 90 Minuten</div>
+      <h1>Lesen: 3 Teile, 20 Aufgaben</h1>
       <div id="intro"></div>
     </section>
 
     <section class="card">
-      <h2>Teil 1 · Überschriften</h2>
+      <h2>Teil 1 · Globalverstehen · 25 Punkte</h2>
       <div id="t1"></div>
       <p><b>Texte</b></p>
-      <div class="model">A) Immer mehr Menschen kaufen Lebensmittel online. Der Supermarkt liefert bis an die Wohnungstür.
-B) Viele Jugendliche kochen nicht mehr. Sie essen Fast Food oder bestellen Pizza.
-C) In unserer Stadt gibt es jetzt einen Markt nur mit Obst und Gemüse aus der Region.
-D) Wer wenig Zeit hat, kann fertige Salate im Kühlregal kaufen. Das ist teuer, aber schnell.
-E) Ein Kochkurs am Abend hilft Berufstätigen, wieder selbst zu kochen.</div>
-      <p>Welche Überschrift passt? Fünf Überschriften bleiben übrig.</p>
-      <div class="model">1 Essen ohne Stress
-2 Regionale Produkte auf dem Markt
-3 Jugendliche und Fast Food
-4 Online-Einkauf von Lebensmitteln
-5 Wieder kochen lernen
-6 Billige Restaurants in der Stadt
-7 Sport und gesundes Essen
-8 Urlaub auf dem Bauernhof
-9 Kinder und Süßigkeiten
-10 Neue Cafés im Zentrum</div>
-      <div id="t1-ans"></div>
+      <div class="model">A) Immer mehr Menschen kaufen Lebensmittel online. Der Supermarkt liefert die Tüten bis an die Wohnungstür. Viele sparen so Zeit nach der Arbeit.
+
+B) Viele Jugendliche kochen selten. Sie essen Fast Food oder bestellen Pizza. Frisches Gemüse kommt selten auf den Tisch.
+
+C) In unserer Stadt gibt es jetzt einen Markt nur mit Obst und Gemüse aus der Region. Die Ware ist frisch, und die Wege sind kurz.
+
+D) Wer wenig Zeit hat, kauft fertige Salate im Kühlregal. Das ist teurer als selbst kochen, aber sehr schnell.
+
+E) Ein Kochkurs am Abend hilft Berufstätigen, wieder selbst zu kochen. Nach vier Wochen kennen viele einfache, gesunde Gerichte.</div>
+      <div id="t1-tr"></div>
+      <p><b>Überschriften a–j</b></p>
+      <div class="model">a Essen ohne Stress nach der Arbeit
+b Regionale Produkte auf dem Markt
+c Jugendliche und Fast Food
+d Online-Einkauf von Lebensmitteln
+e Wieder kochen lernen
+f Billige Restaurants in der Stadt
+g Sport und gesundes Essen
+h Urlaub auf dem Bauernhof
+i Kinder und Süßigkeiten
+j Neue Cafés im Zentrum</div>
+      <div id="quiz-lesen1"></div>
+      <div class="key" id="t1-ans"></div>
     </section>
 
     <section class="card">
-      <h2>Teil 2 · Detailfragen</h2>
+      <h2>Teil 2 · Detailverstehen · 25 Punkte</h2>
       <div id="t2"></div>
-      <div class="model">Liebe Andrea,
-ich mache ein Praktikum als Bürokauffrau. Die Firma stellt Werbematerialien her. Zehn Personen arbeiten hier. Eine Mitarbeiterin arbeitet nur von 8.00 bis 12.30 Uhr.
-Meine wichtigste Aufgabe ist die Post. Ich hole die Post, schreibe Briefe und Pakete in ein Buch und verteile sie. Manchmal mache ich Statistiken mit einer Bürosoftware. Vor einem Arbeitstreffen kopiere ich Dokumente und besorge Getränke.
-Am besten gefällt mir das Kaffeekochen. In den Pausen trinken wir Kaffee und sprechen miteinander. Ich arbeite von 8.00 bis 14.00 Uhr. Zweimal hat mich unsere Klassenlehrerin besucht.
-Viele Grüße
-Petra</div>
+      <div class="model">Liebe Leserinnen und Leser,
+
+seit drei Monaten arbeite ich in einem kleinen Hotel am Stadtrand. Vorher habe ich in einem Café im Zentrum gearbeitet. Dort war es laut, und die Schichten wechselten jede Woche.
+
+Im Hotel beginne ich um 7 Uhr mit dem Frühstück. Danach räume ich die Zimmer auf und helfe an der Rezeption. Am schönsten finde ich den Kontakt mit den Gästen. Viele fragen nach dem Weg zum Bahnhof oder nach einem guten Restaurant.
+
+Einmal in der Woche habe ich frei, meistens am Montag. Dann lerne ich Deutsch in einem Abendkurs. Der Kurs ist teuer, aber ich brauche die Sprache für die Arbeit.
+
+Meine Chefin ist streng, aber fair. Wenn etwas unklar ist, erklärt sie es ruhig. In zwei Monaten endet meine Probezeit. Ich möchte bleiben, weil die Arbeit sicher ist und ich viel lerne.
+
+Mit freundlichen Grüßen
+Nadia B.</div>
+      <div id="t2-tr"></div>
       <div id="quiz-lesen"></div>
     </section>
 
     <section class="card">
-      <h2>Teil 3 · Anzeigen</h2>
+      <h2>Teil 3 · Selektives Verstehen · 25 Punkte</h2>
       <div id="t3"></div>
-      <div class="model">Situation 1: Maria sucht am Samstag einen Deutschkurs am Abend.
-Anzeige A: Deutschkurs Mo–Fr 18–20 Uhr
-Anzeige B: Deutsch am Samstag 10–12 Uhr
-Anzeige C: Abendkurs Deutsch, Samstag 19 Uhr
-Lösung: C. Wenn nichts passt, schreibt man X.</div>
+      <div class="ad-grid" id="ads"></div>
+      <div id="quiz-lesen3"></div>
+      <div class="key" id="t3-ans"></div>
       <div id="t3-tip"></div>
     </section>
   </main>
   <script src="js/ui.js"></script>
   <script>
     fillTri("#intro",
-      "In der echten Prüfung ist Lesen Teil 2 Multiple Choice. Hier üben wir auch kurze Antworten aus den Oxford-Schulnotizen, weil sie beim Verstehen helfen.",
-      "فالامتحان الحقيقي الجزء 2 ديال القراءة اختيار متعدد. هنا كندربو حتى الأجوبة القصيرة من مذكرة أوكسفورد، حيت كيعاونو على الفهم.",
-      "Deg imtiḥan n tidet, Lesen Teil 2 d multiple choice. Da nettḥeddad ula tiririt s tira n Oxford, acku tɛawnen i lfahm."
+      "Lesen hat 20 Aufgaben und 75 Punkte. Teil 1 und Teil 3 sind Zuordnungen. Teil 2 ist Multiple Choice mit a, b oder c. Die Zeit für Lesen und Sprachbausteine beträgt zusammen 90 Minuten.",
+      "القراءة فيها 20 سؤالا و75 نقطة. الجزء 1 والجزء 3 مطابقة. الجزء 2 اختيار من a أو b أو c. وقت القراءة والقواعد معا 90 دقيقة.",
+      "Lesen ɣur-s 20 n iseqsiyen d 75 n tneqqiḍin. Teil 1 d Teil 3 d asemyetti. Teil 2 d afran a, b neɣ c. Lweqt n Lesen d Sprachbausteine jmiɛ 90 n dqayeq."
     );
     fillTri("#t1",
-      "Zuerst die Überschrift lesen, dann den kurzen Text. Die Hauptidee suchen, nicht nur ein ähnliches Wort.",
-      "قرا العنوان اللول، من بعد النص القصير. قلب على الفكرة الرئيسية، ماشي غير كلمة مشابهة.",
-      "Ɣer azenwel d amezwaru, ssyen aḍris ameẓyan. Nadi ɣef tɣimit tagejdant, ur nadi awal iṭṭfen kan."
+      "Fünf kurze Texte, zehn Überschriften. Zu jedem Text gehört eine Überschrift. Fünf Überschriften bleiben übrig. Zuerst die Hauptidee suchen, nicht nur ein ähnliches Wort.",
+      "خمسة نصوص قصيرة وعشرة عناوين. لكل نص عنوان. خمسة عناوين تبقى. أولا البحث عن الفكرة الرئيسية، لا عن كلمة مشابهة فقط.",
+      "Semmus n yeḍrisen imecṭaḥ, mraw n yizenwalen. I kra n uḍris yiwen uzenwel. Semmus n yizenwalen ad qqimen. Amezwaru anadi ɣef tiktit tagejdant, ur ɣef wawal iṭṭfen kan."
+    );
+    fillTri("#t1-tr",
+      "A: Lebensmittel online, Lieferung nach Hause. B: Jugendliche kochen selten und essen Fast Food. C: Markt mit Produkten aus der Region. D: Fertige Salate sind teuer, aber schnell. E: Abendkurs zum Kochen.",
+      "A: مواد غذائية عبر الإنترنت وتوصيل إلى البيت. B: الشباب نادرا ما يطبخون ويأكلون الوجبات السريعة. C: سوق منتجات المنطقة. D: السلطات الجاهزة غالية لكنها سريعة. E: كور مسائي للطبخ.",
+      "A: učči s internet d usiweḍ ɣer uxxam. B: ilmeɣyen ssewwan drus u tetten fast food. C: ssuq n ifuras n temnaḍt. D: salatat iheggan ɣlayen maca d tirurad. E: aɣerbaz n usewwi tameddit."
     );
     fillTri("#t1-ans",
-      "Lösungen: A4, B3, C2, D1, E5. Tipp: Ein Text über Pizza handelt nicht von Restaurants in der Stadt.",
-      "الأجوبة: A4، B3، C2، D1، E5. نصيحة: نص على البيتزا ماشي هو مطاعم المدينة.",
-      "Tiririt: A4, B3, C2, D1, E5. Awal: aḍris ɣef pizza ur yelli d restorant n temdint."
+      "Lösungen Teil 1: A–d, B–c, C–b, D–a, E–e. Übrig: f, g, h, i, j.",
+      "حلول الجزء 1: A–d، B–c، C–b، D–a، E–e. الباقي: f، g، h، i، j.",
+      "Tifrat Teil 1: A–d, B–c, C–b, D–a, E–e. I d-iqqimen: f, g, h, i, j."
     );
     fillTri("#t2",
-      "Dieser Schultext handelt von Petras Praktikum. Die Frage lesen, die Stelle finden, mit kurzen Worten antworten.",
-      "هاد النص ديال المدرسة على التدريب ديال بيترا. قرا السؤال، لقا السطر، جاوب بكلمات قصيرة.",
-      "Aḍris-a n uɣerbaz ɣef stage n Petra. Ɣer aseqsi, af izirig, rrar s wawal imecṭuḥ."
+      "Ein längerer Text, fünf Fragen, jeweils drei Antworten. Nur eine Antwort ist richtig. Zuerst die Frage lesen, dann die Stelle im Text suchen.",
+      "نص أطول، خمسة أسئلة، لكل سؤال ثلاث أجوبة. جواب واحد فقط صحيح. أولا قراءة السؤال، ثم البحث عن الموضع في النص.",
+      "Aḍris ɣezzifen, semmus n iseqsiyen, kra n useqsi tlata n tiriritin. Yiwet kan i d ṣṣaḥ. Amezwaru taɣuri n useqsi, ssyen anadi n umḍiq deg uḍris."
+    );
+    fillTri("#t2-tr",
+      "Nadia arbeitet seit drei Monaten in einem kleinen Hotel. Vorher war sie in einem lauten Café. Im Hotel beginnt sie um 7 Uhr mit dem Frühstück, danach kommen Zimmer und Rezeption. Montag ist meistens frei, dann lernt sie Deutsch. Die Chefin ist streng, aber fair. Nach der Probezeit möchte Nadia bleiben.",
+      "نادية تعمل في فندق صغير. قبل ذلك عملت في مقهى صاخب بورديات متغيرة. في الفندق تبدأ الساعة 7 بالفطور، ثم ترتب الغرف وتساعد في الاستقبال. تحب التواصل مع الزبائن. الاثنين غالبا يوم راحة، وفيه تتعلم الألمانية. المديرة صارمة لكنها عادلة. بعد فترة التجربة تريد البقاء.",
+      "Nadia txeddem deg usensu amecṭuḥ. Send akin txeddem deg lqahwa s ṣṣḍaɛ d nnubat i ittbeddilen. Deg usensu tebdu ɣef 7 s lqut n ṣṣbeḥ, ssyen tessizdeg tixxamin u tɛawen di reception. Tḥemmel anermis d yinebgawen. Letnayen s umata d ass n usteɛfu; din tettlmad Talmanit. Lalla n lxedmet d tuɛɛart maca d taḥeqqit. Mbaɛd lawan n ujarrab texs ad teqqim."
     );
     fillTri("#t3",
-      "Teil 3 ist Zuordnung. Zuerst die 10 Situationen lesen, dann die 12 Anzeigen überfliegen. X ist erlaubt.",
-      "الجزء 3 مطابقة. قرا 10 ديال الحالات اللول، من بعد قلب ف 12 إعلان. تقدر تكتب X.",
-      "Teil 3 d asemyetti. Ɣer 10 n tɣimitin d amezwaru, ssyen nadi deg 12 n yilan. Tzemreḍ ad taruḍ X."
+      "Zehn Situationen, zwölf Anzeigen a–l. Zu jeder Situation gehört eine Anzeige oder X. X bedeutet: Keine Anzeige passt. Zuerst die Situationen lesen, dann die Anzeigen überfliegen. Eine Anzeige darf nur einmal passen, außer X.",
+      "عشر حالات واثنا عشر إعلانا a–l. لكل حالة إعلان أو X. X تعني: لا يوجد إعلان مناسب. أولا قراءة الحالات، ثم مسح الإعلانات. الإعلان الواحد يناسب مرة واحدة، ما عدا X.",
+      "Mraw n tɣimitin, 12 n yilan a–l. I kra n tɣimit yilan neɣ X. X: ulac ilan i imṣaḍan. Amezwaru taɣuri n tɣimitin, ssyen aẓer n yilan s tazzla. Yiwen yilan imṣaḍa yiwet n tikkelt, ala X."
+    );
+    fillTri("#t3-ans",
+      "Lösungen Teil 3: 1c, 2a, 3X, 4g, 5b, 6k, 7e, 8l, 9i, 10d. Nicht gebraucht: f, h, j.",
+      "حلول الجزء 3: 1c، 2a، 3X، 4g، 5b، 6k، 7e، 8l، 9i، 10d. غير مستعملة: f، h، j.",
+      "Tifrat Teil 3: 1c, 2a, 3X, 4g, 5b, 6k, 7e, 8l, 9i, 10d. Ur nseqdec: f, h, j."
     );
     fillTri("#t3-tip",
-      "Auf den Tag, die Uhrzeit, den Preis und Wörter wie nur, nicht, ab 18 Jahren achten.",
-      "ركز على النهار، الوقت، الثمن، وكلمات بحال فقط، ماشي، من 18 عام.",
-      "Rrez ɣef wass, lweqt, ssuma, d wawal am kan, ur, seg 18 n yiseggasen."
+      "Auf den Tag, die Uhrzeit, den Preis und Wörter wie nur, nicht, ab 18 Jahren achten. Ein ähnliches Wort reicht nicht, wenn die Uhrzeit nicht passt.",
+      "الانتباه لليوم والوقت والثمن ولكلمات مثل فقط، ليس، من 18 سنة. الكلمة المشابهة لا تكفي إذا لم يناسب الوقت.",
+      "Tamawt i wass, lweqt, ssuma d wawal am kan, ur, seg 18 n yiseggasen. Awal iṭṭfen ur iqedd ma yella lweqt ur imṣaḍa."
     );
+
+    const heads = [
+      { de: "a Essen ohne Stress nach der Arbeit", da: "a أكل بلا ضغط بعد العمل", tf: "a učči bla ḍḍiq mbaɛd lxedmet" },
+      { de: "b Regionale Produkte auf dem Markt", da: "b منتجات جهوية في السوق", tf: "b ifuras n temnaḍt deg ssuq" },
+      { de: "c Jugendliche und Fast Food", da: "c الشباب والوجبات السريعة", tf: "c ilmeɣyen d fast food" },
+      { de: "d Online-Einkauf von Lebensmitteln", da: "d شراء المواد الغذائية عبر الإنترنت", tf: "d asɣi n učči s internet" },
+      { de: "e Wieder kochen lernen", da: "e تعلم الطبخ من جديد", tf: "e almad n usewwi ɛawed" },
+      { de: "f Billige Restaurants in der Stadt", da: "f مطاعم رخيصة في المدينة", tf: "f restorant rxan deg temdint" },
+      { de: "g Sport und gesundes Essen", da: "g الرياضة والأكل الصحي", tf: "g ssport d učči yelhan" },
+      { de: "h Urlaub auf dem Bauernhof", da: "h عطلة في ضيعة", tf: "h imuras deg tferrant" },
+      { de: "i Kinder und Süßigkeiten", da: "i الأطفال والحلويات", tf: "i arrac d tiẓidanin" },
+      { de: "j Neue Cafés im Zentrum", da: "j مقاه جديدة في الوسط", tf: "j lqahwat timaynutin di tlemmast" }
+    ];
+    mountQuiz("#quiz-lesen1", [
+      { de: "Text A", da: "النص A", tf: "Aḍris A", promptDe: "Welche Überschrift passt zu Text A?", choices: heads, answer: 3, whyDe: "Text A handelt vom Online-Einkauf und von der Lieferung nach Hause.", whyDa: "النص A عن الشراء عبر الإنترنت والتوصيل إلى البيت.", whyTf: "Aḍris A ɣef usɣi s internet d usiweḍ ɣer uxxam." },
+      { de: "Text B", da: "النص B", tf: "Aḍris B", promptDe: "Welche Überschrift passt zu Text B?", choices: heads, answer: 2, whyDe: "Text B handelt von Jugendlichen, die selten kochen und Fast Food essen.", whyDa: "النص B عن شباب نادرا ما يطبخون ويأكلون الوجبات السريعة.", whyTf: "Aḍris B ɣef yilmeɣyen i isewwan drus u tetten fast food." },
+      { de: "Text C", da: "النص C", tf: "Aḍris C", promptDe: "Welche Überschrift passt zu Text C?", choices: heads, answer: 1, whyDe: "Text C handelt von einem Markt mit Obst und Gemüse aus der Region.", whyDa: "النص C عن سوق فيه فواكه وخضار من المنطقة.", whyTf: "Aḍris C ɣef ssuq n lfawakih d lxuḍar n temnaḍt." },
+      { de: "Text D", da: "النص D", tf: "Aḍris D", promptDe: "Welche Überschrift passt zu Text D?", choices: heads, answer: 0, whyDe: "Fertige Salate sind teuer, aber schnell: Essen ohne Stress nach der Arbeit.", whyDa: "السلطات الجاهزة غالية لكنها سريعة: أكل بلا ضغط بعد العمل.", whyTf: "Salatat iheggan ɣlayen maca d tirurad: učči bla ḍḍiq mbaɛd lxedmet." },
+      { de: "Text E", da: "النص E", tf: "Aḍris E", promptDe: "Welche Überschrift passt zu Text E?", choices: heads, answer: 4, whyDe: "Der Abendkurs hilft, wieder selbst zu kochen.", whyDa: "الكور المسائي يساعد على الطبخ من جديد.", whyTf: "Aɣerbaz n tmeddit iɛawen i usewwi ɛawed." }
+    ], "lesen1");
 
     mountQuiz("#quiz-lesen", [
       {
-        de: "Welchen Job probiert Petra aus?",
-        da: "شنو الخدمة اللي كتجرب بيترا؟",
-        tf: "Anwa lxedmet i tettḥeddad Petra?",
+        de: "Wo arbeitet Nadia jetzt?",
+        da: "أين تعمل نادية الآن؟",
+        tf: "Aniɣer txeddem Nadia ruxu?",
         choices: [
-          { de: "Köchin", da: "طباخة", tf: "Tabexxaxt" },
-          { de: "Bürokauffrau", da: "موظفة مكتب", tf: "Taxeddatt n lbiru" },
-          { de: "Lehrerin", da: "أستاذة", tf: "Taselmadt" }
+          { de: "a) in einem Café im Zentrum", da: "a) في مقهى في الوسط", tf: "a) deg lqahwa di tlemmast" },
+          { de: "b) in einem Hotel am Stadtrand", da: "b) في فندق على طرف المدينة", tf: "b) deg usensu ɣer yiri n temdint" },
+          { de: "c) in einem Restaurant am Bahnhof", da: "c) في مطعم عند المحطة", tf: "c) deg restorant ɣer tneɣraft" }
         ],
         answer: 1,
-        whyDe: "Im Text steht: Praktikum als Bürokauffrau.",
-        whyDa: "فالنص مكتوب: تدريب كموظفة مكتب.",
-        whyTf: "Deg uḍris: stage am txeddatt n lbiru."
+        whyDe: "Seit drei Monaten arbeitet sie in einem kleinen Hotel am Stadtrand.",
+        whyDa: "منذ ثلاثة أشهر تعمل في فندق صغير على طرف المدينة.",
+        whyTf: "Seg tlata n wayyuren txeddem deg usensu amecṭuḥ ɣer yiri n temdint."
       },
       {
-        de: "Was produziert die Firma?",
-        da: "شنو كتصاوب الشركة؟",
-        tf: "Min i tettg company?",
+        de: "Was macht Nadia zuerst am Morgen?",
+        da: "ماذا تفعل نادية أولا في الصباح؟",
+        tf: "Min txeddem Nadia d amezwaru ṣṣbeḥ?",
         choices: [
-          { de: "Werbematerialien", da: "مواد إعلانية", tf: "Iɣalan n usuter / publicité" },
-          { de: "Lebensmittel", da: "مواد غذائية", tf: "Učči" },
-          { de: "Computer", da: "حواسب", tf: "Ikamyuteren" }
-        ],
-        answer: 0,
-        whyDe: "Die Firma stellt Werbematerialien her.",
-        whyDa: "الشركة كتصاوب مواد إعلانية.",
-        whyTf: "Company tettg iɣalan n usuter."
-      },
-      {
-        de: "Was ist Petras wichtigste Aufgabe?",
-        da: "شنو أهم مهمة عند بيترا؟",
-        tf: "Anwa tawuri tagejdant n Petra?",
-        choices: [
-          { de: "Statistiken", da: "إحصائيات", tf: "Tidaddanin" },
-          { de: "Kaffee kochen", da: "طيبان القهوة", tf: "Asewwi n lqahwa" },
-          { de: "die Post bearbeiten", da: "معالجة البريد", tf: "Axeddim n tebrat" }
+          { de: "a) Sie räumt die Zimmer auf.", da: "a) ترتب الغرف.", tf: "a) Tessizdeg tixxamin." },
+          { de: "b) Sie hilft an der Rezeption.", da: "b) تساعد في الاستقبال.", tf: "b) Tɛawen di reception." },
+          { de: "c) Sie beginnt mit dem Frühstück.", da: "c) تبدأ بالفطور.", tf: "c) Tebdu s lqut n ṣṣbeḥ." }
         ],
         answer: 2,
-        whyDe: "Ihre wichtigste Aufgabe ist die Post.",
-        whyDa: "أهم مهمة ديالها هي البريد.",
-        whyTf: "Tawuri tagejdant ines d tabrat."
+        whyDe: "Im Hotel beginnt sie um 7 Uhr mit dem Frühstück.",
+        whyDa: "في الفندق تبدأ الساعة 7 بالفطور.",
+        whyTf: "Deg usensu tebdu ɣef 7 s lqut n ṣṣbeḥ."
       },
       {
-        de: "Wer hat Petra im Büro besucht?",
-        da: "شكون زار بيترا فالمكتب؟",
-        tf: "Mani i d-yusan ɣer Petra deg lbiru?",
+        de: "Wann hat Nadia meistens frei?",
+        da: "متى تكون نادية غالبا في راحة؟",
+        tf: "Melmi Nadia s umata deg usteɛfu?",
         choices: [
-          { de: "Andrea", da: "أندريا", tf: "Andrea" },
-          { de: "die Klassenlehrerin", da: "أستاذة القسم", tf: "Taselmadt n tneqqiṭ" },
-          { de: "der Chef", da: "المدير", tf: "Bab n lxedmet" }
+          { de: "a) am Montag", da: "a) يوم الاثنين", tf: "a) ass n letnayen" },
+          { de: "b) am Wochenende", da: "b) في عطلة نهاية الأسبوع", tf: "b) di taggara n ssimana" },
+          { de: "c) jeden Abend", da: "c) كل مساء", tf: "c) ku tameddit" }
+        ],
+        answer: 0,
+        whyDe: "Einmal in der Woche hat sie frei, meistens am Montag.",
+        whyDa: "مرة في الأسبوع تكون في راحة، غالبا يوم الاثنين.",
+        whyTf: "Yiwet n tikkelt deg ssimana deg usteɛfu, s umata ass n letnayen."
+      },
+      {
+        de: "Warum lernt Nadia Deutsch?",
+        da: "لماذا تتعلم نادية الألمانية؟",
+        tf: "Acuɣer Nadia tettlmad Talmanit?",
+        choices: [
+          { de: "a) weil der Kurs billig ist", da: "a) لأن الكور رخيص", tf: "a) minzi aɣerbaz d rxan" },
+          { de: "b) weil sie die Sprache für die Arbeit braucht", da: "b) لأنها تحتاج اللغة للعمل", tf: "b) minzi tutlayt tettxessa i lxedmet" },
+          { de: "c) weil sie Lehrerin werden möchte", da: "c) لأنها تريد أن تصبح معلمة", tf: "c) minzi texs ad tuɣal d taselmadt" }
         ],
         answer: 1,
-        whyDe: "Zweimal hat die Klassenlehrerin sie besucht.",
-        whyDa: "أستاذة القسم زارتها جوج مرات.",
-        whyTf: "Taselmadt n tneqqiṭ tusa-d ɣer-s snat n tikal."
+        whyDe: "Der Kurs ist teuer, aber sie braucht die Sprache für die Arbeit.",
+        whyDa: "الكور غال، لكنها تحتاج اللغة للعمل.",
+        whyTf: "Aɣerbaz ɣlay, maca tutlayt tettxessa i lxedmet."
+      },
+      {
+        de: "Was denkt Nadia über ihre Chefin?",
+        da: "ماذا ترى نادية في مديرتها؟",
+        tf: "Min tettwali Nadia ɣef lalla n lxedmet?",
+        choices: [
+          { de: "a) Sie ist streng, aber fair.", da: "a) صارمة لكنها عادلة.", tf: "a) D tuɛɛart maca d taḥeqqit." },
+          { de: "b) Sie erklärt nichts.", da: "b) لا تشرح شيئا.", tf: "b) Ur tessegza walu." },
+          { de: "c) Sie arbeitet nur am Montag.", da: "c) تعمل يوم الاثنين فقط.", tf: "c) Txeddem kan ass n letnayen." }
+        ],
+        answer: 0,
+        whyDe: "Im Text steht: Die Chefin ist streng, aber fair.",
+        whyDa: "في النص: المديرة صارمة لكنها عادلة.",
+        whyTf: "Deg uḍris: lalla n lxedmet d tuɛɛart maca d taḥeqqit."
       }
     ], "lesen");
+
+    const ads = [
+      ["a", "Deutschkurs am Abend", "Mo–Do 18.30–20.00 Uhr. Für Anfänger. 90 Euro im Monat. Anmeldung bis Freitag."],
+      ["b", "Fahrradwerkstatt Weber", "Reparatur in 24 Stunden. Mo–Fr 9–18 Uhr, Sa 10–14 Uhr. Innenstadt."],
+      ["c", "Wohnung zu vermieten", "2 Zimmer, Balkon, 480 Euro + Nebenkosten. Ab 1. April. Nur Nichtraucher."],
+      ["d", "Stadtlauf am Sonntag", "Start 10 Uhr am Marktplatz. Anmeldung online. Kinderlauf um 9 Uhr."],
+      ["e", "Kinderbetreuung", "Mo–Fr 15–18 Uhr. Hausaufgabenhilfe. 6–10 Jahre. Noch 3 Plätze frei."],
+      ["f", "Kochkurs Pizza", "Nur Samstag 11–13 Uhr. 25 Euro. Zutaten inklusive."],
+      ["g", "Hausarztpraxis Dr. Amin", "Sprechstunde Mo–Fr 8–12 Uhr. Termine telefonisch. Notfälle: Krankenhaus."],
+      ["h", "Konzert im Park", "Samstag 20 Uhr. Eintritt 12 Euro. Bei Regen in der Halle."],
+      ["i", "Umzugshilfe", "Studenten helfen beim Tragen. Samstag und Sonntag. 15 Euro pro Stunde."],
+      ["j", "Flohmarkt", "Jeden ersten Sonntag im Monat. 8–14 Uhr. Aufbau ab 7 Uhr."],
+      ["k", "Bibliothek", "Di–Fr 10–18 Uhr, Sa 10–13 Uhr. Montag geschlossen. Ausweis nötig."],
+      ["l", "Fitnessstudio", "Täglich 7–22 Uhr. Probetraining kostenlos. Ab 16 Jahren."]
+    ];
+    document.getElementById("ads").innerHTML = ads.map(function (a) {
+      return '<article class="ad"><b>' + a[0] + ") " + a[1] + "</b><p>" + a[2] + "</p></article>";
+    }).join("");
+    document.getElementById("ads").insertAdjacentHTML("afterend",
+      tri(
+        "a Deutschkurs am Abend · b Fahrradreparatur · c Wohnung mit Balkon ab April · d Stadtlauf am Sonntag · e Hilfe bei Hausaufgaben · f Kochkurs Pizza · g Arztpraxis · h Konzert · i Umzugshilfe · j Flohmarkt · k Bibliothek · l Fitnessstudio",
+        "a كور ألمانية مساء · b إصلاح الدراجات · c شقة مع شرفة من أبريل · d سباق المدينة الأحد · e مساعدة الواجبات · f كور بيتزا · g طبيب · h حفل · i مساعدة الانتقال · j سوق المستعمل · k مكتبة · l نادي رياضي",
+        "a aɣerbaz n Talmanit tameddit · b aṣeggem n vbilo · c axxam s tbalkunt seg yebrir · d tazzla n temdint lḥed · e tallelt n tewuriwin · f aɣerbaz n pizza · g aḍbib · h aẓawan · i tallelt n urḥal · j ssuq n uqdim · k tamkarḍit · l axxam n ssport"
+      )
+    );
+
+    const adChoices = ads.map(function (a) {
+      return { de: a[0] + ") " + a[1], da: a[0] + ") " + a[1], tf: a[0] + ") " + a[1] };
+    }).concat([{ de: "X keine Anzeige passt", da: "X لا يوجد إعلان مناسب", tf: "X ulac ilan i imṣaḍan" }]);
+
+    mountQuiz("#quiz-lesen3", [
+      { de: "Situation 1", da: "شخص يبحث من أبريل عن سكن صغير مع شرفة.", tf: "Yiwen inuda seg yebrir ɣef uxxam amecṭuḥ s tbalkunt.", promptDe: "Eine Person sucht ab April eine kleine Wohnung mit Balkon.", choices: adChoices, answer: 2, whyDe: "Anzeige c: 2 Zimmer, Balkon, ab 1. April.", whyDa: "الإعلان c: غرفتان، شرفة، من 1 أبريل.", whyTf: "Ilan c: 2 n texxamin, tabalkunt, seg 1 yebrir." },
+      { de: "Situation 2", da: "شخص يريد تعلم الألمانية مساء وليس عنده وقت في النهار.", tf: "Yiwen yexs ad ilmed Talmanit tameddit, ur ɣur-s lweqt deg uzal.", promptDe: "Jemand möchte abends Deutsch lernen und hat tagsüber keine Zeit.", choices: adChoices, answer: 0, whyDe: "Anzeige a: Deutschkurs am Abend.", whyDa: "الإعلان a: كور ألمانية مساء.", whyTf: "Ilan a: aɣerbaz n Talmanit tameddit." },
+      { de: "Situation 3", da: "أسرة تبحث عن كور ألمانية لطفل عمره 8 سنوات يوم السبت.", tf: "Tawacult tenuda ɣef uɣerbaz n Talmanit i ugrud n 8 n yiseggasen ass n ssebt.", promptDe: "Eine Familie sucht einen Deutschkurs für ein 8-jähriges Kind am Samstag.", choices: adChoices, answer: 12, whyDe: "Anzeige a ist für Anfänger am Abend. Anzeige e ist Hausaufgabenhilfe, kein Deutschkurs. Deshalb X.", whyDa: "الإعلان a للمبتدئين مساء. الإعلان e مساعدة في الواجبات وليس كور ألمانية. إذن X.", whyTf: "Ilan a i yimezwura tameddit. Ilan e d tallelt n tewuriwin, ur d aɣerbaz n Talmanit. Dɣa X." },
+      { de: "Situation 4", da: "شخص يحتاج موعد طبيب يوم الثلاثاء صباحا.", tf: "Yiwen ittxessa lmawɛid n uḍbib ass n tlata ṣṣbeḥ.", promptDe: "Jemand braucht am Dienstagvormittag einen Arzttermin.", choices: adChoices, answer: 6, whyDe: "Anzeige g: Sprechstunde Mo–Fr 8–12 Uhr.", whyDa: "الإعلان g: الاستشارة من الاثنين إلى الجمعة 8–12.", whyTf: "Ilan g: lweqt n usmeslay letnayen–ljemɛa 8–12." },
+      { de: "Situation 5", da: "دراجة معطلة ويجب إصلاحها بسرعة.", tf: "Vbilo ixṣer u ittxessa aṣeggem s tazzla.", promptDe: "Ein Fahrrad ist kaputt und soll schnell repariert werden.", choices: adChoices, answer: 1, whyDe: "Anzeige b: Reparatur in 24 Stunden.", whyDa: "الإعلان b: إصلاح في 24 ساعة.", whyTf: "Ilan b: aṣeggem deg 24 n tesragin." },
+      { de: "Situation 6", da: "شخص يريد استعارة كتب يوم السبت صباحا.", tf: "Yiwen yexs ad yarḍel idlisen ass n ssebt ṣṣbeḥ.", promptDe: "Jemand möchte am Samstagvormittag Bücher ausleihen.", choices: adChoices, answer: 10, whyDe: "Anzeige k: Bibliothek samstags 10–13 Uhr.", whyDa: "الإعلان k: المكتبة السبت 10–13.", whyTf: "Ilan k: tamkarḍit ssebt 10–13." },
+      { de: "Situation 7", da: "والدان يبحثان بعد الظهر عن مساعدة في الواجبات لطفل عمره 7 سنوات.", tf: "Lwalidin nudan tameddit ɣef tallelt n tewuriwin i ugrud n 7 n yiseggasen.", promptDe: "Eltern suchen nachmittags Hilfe bei den Hausaufgaben für ein Kind von 7 Jahren.", choices: adChoices, answer: 4, whyDe: "Anzeige e: 15–18 Uhr, 6–10 Jahre.", whyDa: "الإعلان e: 15–18، من 6 إلى 10 سنوات.", whyTf: "Ilan e: 15–18, 6–10 n yiseggasen." },
+      { de: "Situation 8", da: "شخص عمره 20 سنة يريد دخول نادي رياضي يوم الاثنين مساء.", tf: "Yiwen n 20 n yiseggasen yexs ad ikcem ɣer uxxam n ssport ass n letnayen tameddit.", promptDe: "Eine 20-jährige Person möchte am Montagabend ins Fitnessstudio.", choices: adChoices, answer: 11, whyDe: "Anzeige l: täglich 7–22 Uhr, ab 16 Jahren.", whyDa: "الإعلان l: يوميا 7–22، من 16 سنة.", whyTf: "Ilan l: ku ass 7–22, seg 16 n yiseggasen." },
+      { de: "Situation 9", da: "شخص يحتاج مساعدة في نقل الأثاث يوم الأحد.", tf: "Yiwen ittxessa tallelt i urḥal n iqeccuɛen ass n lḥed.", promptDe: "Jemand braucht am Sonntag Hilfe beim Tragen von Möbeln.", choices: adChoices, answer: 8, whyDe: "Anzeige i: Umzugshilfe am Samstag und Sonntag.", whyDa: "الإعلان i: مساعدة الانتقال السبت والأحد.", whyTf: "Ilan i: tallelt n urḥal ssebt d lḥed." },
+      { de: "Situation 10", da: "شخص يريد المشاركة في سباق المدينة يوم الأحد.", tf: "Yiwen yexs ad yettekki deg tazzla n temdint ass n lḥed.", promptDe: "Jemand möchte am Sonntag beim Stadtlauf mitmachen.", choices: adChoices, answer: 3, whyDe: "Anzeige d: Stadtlauf am Sonntag.", whyDa: "الإعلان d: سباق المدينة يوم الأحد.", whyTf: "Ilan d: tazzla n temdint ass n lḥed." }
+    ], "lesen3");
   </script>
 </body>
 </html>

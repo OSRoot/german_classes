@@ -1,0 +1,58 @@
+die Familie|الأسرة|tawacult|Die Familie wohnt seit zwei Jahren in der Stadt.|الأسرة تسكن في المدينة منذ سنتين.|Tawacult tzeddeɣ deg temdint seg sin n yiseggasen.|familie
+die Eltern|الوالدان|lwalidin|Die Eltern arbeiten beide.|الوالدان يعملان معا.|Lwalidin xeddmen i sin.|familie
+die Mutter|الأم|yemma|Die Mutter holt das Kind von der Schule ab.|الأم تأخذ الطفل من المدرسة.|Yemma tettawi-d agrud seg uɣerbaz.|familie
+der Vater|الأب|baba|Der Vater fährt das Kind zum Sport.|الأب يوصل الطفل إلى الرياضة.|Baba ittkel agrud ɣer ssport.|familie
+das Kind|الطفل|agrud|Das Kind geht in die dritte Klasse.|الطفل في السنة الثالثة.|Agrud deg uswir wis tlata.|familie
+die Kinder|الأطفال|arrac|Viele Kinder spielen nachmittags draußen.|كثير من الأطفال يلعبون بعد الظهر في الخارج.|Aṭas n warrac uraren tameddit berra.|familie
+der Sohn|الابن|mmi|Der Sohn macht eine Ausbildung.|الابن في تكوين مهني.|Mmi deg useɣlaf.|familie
+die Tochter|الابنة|yelli|Die Tochter studiert in einer anderen Stadt.|الابنة تدرس في مدينة أخرى.|Yelli teɣɣar deg temdint nniḍen.|familie
+die Geschwister|الإخوة|atmaten|Die Geschwister teilen ein Zimmer.|الإخوة يتقاسمون غرفة.|Atmaten bḍan taxxamt.|familie
+verheiratet|متزوج|yuǧel|Das Paar ist seit fünf Jahren verheiratet.|الزوجان متزوجان منذ خمس سنوات.|Tayuga tuǧel seg semmus n yiseggasen.|familie
+ledig|أعزب|ur yuǧel|In der Anzeige steht: Wohnung für eine ledige Person.|في الإعلان: سكن لشخص أعزب.|Deg yilan: axxam i yiwen ur yuǧilen.|familie
+der Großvater|الجد|jeddi|Der Großvater erzählt von früher.|الجد يحكي عن الماضي.|Jeddi iḥekku ɣef zik.|familie
+die Großmutter|الجدة|jida|Die Großmutter passt auf die Kinder auf.|الجدة ترعى الأطفال.|Jida tettwali arrac.|familie
+sich um die Kinder kümmern|يرعى الأطفال|hdu d warrac|Nach der Arbeit kümmert man sich um die Kinder.|بعد العمل رعاية الأطفال.|Mbaɛd lxedmet ahdu d warrac.|familie
+die Schule|المدرسة|aɣerbaz|Die Schule beginnt um 8 Uhr.|المدرسة تبدأ الساعة 8.|Aɣerbaz ad ibdu ɣef 8.|schule
+der Unterricht|الدرس|aselmed|Der Unterricht fällt heute aus.|الدرس ملغى اليوم.|Aselmed ibṭel assa.|schule
+der Kurs|الكور / الدورة|aɣerbaz n tutlayt|Der Deutschkurs ist am Abend.|كور الألمانية مساء.|Aɣerbaz n Talmanit tameddit.|schule
+der Lehrer|المعلم|aselmad|Der Lehrer erklärt die Aufgabe.|المعلم يشرح السؤال.|Aselmad issegza aseqsi.|schule
+die Lehrerin|المعلمة|taselmadt|Die Lehrerin korrigiert die Texte.|المعلمة تصحح النصوص.|Taselmadt tesseɣti iḍrisen.|schule
+der Schüler|التلميذ|anelmad|Der Schüler braucht ein Wörterbuch zu Hause.|التلميذ يحتاج قاموسا في البيت.|Anelmad ittxessa amawal deg uxxam.|schule
+die Schülerin|التلميذة|tanelmadt|Die Schülerin lernt für die Prüfung.|التلميذة تستعد للامتحان.|Tanelmadt tettḥeddad i imtiḥan.|schule
+lernen|يتعلم|lmed|Jeden Tag 20 Minuten lernen hilft.|التعلم 20 دقيقة كل يوم يساعد.|Almad 20 n dqayeq ku ass iɛawen.|schule
+üben|يتدرب|ḥedded|Hören übt man mit echten Texten.|الاستماع يتدرب عليه بنصوص حقيقية.|Hören aḥedded s yeḍrisen n tidet.|schule
+die Hausaufgabe|الواجب|tawuri n uxxam|Die Hausaufgabe ist für morgen.|الواجب لغد.|Tawuri n uxxam i uzekka.|schule
+die Note|النقطة المدرسية|taneqqiṭ n uɣerbaz|Eine gute Note braucht Übung.|النقطة الجيدة تحتاج تدريبا.|Taneqqiṭ telha tettxessa aḥedded.|schule
+das Zeugnis|الشهادة المدرسية|ccahada|Das Zeugnis kommt am Ende des Jahres.|الشهادة تأتي في آخر السنة.|Ccahada tettas-d ɣer taggara n useggas.|schule
+studieren|يدرس في الجامعة|ɣer deg tesdawit|Viele studieren nach der Schule weiter.|كثيرون يواصلون الدراسة بعد المدرسة.|Aṭas ɣɣaren mbaɛd uɣerbaz.|schule
+die Universität|الجامعة|tasdawit|Die Universität liegt außerhalb der Stadt.|الجامعة خارج المدينة.|Tasdawit berra n temdint.|schule
+der Stundenplan|جدول الحصص|lwqt n tɣuri|Im Stundenplan steht der Deutschkurs.|في جدول الحصص كور الألمانية.|Deg lwqt n tɣuri aɣerbaz n Talmanit.|schule
+anmelden|يسجّل|sekles|Für den Kurs muss man sich anmelden.|للكور يجب التسجيل.|I uɣerbaz ittxessa usekles.|schule
+die Anmeldung|التسجيل|asekles|Die Anmeldung ist bis Freitag möglich.|التسجيل ممكن حتى الجمعة.|Asekles d amnid almi ljemɛa.|schule
+das Handy|الهاتف|tilifun|Das Handy ist in der Prüfung aus.|الهاتف مطفأ في الامتحان.|Tilifun ixsi deg imtiḥan.|medien
+das Internet|الإنترنت|internet|Viele Informationen stehen im Internet.|كثير من المعلومات موجودة في الإنترنت.|Aṭas n telɣutin llant deg internet.|medien
+der Computer|الحاسوب|akamyuter|Ohne Computer ist Homeoffice schwer.|بدون حاسوب العمل من البيت صعب.|Bla akamyuter lxedmet deg uxxam d tewɛer.|medien
+die Nachricht schreiben|يكتب رسالة|aru tabrat|Eine kurze Nachricht reicht oft.|رسالة قصيرة تكفي غالبا.|Tabrat tawezzlant tqedd aṭas n tikkal.|medien
+soziale Medien|وسائل التواصل|imidyaten n unermis|In sozialen Medien gibt es viele Fake-Profile.|في وسائل التواصل كثير من الحسابات المزيفة.|Deg imidyaten n unermis aṭas n yimukan n lekdeb.|medien
+das Profil|الحساب|amkan n umdan|Ein Fake-Profil ist gefährlich.|الحساب المزيف خطر.|Amkan n lekdeb d axatar.|medien
+teilen|يشارك محتوى|bḍu|Fotos teilen geht schnell.|مشاركة الصور سريعة.|Abḍu n tewlafin d arurad.|medien
+herunterladen|يحمّل|sider|Die PDFs kann man herunterladen.|يمكن تحميل ملفات PDF.|PDFs zemrent ad ttwassidrent.|medien
+die App|التطبيق|tatbiq|Eine App zeigt den Fahrplan.|تطبيق يعرض جدول المواعيد.|Tatbiq teskan lwqt n ṛṛuḥ.|medien
+die Zeitung|الجريدة|taɣamsa|In der Zeitung steht der lokale Markt.|في الجريدة خبر السوق المحلي.|Deg tɣamsa ssuq n temnaḍt.|medien
+die Nachrichten|الأخبار|lexbarat|Die Nachrichten beginnen um 20 Uhr.|الأخبار تبدأ الساعة 20.|Lexbarat ad bdunt ɣef 20.|medien
+der Bildschirm|الشاشة|agdil|Zu langes Sitzen vor dem Bildschirm macht müde.|الجلوس الطويل أمام الشاشة يتعب.|Aɣimi aṭas zdat ugdil ittawi ɛeggu.|medien
+die Umwelt|البيئة|tawennaṭ|Weniger Auto schützt die Umwelt.|تقليل السيارة يحمي البيئة.|Drus n ṭṭumubil iḥrez tawennaṭ.|umwelt
+der Umweltschutz|حماية البيئة|aḥraz n twennaṭ|Umweltschutz ist ein häufiges Prüfungsthema.|حماية البيئة موضوع امتحان متكرر.|Aḥraz n twennaṭ d asentel n imtiḥan i d-yettuɣalen.|umwelt
+der Müll trennen|يفرز القمامة|bḍu afraḍ|Papier und Plastik getrennt sammeln.|جمع الورق والبلاستيك بشكل منفصل.|Ajmaɛ n lkaɣeḍ d plastik s ubḍu.|umwelt
+das Papier|الورق|lkaɣeḍ|Altes Papier kommt in die Papiertonne.|الورق القديم يوضع في حاوية الورق.|Lkaɣeḍ aqdim ittruḥ ɣer tqeclalt n lkaɣeḍ.|umwelt
+das Plastik|البلاستيك|plastik|Weniger Plastik ist besser für die Umwelt.|تقليل البلاستيك أفضل للبيئة.|Drus n plastik ḥsen i twennaṭ.|umwelt
+recyceln|يعيد التدوير|ɛawed seqdec|Flaschen kann man recyceln.|يمكن إعادة تدوير القنينات.|Taqerɛin zemrent ad ɛawdent aseqdec.|umwelt
+das Klima|المناخ|anẓi|Das Klima ändert sich.|المناخ يتغير.|Anẓi ittbeddil.|umwelt
+die Energie|الطاقة|ṭṭaqa|Weniger Licht spart Energie.|تقليل الضوء يوفر الطاقة.|Drus n tafat issekcem ṭṭaqa.|umwelt
+sparen|يوفّر|sekcem|Mit dem Bus spart man Geld.|بالحافلة يتم توفير المال.|S ubus asekcem n yedrimen.|umwelt
+öffentlich|عمومي|azayez|Öffentliche Verkehrsmittel sind Bus und Bahn.|المواصلات العمومية هي الحافلة والقطار.|Imnayen izayzen d abus d tmacint.|umwelt
+die Natur|الطبيعة|ṭṭbiɛa|Ein Spaziergang in der Natur macht den Kopf frei.|المشي في الطبيعة يريح الذهن.|Tikkin deg ṭṭbiɛa tettarra aqarru d ilem.|umwelt
+der Park|الحديقة العامة|albustan|Der Park ist bis 21 Uhr offen.|الحديقة مفتوحة حتى 21.|Albustan yelli almi 21.|umwelt
+das Wetter|الطقس|tagnawt|Bei schlechtem Wetter bleibt der Ausflug aus.|عند سوء الطقس تلغى الخرجة.|Ma yella tagnawt ur telhi, uffuɣ ad ibedd.|umwelt
+regnen|تمطر|wwet lehwa|Wenn es regnet, nimmt man den Bus.|إذا أمطرت يتم ركوب الحافلة.|Ma yella tettwet lehwa, ali n ubus.|umwelt
+scheinen|تشرق|ban tafukt|Obwohl die Sonne scheint, ist es kalt.|رغم شروق الشمس الجو بارد.|Ɣas tafukt tban, asemmiḍ.|umwelt

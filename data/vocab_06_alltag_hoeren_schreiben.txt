@@ -1,0 +1,64 @@
+der Alltag|الحياة اليومية|tudert n ku ass|Im Alltag fahren viele mit dem Bus.|في الحياة اليومية كثيرون يركبون الحافلة.|Deg tudert n ku ass aṭas ttalin abus.|alltag
+die Freizeit|وقت الفراغ|lweqt n urami|In der Freizeit gehen viele in den Park.|في وقت الفراغ كثيرون يذهبون إلى الحديقة.|Deg lweqt n urami aṭas ttruḥun ɣer ubustan.|alltag
+das Hobby|الهواية|lhawayt|Lesen ist ein ruhiges Hobby.|القراءة هواية هادئة.|Taɣuri d lhawayt tahdidant.|alltag
+der Sport|الرياضة|ssport|Sport im Verein ist günstiger.|الرياضة في النادي أرخص.|Ssport deg umun d rxan.|alltag
+der Verein|النادي / الجمعية|amun|Der Verein sucht neue Mitglieder.|النادي يبحث عن أعضاء جدد.|Amun inuda ɣef yiɛeggalen imaynuten.|alltag
+das Mitglied|العضو|aɛeggal|Jedes Mitglied zahlt einen Beitrag.|كل عضو يدفع اشتراكا.|Kra n uɛeggal ixelleṣ aḥric.|alltag
+der Beitrag|الاشتراك|aḥric n uxelleṣ|Der Beitrag beträgt 8 Euro im Monat.|الاشتراك 8 يورو في الشهر.|Aḥric n uxelleṣ d 8 euro deg wayyur.|alltag
+die Einladung|الدعوة|aseɛreḍ|Die Einladung gilt für Samstag.|الدعوة ليوم السبت.|Aseɛreḍ i wass n ssebt.|alltag
+einladen|يدعو|ɛreḍ|Die Einladung zum Essen steht in der E-Mail.|دعوة الطعام موجودة في الرسالة.|Aseɛreḍ ɣer učči yura deg email.|alltag
+Bescheid geben|يخبر|xebber|Bis Mittwoch Bescheid geben.|الإخبار قبل الأربعاء.|Axebber send n larbɛa.|alltag
+sich treffen|يلتقي|mmugger|Das Treffen ist vor dem Kino.|اللقاء أمام السينما.|Amuger zdat usinima.|alltag
+der Treffpunkt|نقطة اللقاء|amḍiq n umuger|Der Treffpunkt ist der Bahnhof.|نقطة اللقاء محطة القطار.|Amḍiq n umuger d taneɣraft n tmacint.|alltag
+helfen|يساعد|ɛiwen|Nachbarn helfen beim Umzug.|الجيران يساعدون في الانتقال.|Idjjaren tteawanen deg urḥal.|alltag
+die Hilfe|المساعدة|tallelt|Für den Umzug braucht man Hilfe.|للانتقال تلزم المساعدة.|I urḥal ittxessa tallelt.|alltag
+die Frage|السؤال|aseqsi|Jede Frage braucht eine klare Antwort.|كل سؤال يحتاج جوابا واضحا.|Kra n useqsi ittxessa tiririt tameɛqult.|alltag
+die Antwort|الجواب|tiririt|Die Antwort kommt per E-Mail.|الجواب يصل عبر البريد الإلكتروني.|Tiririt tettas-d s email.|alltag
+das Problem|المشكلة|ugur|Das Problem ist der Lärm am Abend.|المشكلة هي الضجيج مساء.|Ugur d ṣṣḍaɛ tameddit.|alltag
+die Lösung für ein Problem|حل المشكلة|tifrat n ugur|Für das Problem gibt es eine einfache Lösung.|للمشكلة حل بسيط.|I ugur tella tifrat tasehlant.|alltag
+wichtig|مهم|muhim|Zahlen und Uhrzeiten sind wichtig.|الأرقام والأوقات مهمة.|Uṭṭunen d tesragin muhimen.|alltag
+möglich|ممكن|amnid|Eine Änderung ist möglich.|التغيير ممكن.|Abeddel d amnid.|alltag
+unmöglich|مستحيل|ur amnid|Ohne Fahrkarte ist die Fahrt nicht erlaubt.|بدون تذكرة السفر غير مسموح.|Bla tikki amnid ur ittwassirig.|alltag
+verboten|ممنوع|ur ittwassirig|Rauchen ist hier verboten.|التدخين ممنوع هنا.|Tadexxant ur tettwassirig da.|alltag
+erlaubt|مسموح|ittwassirig|Hunde sind im Park erlaubt.|الكلاب مسموحة في الحديقة.|Iḍan ttwassirigen deg ubustan.|alltag
+kostenlos|مجاني|baṭel|Der Eintritt ist für Kinder kostenlos.|الدخول مجاني للأطفال.|Akcam baṭel i warrac.|alltag
+der Eintritt|رسم الدخول|axelleṣ n ukcam|Der Eintritt kostet 6 Euro.|رسم الدخول 6 يورو.|Axelleṣ n ukcam d 6 euro.|alltag
+öffnen|يفتح|ldi|Die Tür öffnet automatisch.|الباب يفتح تلقائيا.|Tabburt tettldi iman-is.|alltag
+schließen|يغلق|qqen|Die Bibliothek schließt um 18 Uhr.|المكتبة تغلق الساعة 18.|Tamkarḍit tqqen ɣef 18.|alltag
+hören|يسمع|smeḥses|Teil 1 hört man nur einmal.|الجزء 1 يسمع مرة واحدة فقط.|Teil 1 asmeḥses kan yiwet n tikkelt.|hoeren
+das Hörverstehen|فهم المسموع|lfahm n usmeḥses|Hörverstehen dauert etwa 30 Minuten.|فهم المسموع يدوم حوالي 30 دقيقة.|Lfahm n usmeḥses ittdum qrib 30 n dqayeq.|hoeren
+einmal hören|يسمع مرة|smeḥses yiwet n tikkelt|Die kurzen Texte hört man nur einmal.|النصوص القصيرة تسمع مرة واحدة.|Iḍrisen imecṭaḥ asmeḥses kan yiwet n tikkelt.|hoeren
+zweimal hören|يسمع مرتين|smeḥses snat n tikal|Das Gespräch hört man zweimal.|الحوار يسمع مرتين.|Tadiwennit asmeḥses snat n tikal.|hoeren
+das Gespräch|الحوار|tadiwennit|Im Gespräch sprechen zwei Personen.|في الحوار يتكلم شخصان.|Deg tdiwennit mmeslayen sin.|hoeren
+die Nachricht|الخبر / الرسالة|lexbar|Auf der Mailbox ist eine neue Nachricht.|في البريد الصوتي رسالة جديدة.|Deg tmeslayt n tilifun lexbar amaynut.|hoeren
+die Durchsage am Bahnhof|إعلان المحطة|alan n tneɣraft|Die Durchsage nennt Gleis und Uhrzeit.|إعلان المحطة يذكر الرصيف والوقت.|Alan n tneɣraft yeqqar abrid n tmacint d ssaɛa.|hoeren
+das Gleis|رصيف القطار|abrid n tmacint|Der Zug fährt von Gleis 4.|القطار ينطلق من الرصيف 4.|Tamacint tettakkʷ-d seg ubrid 4.|hoeren
+die Nummer|الرقم|uṭṭun|Die Hausnummer steht in der Anzeige.|رقم المنزل مكتوب في الإعلان.|Uṭṭun n uxxam yura deg yilan.|hoeren
+die Falle|الفخ|taxidast|nicht und nie sind typische Hörfallen.|nicht وnie من فخاخ الاستماع المعروفة.|nicht d nie d tixidas n usmeḥses.|hoeren
+die Meinung im Radio|رأي في الإذاعة|rray deg rradyu|Im Radio sagt jemand seine Meinung.|في الإذاعة يقول شخص رأيه.|Deg rradyu yiwen yeqqar rray-is.|hoeren
+das Interview|المقابلة|adiwennit|Das Interview ist mit einer Sportlerin.|المقابلة مع رياضية.|Adiwennit akked tmettant n ssport.|hoeren
+die Reportage|الروبورتاج|ariburtaǧ|Die Reportage handelt vom Arbeitsweg.|الروبورتاج عن طريق العمل.|Ariburtaǧ ɣef ubrid n lxedmet.|hoeren
+zustimmen|يوافق|qbel|Die Person stimmt dem Plan zu.|الشخص يوافق على الخطة.|Bnadem iqbel asenfar.|hoeren
+ablehnen|يرفض|agi|Den Vorschlag lehnt die Person ab.|الشخص يرفض الاقتراح.|Bnadem yugi asumer.|hoeren
+zweifeln|يشك|cekka|Die Person zweifelt an der Idee.|الشخص يشك في الفكرة.|Bnadem icekka deg tiktit.|hoeren
+schreiben|يكتب|aru|In 30 Minuten eine E-Mail schreiben.|كتابة رسالة في 30 دقيقة.|Tira n email deg 30 n dqayeq.|schreiben
+der schriftliche Ausdruck|التعبير الكتابي|asenfel s tira|Schriftlicher Ausdruck bringt 45 Punkte.|التعبير الكتابي فيه 45 نقطة.|Asenfel s tira ɣur-s 45 n tneqqiḍin.|schreiben
+die E-Mail|الرسالة الإلكترونية|email|Die Aufgabe ist eine informelle oder halbformelle E-Mail.|المهمة رسالة غير رسمية أو شبه رسمية.|Tawuri d email ur nelli tunṣibt neɣ d azgen-unṣib.|schreiben
+der Leitpunkt|نقطة المحتوى|taneqqiṭ n usentel|Alle vier Leitpunkte müssen im Text stehen.|يجب أن تظهر النقط الأربع كلها في النص.|Akk 4 n tneqqiḍin ittxessa ad ilint deg uḍris.|schreiben
+die Anrede|عبارة الافتتاح|azul n tazwara|Informell: Hallo oder Liebe. Halbformell: Sehr geehrte.|غير رسمي: Hallo أو Liebe. شبه رسمي: Sehr geehrte.|Ur tunṣibt: Hallo neɣ Liebe. Azgen-unṣib: Sehr geehrte.|schreiben
+der Gruß|عبارة الختام|azul n taggara|Viele Grüße ist informell.|Viele Grüße ختام غير رسمي.|Viele Grüße ur d tunṣibt.|schreiben
+der Betreff|الموضوع|asentel n tebrat|Ein kurzer Betreff macht die E-Mail klar.|موضوع قصير يجعل الرسالة واضحة.|Asentel awezzlan ittarra email d ameɛqul.|schreiben
+informell|غير رسمي|ur tunṣibt|An Freunde schreibt man informell mit du.|للأصدقاء الكتابة غير رسمية بـ du.|I imeddukal tira ur tunṣibt s du.|schreiben
+halbformell|شبه رسمي|azgen-unṣib|An eine Schule schreibt man halbformell mit Sie.|للمدرسة الكتابة شبه رسمية بـ Sie.|I uɣerbaz tira azgen-unṣib s Sie.|schreiben
+die Einleitung|المقدمة|tazwara|In der Einleitung steht der Grund der E-Mail.|في المقدمة سبب الرسالة.|Deg tezwara tella ssebba n email.|schreiben
+der Schluss|الخاتمة|taggara|Im Schluss steht die Bitte um Antwort.|في الخاتمة طلب الرد.|Deg taggara asuter n tiririt.|schreiben
+bitten um|يطلب|suter|Die E-Mail bittet um eine Antwort bis Freitag.|الرسالة تطلب ردا قبل الجمعة.|Email isuter tiririt send n ljemɛa.|schreiben
+vorschlagen|يقترح|sumer|Ein Vorschlag für das Wochenende steht im Text.|اقتراح لنهاية الأسبوع موجود في النص.|Asumer i taggara n ssimana yura deg uḍris.|schreiben
+sich entschuldigen|يعتذر|ḍleb ssmaḥ|Eine Entschuldigung für die Absage ist höflich.|الاعتذار عن الإلغاء من الأدب.|Aḍlab n ssmaḥ ɣef ubṭal d lḥarma.|schreiben
+danken|يشكر|ini tanemmirt|Am Anfang für die letzte E-Mail danken.|الشكر في البداية على الرسالة السابقة.|Tanemmirt deg tazwara ɣef email iɛeddan.|schreiben
+die Reihenfolge|الترتيب|asettef|Eine klare Reihenfolge hilft beim Schreiben.|الترتيب الواضح يساعد في الكتابة.|Asettef ameɛqul iɛawen deg tira.|schreiben
+ungefähr 100 Wörter|حوالي 100 كلمة|qrib 100 n wawal|Ein guter Text hat oft 80 bis 120 Wörter.|النص الجيد غالبا بين 80 و120 كلمة.|Aḍris yelhan aṭas n tikkal gar 80 d 120 n wawal.|schreiben
+die Bewertung|التقييم|asekyed|Schreiben bewertet Inhalt, Aufbau und Sprache.|الكتابة تقيّم المحتوى والتنظيم واللغة.|Tira tessekyed agbur, asettef d tutlayt.|schreiben
+der Inhalt|المحتوى|agbur|Fehlt ein Leitpunkt, fehlen Inhaltspunkte.|إذا نقصت نقطة محتوى تنقص نقط التقييم.|Ma yella taneqqiṭ texṣer, xṣent tneqqiḍin n ugbur.|schreiben
+der Aufbau|التنظيم|asettef n uḍris|Anrede, Absätze und Gruß gehören zum Aufbau.|الافتتاح والفقرات والختام من التنظيم.|Azul, tiseqqar, d uzul n taggara n usettef.|schreiben
+die Sprache|اللغة|tutlayt|Kurze, klare Sätze sind besser als schwere Sätze.|الجمل القصيرة الواضحة أفضل من الجمل الثقيلة.|Tifyar tiwezzlanin timeɛqulin ḥsen n tifyar ẓẓayen.|schreiben

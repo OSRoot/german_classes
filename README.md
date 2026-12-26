@@ -1,17 +1,21 @@
 # TELC B1 Schriftlich — Nador
 
-Study kit for the **written** TELC Deutsch B1 exam after **Sprechen** is already passed.
+Übungsmaterial für die **schriftliche** Prüfung telc Deutsch B1, nachdem **Sprechen** bereits bestanden ist.
 
-Every German explanation is translated on the same page into:
+Jeder deutsche Erklärungssatz steht auf derselben Seite auch auf:
 
-- Nador Darija (Arabic script)
-- Nador Tmaziɣt / Tarifit (Latin script)
+- Nador Darija (arabische Schrift)
+- Nador Tmaziɣt / Tarifit (lateinische Schrift)
+
+Die Übersetzungen sind unpersönlich gehalten: Prüfungssprache, keine direkte Anrede.
 
 ## Live site
 
-After GitHub Pages is enabled from the `main` branch root:
+Nach Aktivierung von GitHub Pages (`main` / root):
 
-https://osama770.github.io/german_exam_2026/
+https://osroot.github.io/german_classes/
+
+Repository: https://github.com/OSRoot/german_classes
 
 ## Local preview
 
@@ -19,16 +23,16 @@ https://osama770.github.io/german_exam_2026/
 python -m http.server 8080
 ```
 
-Open http://localhost:8080
+http://localhost:8080
 
-## Contents
+## Inhalt
 
-- `index.html` exam map
-- `lesen.html` Leseverstehen
-- `bausteine.html` Sprachbausteine
-- `hoeren.html` Hörverstehen + YouTube playlist
-- `schreiben.html` letter / email
-- `wortschatz.html` exam vocabulary
-- `pdfs/` printable PDFs with the same translations
+- `index.html` offizieller Aufbau, Punkte, 14-Tage-Plan
+- `lesen.html` Teil 1–3 im Prüfungsformat
+- `bausteine.html` Grammatik und Wortschatzlücken
+- `hoeren.html` Ablauf, Fallen, ein Player für 24 Übungstests
+- `schreiben.html` 4 Leitpunkte, informell und halbformell
+- `wortschatz.html` Wörter mit Bedeutung und Beispiel
+- `pdfs/` dieselben Inhalte zum Drucken
 
-Listening audio stays on the original YouTube playlist by Orhan Yigit. This project is unofficial exam practice, not TELC material.
+Hörtexte: Playlist von Orhan Yigit. Dieses Projekt ist inoffizielle Übung, kein telc-Material.

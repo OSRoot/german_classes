@@ -30,7 +30,7 @@
       .join("");
     return (
       '<header class="topbar"><div class="wrap">' +
-      '<a class="brand" href="index.html">TELC B1 Schriftlich<small>Lesen · Hören · Schreiben · Sprechen schon bestanden</small></a>' +
+      '<a class="brand" href="index.html">TELC B1 Schriftlich<small>Leseverstehen · Sprachbausteine · Hörverstehen · Schriftlicher Ausdruck</small></a>' +
       '<nav class="nav">' + nav + "</nav></div></header>"
     );
   }
@@ -40,7 +40,8 @@
       '<div class="wrap"><div class="toolbar">' +
       '<button class="chip on" data-toggle="da" type="button">Darija</button>' +
       '<button class="chip on" data-toggle="tf" type="button">Tmaziɣt</button>' +
-      '<a class="chip" href="pdfs.html">PDF download</a>' +
+      '<a class="chip" href="wortschatz.html">Wortschatz</a>' +
+      '<a class="chip" href="pdfs.html">PDF</a>' +
       "</div></div>"
     );
   }
@@ -49,11 +50,11 @@
     return (
       '<footer class="wrap footer">' +
       tri(
-        "Jeder deutsche Satz auf dieser Seite steht auch auf Darija aus Nador und auf Tmaziɣt aus Nador.",
-        "كل جملة بالألمانية هنا مشروحة بدارجة الناظور وبتمازيغت الناظور.",
-        "Kra n tefyirt s Talmanit da, tettwafassar s Ddarija n Naḍor d Tmaziɣt n Naḍor."
+        "Jeder deutsche Satz steht auf derselben Seite auch auf Darija aus Nador und auf Tmaziɣt aus Nador.",
+        "كل جملة بالألمانية كتكون ف نفس الصفحة حتى بدارجة الناظور وبتمازيغت الناظور.",
+        "Kra n tefyirt s Talmanit tella deg yiwet n tesna ula s Ddarija n Naḍor d Tmaziɣt n Naḍor."
       ) +
-      "<p>Übungen im TELC-B1-Format. Kein offizielles TELC-Material. Hörtexte bleiben auf YouTube beim Lehrer Orhan Yigit.</p>" +
+      "<p>Übungen im Format telc Deutsch B1. Kein offizielles telc-Material.</p>" +
       "</footer>"
     );
   }
@@ -132,5 +133,130 @@
   window.fillTri = function (selector, de, da, tf) {
     const el = document.querySelector(selector);
     if (el) el.innerHTML = tri(de, da, tf);
+  };
+
+  const CAT_LABEL = {
+    alle: "Alle",
+    pruefung: "Prüfung",
+    lesen: "Lesen",
+    grammatik: "Grammatik",
+    zeit: "Zeit",
+    wohnen: "Wohnen",
+    arbeit: "Arbeit",
+    verkehr: "Verkehr",
+    gesundheit: "Gesundheit",
+    einkaufen: "Einkaufen",
+    essen: "Essen",
+    alltag: "Alltag",
+    hoeren: "Hören",
+    schreiben: "Schreiben",
+    familie: "Familie",
+    schule: "Schule",
+    medien: "Medien",
+    umwelt: "Umwelt"
+  };
+
+  window.mountVocab = function (root, words) {
+    const box = typeof root === "string" ? document.querySelector(root) : root;
+    const cats = ["alle"].concat(Array.from(new Set(words.map(function (w) { return w.cat; }))));
+    box.innerHTML =
+      '<input class="search" id="vocab-search" type="text" placeholder="Suche: Wohnung, Prüfung, weil...">' +
+      '<div class="toolbar" id="vocab-cats"></div>' +
+      '<p class="muted" id="vocab-count"></p>' +
+      '<div class="vocab-grid" id="vocab-grid"></div>';
+    let cat = "alle";
+    function draw() {
+      const q = (document.getElementById("vocab-search").value || "").toLowerCase();
+      const list = words.filter(function (w) {
+        const hay = (w.de + " " + w.da + " " + w.tf + " " + w.exDe + " " + w.exDa + " " + w.exTf).toLowerCase();
+        return (cat === "alle" || w.cat === cat) && (!q || hay.indexOf(q) !== -1);
+      });
+      document.getElementById("vocab-count").textContent = list.length + " Wörter";
+      document.getElementById("vocab-cats").innerHTML = cats.map(function (c) {
+        return '<button class="chip' + (c === cat ? " on" : "") + '" type="button" data-cat="' + c + '">' +
+          (CAT_LABEL[c] || c) + "</button>";
+      }).join("");
+      document.getElementById("vocab-grid").innerHTML = list.map(function (w) {
+        return (
+          '<article class="vocab-card"><h3>' + w.de + "</h3>" +
+          '<p class="muted">' + (CAT_LABEL[w.cat] || w.cat) + "</p>" +
+          '<p class="vocab-mean da" lang="ar" dir="rtl"><span class="tag">دارجة الناظور</span>' + w.da + "</p>" +
+          '<p class="vocab-mean tf" lang="rif"><span class="tag">Tmaziɣt n Naḍor</span>' + w.tf + "</p>" +
+          '<p class="muted">Beispiel</p>' +
+          tri(w.exDe, w.exDa, w.exTf) +
+          "</article>"
+        );
+      }).join("");
+    }
+    box.addEventListener("click", function (ev) {
+      const btn = ev.target.closest("[data-cat]");
+      if (!btn) return;
+      cat = btn.dataset.cat;
+      draw();
+    });
+    document.getElementById("vocab-search").addEventListener("input", draw);
+    draw();
+  };
+
+  window.mountPlayer = function (listSel, stageSel, videos) {
+    const list = document.querySelector(listSel);
+    const stage = document.querySelector(stageSel);
+    let current = 0;
+    const meta = document.querySelector("#player-meta");
+    function paintList() {
+      list.innerHTML = videos.map(function (v, i) {
+        return '<button type="button" data-i="' + i + '" class="' + (i === current ? "active" : "") + '"><b>' +
+          (i + 1) + ".</b> " + v.title + "</button>";
+      }).join("");
+    }
+    function paintMeta() {
+      if (!meta) return;
+      const v = videos[current];
+      meta.innerHTML =
+        "<h3>" + (current + 1) + " / " + videos.length + " · " + v.title + "</h3>" +
+        '<div class="player-actions">' +
+        '<button class="btn ghost" type="button" data-step="-1">Zurück</button>' +
+        '<button class="btn" type="button" data-play="1">Abspielen</button>' +
+        '<button class="btn ghost" type="button" data-step="1">Weiter</button>' +
+        '<a class="btn secondary" href="https://www.youtube.com/watch?v=' + v.id +
+        '" target="_blank" rel="noopener">YouTube</a></div>';
+    }
+    function paintStage(play) {
+      const v = videos[current];
+      if (play) {
+        stage.innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/' + v.id +
+          '?rel=0&modestbranding=1&autoplay=1" title="' + v.title +
+          '" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>';
+      } else {
+        stage.innerHTML = '<div class="player-poster" id="play-now"><img src="https://i.ytimg.com/vi/' + v.id +
+          '/hqdefault.jpg" alt=""><span>Abspielen</span></div>';
+      }
+      paintMeta();
+    }
+    function go(step, play) {
+      current = (current + step + videos.length) % videos.length;
+      paintList();
+      paintStage(play);
+    }
+    list.addEventListener("click", function (ev) {
+      const btn = ev.target.closest("[data-i]");
+      if (!btn) return;
+      current = Number(btn.dataset.i);
+      paintList();
+      paintStage(true);
+    });
+    stage.addEventListener("click", function (ev) {
+      if (ev.target.closest("#play-now")) paintStage(true);
+    });
+    if (meta) {
+      meta.addEventListener("click", function (ev) {
+        const step = ev.target.closest("[data-step]");
+        const play = ev.target.closest("[data-play]");
+        if (step) go(Number(step.dataset.step), true);
+        if (play) paintStage(true);
+      });
+    }
+    paintList();
+    paintStage(false);
   };
 })();

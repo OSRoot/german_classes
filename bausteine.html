@@ -9,153 +9,199 @@
 <body data-page="bausteine">
   <main class="wrap">
     <section class="hero">
-      <div class="kicker">Sprachbausteine · 30 Punkte</div>
-      <h1>Lücken füllen: Grammatik und Wortschatz</h1>
+      <div class="kicker">Sprachbausteine · 30 Punkte · im 90-Minuten-Block mit Lesen</div>
+      <h1>Teil 1 Grammatik, Teil 2 Wortschatz</h1>
       <div id="intro"></div>
     </section>
 
     <section class="card">
-      <h2>Teil 1 · a / b / c</h2>
+      <h2>Teil 1 · Grammatik · 10 Aufgaben · 15 Punkte</h2>
       <div id="t1"></div>
+      <div class="model">Liebe Frau Berger,
+
+ich schreibe Ihnen, .....1..... ich im Mai umziehen möchte. Die neue Wohnung liegt näher an meiner Arbeit, .....2..... ich morgens weniger Zeit im Bus verbringe.
+
+Leider kann ich den alten Mietvertrag nicht allein kündigen, .....3..... meine Schwester mit im Vertrag steht. Nur .....4..... wir beide unterschreiben, ist die Kündigung gültig.
+
+Könnten Sie mir bitte sagen, .....5..... eine schriftliche Kündigung per E-Mail reicht? Ich wäre Ihnen dankbar, .....6..... Sie mir die genaue Frist nennen.
+
+Im Moment warte ich noch .....7..... eine Antwort vom Vermieter. Falls die Wohnung früher frei wird, muss ich den Umzug .....8..... .
+
+Bitte schicken Sie .....9..... die Unterlagen bis Freitag. Vielen Dank .....10..... Ihre Hilfe.
+
+Mit freundlichen Grüßen
+Samira Haddad</div>
+      <div id="t1-tr"></div>
       <div id="quiz-sb1"></div>
+      <div class="key" id="ans1"></div>
     </section>
 
     <section class="card">
-      <h2>Teil 2 · Wörter aus der Liste</h2>
+      <h2>Teil 2 · Wortschatz · 10 Aufgaben · 15 Punkte</h2>
       <div id="t2"></div>
       <div class="model">Heute nutzen viele Menschen .....1..... jeden Tag.
-Hier kann man Nachrichten schreiben, Fotos teilen .....2..... .
-Es gibt Apps, wo man Freunde mit .....3..... findet.
-Beziehungen, die ohne Internet .....4..... .
-Ein Videoanruf: Man sieht das Gesicht und kann .....5..... .
-Es gibt Fake-Profile .....6..... .
-Das Internet ist schnell, günstig und .....7..... .
-Man kann zusammen lachen und mehr .....8..... .
-Aber .....9..... brauchen auch Zeit im echten Leben.
-Man sollte .....10....., aber auch Freunde persönlich treffen.
-
-A echte Beziehungen
-B online Kontakt halten
-D das Internet
-E Gefühle zeigen
-F nicht möglich wären
-G immer verfügbar
-H oder anrufen
-J denselben Interessen
-L und Betrug
-M direkt reagieren</div>
-      <div id="ans2"></div>
+Hier kann man Nachrichten schreiben, Fotos teilen .....2..... Videos ansehen.
+Es gibt Gruppen, in denen man Leute mit .....3..... Interessen findet.
+Manche Beziehungen wären ohne Internet .....4..... .
+Bei einem Videoanruf sieht man das Gesicht und kann .....5..... .
+Trotzdem gibt es Fake-Profile und .....6..... .
+Das Netz ist schnell, günstig und oft .....7..... .
+Man kann zusammen lachen und Gefühle .....8..... .
+Aber echte Freundschaften brauchen auch Zeit .....9..... den Bildschirm.
+Deshalb sollte man online Kontakt halten, .....10..... Freunde auch persönlich treffen.</div>
+      <div class="model">a echte
+b und
+c das Internet
+d denselben
+e nicht möglich
+f oder
+g direkt reagieren
+h immer verfügbar
+i vor
+j aber auch
+k zeigen
+l Betrug
+m im
+n weil
+o ohne</div>
+      <div id="t2-tr"></div>
+      <div id="quiz-sb2"></div>
+      <div class="key" id="ans2"></div>
     </section>
 
     <section class="card">
-      <h2>Kleine Grammatik-Hilfe</h2>
+      <h2>Grammatik, die oft in den Lücken steht</h2>
       <div id="g1"></div>
       <div id="g2"></div>
       <div id="g3"></div>
       <div id="g4"></div>
+      <div id="g5"></div>
+      <div id="g6"></div>
+      <div id="g7"></div>
+      <div id="g8"></div>
     </section>
   </main>
   <script src="js/ui.js"></script>
   <script>
     fillTri("#intro",
-      "Diese Lücken gehören zu denselben 90 Minuten wie Lesen. Zuerst den ganzen Satz lesen, dann wählen.",
-      "هاد الفراغات ف نفس الـ 90 دقيقة مع القراءة. قرا الجملة كاملة اللول، من بعد اختار.",
-      "Tilemma-agi deg 90 n dqayeq akked Lesen. Ɣer tafyirt akk d amezwaru, ssyen fren."
+      "Sprachbausteine gehören zu denselben 90 Minuten wie Lesen. Teil 1 prüft Grammatik mit a/b/c. Teil 2 prüft Wortschatz: 15 Wörter, 10 Lücken, jedes Wort nur einmal.",
+      "القواعد في نفس 90 دقيقة مع القراءة. الجزء 1 يختبر القواعد بـ a/b/c. الجزء 2 يختبر المفردات: 15 كلمة، 10 فراغات، كل كلمة مرة واحدة.",
+      "Sprachbausteine deg 90 n dqayeq akked Lesen. Teil 1 ittziri tajerrumt s a/b/c. Teil 2 ittziri awal: 15 n wawal, 10 n tlemma, kra n wawal yiwet n tikkelt."
     );
     fillTri("#t1",
-      "Teil 1 prüft Grammatik: Verbform, Präposition, Verbindungswort, Pronomen.",
-      "الجزء 1 كيختبر القواعد: تصريف الفعل، حرف الجر، الرابط، الضمير.",
-      "Teil 1 ittziri tajerrumt: asefti n umyag, tanzeɣt, amassay, ameqqim."
+      "Zuerst den ganzen Satz lesen, dann a, b oder c wählen. Auf Verbform, Präposition, Verbindungswort und Pronomen achten.",
+      "أولا قراءة الجملة كاملة، ثم اختيار a أو b أو c. الانتباه لتصريف الفعل وحرف الجر وأداة الربط والضمير.",
+      "Amezwaru taɣuri n tefyirt akk, ssyen afran n a, b neɣ c. Tamawt i usefti n umyag, tanzeɣt, amassay d umeqqim."
+    );
+    fillTri("#t1-tr",
+      "Der Brief fragt das Wohnungsamt nach der Kündigung. Die neue Wohnung liegt näher an der Arbeit. Die Schwester steht auch im Vertrag, deshalb müssen beide unterschreiben. Die Schreiberin fragt, ob eine E-Mail reicht und wie lang die Frist ist.",
+      "الرسالة تسأل مكتب السكن عن فسخ العقد. السكن الجديد أقرب إلى العمل. الأخت أيضا في العقد، لذلك يجب أن يوقع الاثنان. الكاتبة تسأل هل يكفي البريد الإلكتروني وما طول المهلة.",
+      "Tabrat tesseqsa lbiru n tnezduɣt ɣef ufsex n leɛqed. Axxam amaynut iqreb ɣer lxedmet. Ultma ula d nettat deg leɛqed, dɣa ittxessa ad silyen i sin. Tameskart tesseqsa ma yella email iqedd d wamek tella tawala."
+    );
+    fillTri("#ans1",
+      "Lösungen Teil 1: 1b weil, 2c sodass, 3a weil, 4c wenn, 5b ob, 6a wenn, 7b auf, 8c vorziehen, 9a mir, 10b für.",
+      "حلول الجزء 1: 1b weil، 2c sodass، 3a weil، 4c wenn، 5b ob، 6a wenn، 7b auf، 8c vorziehen، 9a mir، 10b für.",
+      "Tifrat Teil 1: 1b weil, 2c sodass, 3a weil, 4c wenn, 5b ob, 6a wenn, 7b auf, 8c vorziehen, 9a mir, 10b für."
     );
     fillTri("#t2",
-      "Diese Übung kommt aus den Oxford-Schulnotizen: Kontakte und Beziehungen online. Jedes Wort passt nur einmal.",
-      "هاد التمرين من مذكرة أوكسفورد: العلاقات عبر الإنترنت. كل كلمة كتستعمل مرة وحدة.",
-      "Aselmed-agi yusa-d seg tira n Oxford: Kontakte online. Kra n wawal ittwaseqdac yiwet n tikkelt."
+      "Zuerst den Satz ohne Lücke verstehen. Dann ein Wort aus der Liste wählen. Jedes Wort passt nur einmal. Fünf Wörter bleiben übrig.",
+      "أولا فهم الجملة بدون الفراغ. ثم اختيار كلمة من القائمة. كل كلمة مرة واحدة. خمس كلمات تبقى.",
+      "Amezwaru lfahm n tefyirt bla tilemt. Ssyen afran n wawal seg tebdart. Kra n wawal yiwet n tikkelt. Semmus n wawal ad qqimen."
+    );
+    fillTri("#t2-tr",
+      "Viele Menschen nutzen das Internet jeden Tag, um Nachrichten zu schreiben, Fotos zu teilen oder Videos anzusehen. In Gruppen findet man Leute mit denselben Interessen. Manche Beziehungen wären ohne Internet nicht möglich. Beim Videoanruf sieht man das Gesicht und kann direkt reagieren. Fake-Profile und Betrug gibt es trotzdem. Echte Freundschaften brauchen auch Zeit ohne den Bildschirm, deshalb sollte man Freunde auch persönlich treffen.",
+      "كثير من الناس يستعملون الإنترنت كل يوم لكتابة الرسائل ومشاركة الصور أو مشاهدة الفيديو. في المجموعات يوجد أشخاص بنفس الاهتمامات. بعض العلاقات كانت ستكون غير ممكنة بدون الإنترنت. في مكالمة الفيديو يظهر الوجه ويمكن الرد مباشرة. الحسابات المزيفة والاحتيال موجودة رغم ذلك. الصداقة الحقيقية تحتاج أيضا وقتا بدون الشاشة، لذلك ينبغي لقاء الأصدقاء شخصيا أيضا.",
+      "Aṭas n yemdanen seqdacen internet ku ass i tira n tebratin, abḍu n tewlafin neɣ timeẓriwt n video. Deg terbaɛin llan medden s yiwen n lḥewwas. Kra n wassayen ur zmiren ad ilin bla internet. Deg usiwel s video iban udem u tezmer tiririt tusridt. Imukan n lekdeb d ukellex mazal llan. Tameddakkelt n tidet tettxessa ula lweqt bla agdil, dɣa ilaq amuger n yimeddukal s wudem."
     );
     fillTri("#ans2",
-      "Lösungen: 1D 2H 3J 4F 5M 6L 7G 8E 9A 10B.",
-      "الأجوبة: 1D 2H 3J 4F 5M 6L 7G 8E 9A 10B.",
-      "Tiririt: 1D 2H 3J 4F 5M 6L 7G 8E 9A 10B."
+      "Lösungen Teil 2: 1c das Internet, 2f oder, 3d denselben, 4e nicht möglich, 5g direkt reagieren, 6l Betrug, 7h immer verfügbar, 8k zeigen, 9o ohne, 10j aber auch. Übrig: a echte, b und, i vor, m im, n weil.",
+      "حلول الجزء 2: 1c das Internet، 2f oder، 3d denselben، 4e nicht möglich، 5g direkt reagieren، 6l Betrug، 7h immer verfügbar، 8k zeigen، 9o ohne، 10j aber auch. الباقي: a echte، b und، i vor، m im، n weil.",
+      "Tifrat Teil 2: 1c das Internet, 2f oder, 3d denselben, 4e nicht möglich, 5g direkt reagieren, 6l Betrug, 7h immer verfügbar, 8k zeigen, 9o ohne, 10j aber auch. I d-iqqimen: a echte, b und, i vor, m im, n weil."
     );
     fillTri("#g1",
-      "weil = Grund. Das Verb steht am Ende. Ich bleibe zu Hause, weil ich krank bin.",
-      "weil = حيت. الفعل كيمشي لآخر الجملة. كنبقى فالدار حيت أنا مريض.",
-      "weil = minzi. Amyag ittru ɣer taggara. Ttɣimiɣ deg uxxam, minzi uḍneɣ."
+      "weil nennt den Grund. Das Verb steht am Ende: ..., weil ich umziehen möchte.",
+      "weil تعطي السبب. الفعل في آخر الجملة.",
+      "weil tettak ssebba. Amyag ɣer taggara."
     );
     fillTri("#g2",
-      "obwohl = Gegensatz. Es ist kalt, obwohl die Sonne scheint.",
-      "obwohl = واخا. الجو بارد، واخا الشمس باينة.",
-      "obwohl = ɣas. Semmid, ɣas tafukt tban."
+      "obwohl nennt einen Gegensatz. Obwohl es regnet, bleibt der Markt offen.",
+      "obwohl تعطي العكس. رغم المطر يبقى السوق مفتوحا.",
+      "obwohl tettak anemgal. Ɣas tettwet lehwa, ssuq yeqqim yelli."
     );
     fillTri("#g3",
-      "deshalb = Folge. Ich bin müde, deshalb schlafe ich.",
-      "deshalb = داكشي علاش. أنا عيان، داكشي علاش كننعس.",
-      "deshalb = s uyenni. Ɛegguɣ, s uyenni tteṭṭseɣ."
+      "deshalb nennt die Folge. Nach deshalb steht das Verb an Position 2. sodass steht im Nebensatz, das Verb am Ende.",
+      "deshalb تعطي النتيجة. بعدها الفعل في المرتبة 2. sodass في الجملة الفرعية والفعل في الآخر.",
+      "deshalb tettak agmuḍ. Deffir deshalb amyag deg umḍiq 2. sodass deg tefyirt tameẓẓuyt, amyag ɣer taggara."
     );
     fillTri("#g4",
-      "warten auf + Akkusativ. Ich warte auf den Bus.",
-      "warten auf = تسنى. كنتسنى الطوبيس.",
-      "warten auf = raji. Trajiɣ ɣef ubus."
+      "ob steht nach fragen oder sagen, wenn die Antwort ja oder nein sein kann: ..., ob eine E-Mail reicht.",
+      "ob تأتي بعد السؤال أو القول عندما يكون الجواب نعم أو لا.",
+      "ob tettas-d deffir useqsi neɣ nenna, ma yella tiririt d ih neɣ uhu."
+    );
+    fillTri("#g5",
+      "wenn nennt eine Bedingung: Nur wenn beide unterschreiben, ist die Kündigung gültig.",
+      "wenn تعطي شرطا: فقط إذا وقع الاثنان يصبح الفسخ صالحا.",
+      "wenn tettak ccerḍ: kan ma yella silyen i sin, afsex iṣeḥḥa."
+    );
+    fillTri("#g6",
+      "warten auf + Akkusativ: auf eine Antwort warten.",
+      "warten auf مع النصب: انتظار الجواب.",
+      "warten auf d ukkusativ: araji n tiririt."
+    );
+    fillTri("#g7",
+      "Modalverben: können, müssen, wollen, sollen, dürfen, mögen. Das zweite Verb steht als Infinitiv am Ende.",
+      "الأفعال المساعدة: können, müssen, wollen, sollen, dürfen, mögen. الفعل الثاني مصدر في الآخر.",
+      "Imyagen imassayen: können, müssen, wollen, sollen, dürfen, mögen. Amyag wis sin d infinitiv ɣer taggara."
+    );
+    fillTri("#g8",
+      "Trennbare Verben: vorziehen. Mit einem Modalverb bleiben die Teile zusammen: muss den Umzug vorziehen. Dankbar sein für, danken für.",
+      "الأفعال المنفصلة: vorziehen. مع فعل مساعد تبقى الأجزاء معا. dankbar für، danken für.",
+      "Imyagen ibḍan: vorziehen. Akked umyag amassay iḥricen qqimen jmiɛ. dankbar für, danken für."
     );
 
+    function abc(a, b, c) {
+      return [
+        { de: "a) " + a[0], da: "a) " + a[1], tf: "a) " + a[2] },
+        { de: "b) " + b[0], da: "b) " + b[1], tf: "b) " + b[2] },
+        { de: "c) " + c[0], da: "c) " + c[1], tf: "c) " + c[2] }
+      ];
+    }
+
     mountQuiz("#quiz-sb1", [
-      {
-        de: "Ich lerne Deutsch, _____ ich in Deutschland arbeiten möchte.",
-        da: "كنتعلم الألمانية، _____ بغيت نخدم ف ألمانيا.",
-        tf: "Ttḥeddadaɣ Talmanit, _____ xseɣ ad xedmeɣ deg Lalman.",
-        choices: [
-          { de: "weil", da: "حيت", tf: "minzi" },
-          { de: "obwohl", da: "واخا", tf: "ɣas" },
-          { de: "deshalb", da: "داكشي علاش", tf: "s uyenni" }
-        ],
-        answer: 0,
-        whyDe: "weil gibt den Grund. Das Verb steht am Ende: weil ich arbeiten möchte.",
-        whyDa: "weil كتعطي السبب. الفعل فالآخر.",
-        whyTf: "weil tettak ssebba. Amyag ɣer taggara."
-      },
-      {
-        de: "_____ es regnet, gehe ich spazieren.",
-        da: "_____ كطيح الشتا، كنخرج نتمشى.",
-        tf: "_____ tettwet lehwa, ttffɣeɣ ad ḥewwseɣ.",
-        choices: [
-          { de: "Weil", da: "حيت", tf: "Minzi" },
-          { de: "Obwohl", da: "واخا", tf: "Ɣas" },
-          { de: "Deshalb", da: "داكشي علاش", tf: "S uyenni" }
-        ],
-        answer: 1,
-        whyDe: "Obwohl zeigt einen Gegensatz: Regen, aber trotzdem spazieren.",
-        whyDa: "obwohl كتبين العكس: شتا، ولكن مع ذلك تمشية.",
-        whyTf: "obwohl teskan-d anemgal: lehwa, maca ad ḥewwseɣ."
-      },
-      {
-        de: "Ich warte _____ den Zug.",
-        da: "كنتسنى _____ القطار.",
-        tf: "Trajiɣ _____ ɣef tmacint.",
-        choices: [
-          { de: "für", da: "ل", tf: "i" },
-          { de: "auf", da: "على", tf: "ɣef" },
-          { de: "mit", da: "مع", tf: "akked" }
-        ],
-        answer: 1,
-        whyDe: "Man sagt: warten auf + Akkusativ.",
-        whyDa: "كنقولو: warten auf.",
-        whyTf: "Neqqar: warten auf."
-      },
-      {
-        de: "Gestern _____ ich keine Zeit.",
-        da: "البارح _____ ما كانش عندي الوقت.",
-        tf: "Iḍelli _____ ur ɣuri lweqt.",
-        choices: [
-          { de: "habe", da: "عندي دابا", tf: "ɣuri ruxu" },
-          { de: "hatte", da: "كان عندي", tf: "illa ɣuri" },
-          { de: "haben", da: "عندنا", tf: "ɣerneɣ" }
-        ],
-        answer: 1,
-        whyDe: "Gestern braucht Vergangenheit: ich hatte.",
-        whyDa: "البارح خاص الماضي: ich hatte.",
-        whyTf: "Iḍelli ittxessa izri: ich hatte."
-      }
-    ], "bausteine");
+      { de: "Lücke 1", da: "أكتب إليكم ..... أريد الانتقال في مايو.", tf: "Ttaruɣ-awen-d ..... xseɣ ad rḥleɣ deg mayyu.", promptDe: "ich schreibe Ihnen, _____ ich im Mai umziehen möchte.", choices: abc(["obwohl","واخا","ɣas"],["weil","لأن","minzi"],["deshalb","لذلك","s uyenni"]), answer: 1, whyDe: "weil nennt den Grund. Das Verb möchte steht am Ende.", whyDa: "weil تعطي السبب. الفعل في الآخر.", whyTf: "weil tettak ssebba. Amyag ɣer taggara." },
+      { de: "Lücke 2", da: "السكن أقرب إلى العمل، ..... أقضي وقتا أقل في الحافلة.", tf: "Axxam iqreb ɣer lxedmet, ..... sɛeddayeɣ drus n lweqt deg ubus.", promptDe: "näher an meiner Arbeit, _____ ich morgens weniger Zeit im Bus verbringe.", choices: abc(["obwohl","واخا","ɣas"],["weil","لأن","minzi"],["sodass","بحيث","almi"]), answer: 2, whyDe: "sodass nennt die Folge. Das Verb verbringe steht am Ende.", whyDa: "sodass تعطي النتيجة. الفعل في الآخر.", whyTf: "sodass tettak agmuḍ. Amyag ɣer taggara." },
+      { de: "Lücke 3", da: "لا يمكن فسخ العقد وحدي، ..... أختي أيضا في العقد.", tf: "Ur zmireɣ ad fsexɣ leɛqed weḥd, ..... ultma ula d nettat deg leɛqed.", promptDe: "nicht allein kündigen, _____ meine Schwester mit im Vertrag steht.", choices: abc(["weil","لأن","minzi"],["obwohl","واخا","ɣas"],["oder","أو","neɣ"]), answer: 0, whyDe: "weil: Die Schwester steht im Vertrag, deshalb reicht eine Unterschrift nicht.", whyDa: "weil: الأخت في العقد، لذلك توقيع واحد لا يكفي.", whyTf: "weil: ultma deg leɛqed, dɣa yiwen usayen ur iqedd." },
+      { de: "Lücke 4", da: "فقط ..... نوقع نحن الاثنان، يصبح الفسخ صالحا.", tf: "Kan ..... ad nsayen i sin, afsex iṣeḥḥa.", promptDe: "Nur _____ wir beide unterschreiben, ist die Kündigung gültig.", choices: abc(["obwohl","واخا","ɣas"],["deshalb","لذلك","s uyenni"],["wenn","إذا","ma yella"]), answer: 2, whyDe: "Nur wenn beide unterschreiben, gilt die Kündigung.", whyDa: "فقط إذا وقع الاثنان يصبح الفسخ صالحا.", whyTf: "Kan ma yella silyen i sin, afsex iṣeḥḥa." },
+      { de: "Lücke 5", da: "هل يمكن القول ..... يكفي فسخ مكتوب عبر البريد الإلكتروني؟", tf: "Ma yella tzemrem ad tinim ..... afsex s tira s email iqedd?", promptDe: "sagen, _____ eine schriftliche Kündigung per E-Mail reicht?", choices: abc(["dass","أن","belli"],["ob","هل","ma"],["weil","لأن","minzi"]), answer: 1, whyDe: "ob bedeutet hier: ja oder nein, ob die E-Mail reicht.", whyDa: "ob هنا بمعنى هل يكفي البريد الإلكتروني.", whyTf: "ob da d ma: ma yella email iqedd." },
+      { de: "Lücke 6", da: "سأكون ممتنا ..... تذكرون المهلة بدقة.", tf: "Ad iliɣ d anemmir ..... ad d-tinim tawala s telqayt.", promptDe: "dankbar, _____ Sie mir die genaue Frist nennen.", choices: abc(["wenn","إذا","ma yella"],["obwohl","واخا","ɣas"],["denn","لأن","acku"]), answer: 0, whyDe: "wenn Sie die Frist nennen: höfliche Bedingung.", whyDa: "wenn: شرط مهذب.", whyTf: "wenn: ccerḍ s lḥarma." },
+      { de: "Lücke 7", da: "ما زال الانتظار ..... جواب المالك.", tf: "Mazal araji ..... tiririt n bab n uxxam.", promptDe: "warte ich noch _____ eine Antwort vom Vermieter.", choices: abc(["für","ل","i"],["auf","على","ɣef"],["mit","مع","akked"]), answer: 1, whyDe: "warten auf + Akkusativ.", whyDa: "warten auf.", whyTf: "warten auf." },
+      { de: "Lücke 8", da: "إذا أصبح السكن فارغا أبكر، يجب تقديم موعد الانتقال.", tf: "Ma yella axxam yuɣal d ilem zik, ittxessa asizwer n urḥal.", promptDe: "muss ich den Umzug _____.", choices: abc(["vor","قبل","send"],["ziehen","أسحب","jbed"],["vorziehen","يقدّم","zwer"]), answer: 2, whyDe: "Nach muss steht der Infinitiv: vorziehen.", whyDa: "بعد muss يأتي المصدر: vorziehen.", whyTf: "Deffir muss infinitiv: vorziehen." },
+      { de: "Lücke 9", da: "المرجو إرسال الوثائق ..... قبل الجمعة.", tf: "Tuzna n yisemliyen ..... send n ljemɛa.", promptDe: "Bitte schicken Sie _____ die Unterlagen bis Freitag.", choices: abc(["mir","لي","iyi"],["mich","ني","iyi weḥd"],["ich","أنا","nekk"]), answer: 0, whyDe: "jemandem etwas schicken: mir im Dativ.", whyDa: "أرسل شيئا لشخص: mir في الجر.", whyTf: "azen kra i yiwen: mir deg udativ." },
+      { de: "Lücke 10", da: "شكرا ..... المساعدة.", tf: "Tanemmirt ..... tallelt.", promptDe: "Vielen Dank _____ Ihre Hilfe.", choices: abc(["auf","على","ɣef"],["für","على / من أجل","ɣef"],["mit","مع","akked"]), answer: 1, whyDe: "danken für / Dank für.", whyDa: "danken für / Dank für.", whyTf: "danken für / Dank für." }
+    ], "bausteine1");
+
+    const words = [
+      ["a echte","حقيقية","tidet"],["b und","و","d"],["c das Internet","الإنترنت","internet"],
+      ["d denselben","نفس","yiwen"],["e nicht möglich","غير ممكن","ur amnid"],["f oder","أو","neɣ"],
+      ["g direkt reagieren","يرد مباشرة","err srid"],["h immer verfügbar","متاح دائما","iqreb dima"],
+      ["i vor","أمام / قبل","zdat / send"],["j aber auch","لكن أيضا","maca ula"],["k zeigen","يظهر","sken"],
+      ["l Betrug","احتيال","akellex"],["m im","في","deg"],["n weil","لأن","minzi"],["o ohne","بدون","bla"]
+    ];
+    const wChoices = words.map(function (w) {
+      return { de: w[0], da: w[1], tf: w[2] };
+    });
+    mountQuiz("#quiz-sb2", [
+      { de: "Lücke 1", da: "اليوم يستعمل كثير من الناس ..... كل يوم.", tf: "Assa aṭas n yemdanen seqdacen ..... ku ass.", promptDe: "Heute nutzen viele Menschen _____ jeden Tag.", choices: wChoices, answer: 2, whyDe: "das Internet.", whyDa: "الإنترنت.", whyTf: "internet." },
+      { de: "Lücke 2", da: "كتابة الرسائل ومشاركة الصور ..... مشاهدة الفيديو.", tf: "Tira n tebratin, abḍu n tewlafin ..... timeẓriwt n video.", promptDe: "Fotos teilen _____ Videos ansehen.", choices: wChoices, answer: 5, whyDe: "oder verbindet zwei Möglichkeiten.", whyDa: "oder تربط إمكانيتين.", whyTf: "oder teqqen snat n tmental." },
+      { de: "Lücke 3", da: "أشخاص بنفس الاهتمامات.", tf: "Medden s yiwen n lḥewwas.", promptDe: "Leute mit _____ Interessen.", choices: wChoices, answer: 3, whyDe: "denselben Interessen.", whyDa: "نفس الاهتمامات.", whyTf: "yiwen n lḥewwas." },
+      { de: "Lücke 4", da: "بعض العلاقات كانت ستكون ..... بدون الإنترنت.", tf: "Kra n wassayen ad ilin ..... bla internet.", promptDe: "Beziehungen wären ohne Internet _____.", choices: wChoices, answer: 4, whyDe: "nicht möglich.", whyDa: "غير ممكن.", whyTf: "ur amnid." },
+      { de: "Lücke 5", da: "يرى الوجه ويمكن .....", tf: "Ittwali udem u izmer ad _____.", promptDe: "sieht man das Gesicht und kann _____.", choices: wChoices, answer: 6, whyDe: "direkt reagieren.", whyDa: "الرد مباشرة.", whyTf: "tiririt srid." },
+      { de: "Lücke 6", da: "حسابات مزيفة و.....", tf: "Imukan n lekdeb d _____.", promptDe: "Fake-Profile und _____.", choices: wChoices, answer: 11, whyDe: "Betrug.", whyDa: "الاحتيال.", whyTf: "akellex." },
+      { de: "Lücke 7", da: "سريع ورخيص وغالبا .....", tf: "Arurad, rxan, u aṭas n tikkal _____.", promptDe: "schnell, günstig und oft _____.", choices: wChoices, answer: 7, whyDe: "immer verfügbar.", whyDa: "متاح دائما.", whyTf: "iqreb dima." },
+      { de: "Lücke 8", da: "الضحك معا وإظهار المشاعر.", tf: "Taḍṣa jmiɛ d uskan n iḥulfan.", promptDe: "Gefühle _____.", choices: wChoices, answer: 10, whyDe: "Gefühle zeigen.", whyDa: "إظهار المشاعر.", whyTf: "askan n iḥulfan." },
+      { de: "Lücke 9", da: "وقت ..... الشاشة.", tf: "Lweqt ..... ugdil.", promptDe: "Zeit _____ den Bildschirm.", choices: wChoices, answer: 14, whyDe: "ohne den Bildschirm.", whyDa: "بدون الشاشة.", whyTf: "bla agdil." },
+      { de: "Lücke 10", da: "البقاء على اتصال، ..... لقاء الأصدقاء شخصيا.", tf: "Aḥraz n unermis, ..... amuger n yimeddukal s wudem.", promptDe: "online Kontakt halten, _____ Freunde auch persönlich treffen.", choices: wChoices, answer: 9, whyDe: "aber auch.", whyDa: "لكن أيضا.", whyTf: "maca ula." }
+    ], "bausteine2");
   </script>
 </body>
 </html>

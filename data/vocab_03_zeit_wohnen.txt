@@ -1,0 +1,54 @@
+zuerst|أولا|d amezwaru|Zuerst kommt die Frage, dann der Hörtext.|أولا السؤال، ثم نص الاستماع.|D amezwaru aseqsi, ssyen aḍris n usmeḥses.|zeit
+danach|بعد ذلك|ssyen|Danach beginnt Teil 2.|بعد ذلك يبدأ الجزء 2.|Ssyen ad ibdu Teil 2.|zeit
+früher|سابقا|zik|Früher war das Auto die Regel.|سابقا كانت السيارة هي العادة.|Zik ṭṭumubil tella d tannumi.|zeit
+jetzt|الآن|ruxu|Jetzt fahren viele mit dem Bus.|الآن كثيرون يركبون الحافلة.|Ruxu aṭas ttalin abus.|zeit
+heute|اليوم|assa|Heute ist die Bibliothek geschlossen.|اليوم المكتبة مغلقة.|Assa tamkarḍit tqqen.|zeit
+morgen|غدا|azekka|Morgen beginnt der neue Kurs.|غدا يبدأ الكور الجديد.|Azekka ad ibdu uɣerbaz amaynut.|zeit
+gestern|أمس|iḍelli|Gestern gab es keinen Unterricht.|أمس لم يكن هناك درس.|Iḍelli ur illi uselmed.|zeit
+pünktlich|في الوقت|di lweqt|Der Zug kommt pünktlich an.|القطار يصل في الوقت.|Tamacint ad tawḍ di lweqt.|zeit
+die Verspätung|التأخير|amettel|Der Bus hat 10 Minuten Verspätung.|الحافلة متأخرة 10 دقائق.|Abus ɣur-s 10 n dqayeq n umettel.|zeit
+sofort|فورا|imiren|Eine sofortige Antwort ist nicht nötig.|الرد الفوري غير ضروري.|Tiririt imiren ur tettwaxas.|zeit
+immer|دائما|dima|Der Kurs ist immer montags.|الكور دائما يوم الاثنين.|Aɣerbaz dima ass n letnayen.|zeit
+oft|غالبا|aṭas n tikkal|Oft gibt es Stau in der Innenstadt.|غالبا يوجد زحام في وسط المدينة.|Aṭas n tikkal illa ṛṛyaḥ deg tlemmast n temdint.|zeit
+manchmal|أحيانا|tikwal|Manchmal ist das Fahrrad praktischer.|أحيانا الدراجة أسهل.|Tikwal vbilo d afessas.|zeit
+selten|نادرا|drus|Selten fällt der Unterricht aus.|نادرا ما يلغى الدرس.|Drus ma yebṭel uselmed.|zeit
+nie mehr|لم يعد|ur ɛad|Die alte Haltestelle gibt es nicht mehr.|المحطة القديمة لم تعد موجودة.|Taneɣraft taqdimt ur telli ɛad.|zeit
+die Uhrzeit|الساعة / الوقت|ssaɛa|Die Uhrzeit steht in der Anzeige.|الوقت مكتوب في الإعلان.|Ssaɛa tura deg yilan.|zeit
+die Minute|الدقيقة|tusdidt|Für Schreiben bleiben 30 Minuten.|للكتابة تبقى 30 دقيقة.|I tira qqiment 30 n dqayeq.|zeit
+die Stunde|الساعة|tasragt|Der Kurs dauert zwei Stunden.|الكور يدوم ساعتين.|Aɣerbaz ittdum snat n tesragin.|zeit
+der Termin|الموعد|lmawɛid|Der Termin ist am Dienstag um 15 Uhr.|الموعد يوم الثلاثاء الساعة 15.|Lmawɛid ass n tlata ɣef 15.|zeit
+verschieben|يؤجل|smekti ɣer deffir|Den Termin auf Freitag verschieben.|تأجيل الموعد إلى الجمعة.|Asmekti n lmawɛid ɣer ljemɛa.|zeit
+absagen|يلغي|bṭel|Den Kurs absagen braucht eine E-Mail.|إلغاء الكور يحتاج رسالة.|Abṭal n uɣerbaz ittxessa email.|zeit
+stattfinden|يقام|ili|Der Markt findet samstags statt.|السوق يقام يوم السبت.|Ssuq ittili ass n ssebt.|zeit
+dauern|يدوم|dum|Die Prüfung dauert 150 Minuten.|الامتحان يدوم 150 دقيقة.|Imtiḥan ittdum 150 n dqayeq.|zeit
+beginnen|يبدأ|bdu|Der Film beginnt um 20 Uhr.|الفيلم يبدأ الساعة 20.|Film ad ibdu ɣef 20.|zeit
+enden|ينتهي|fukk|Der Kurs endet um 19.30 Uhr.|الكور ينتهي الساعة 19.30.|Aɣerbaz ad ifukk ɣef 19.30.|zeit
+das Wochenende|عطلة نهاية الأسبوع|taggara n ssimana|Am Wochenende ist der Park voll.|في عطلة نهاية الأسبوع الحديقة ممتلئة.|Di taggara n ssimana albustan iɛemmar.|zeit
+der Feiertag|يوم عطلة رسمية|ass n lɛid|An Feiertagen sind viele Läden zu.|في الأعياد كثير من المحلات مغلقة.|Deg ussan n lɛid aṭas n tḥuna qqnent.|zeit
+die Ferien|العطلة|imuras|In den Ferien fahren viele Familien weg.|في العطلة تسافر كثير من الأسر.|Deg imuras aṭas n twaculin ttṛuḥent.|zeit
+die Wohnung|الشقة / الدار|axxam|Die Wohnung hat drei Zimmer.|الدار فيها ثلاث غرف.|Axxam ɣur-s tlata n texxamin.|wohnen
+das Zimmer|الغرفة|taxxamt|Das Zimmer ist ruhig und hell.|الغرفة هادئة ومضيئة.|Taxxamt d tahdidant, d tafawett.|wohnen
+die Miete|الكراء|lkra|Die Miete beträgt 420 Euro.|الكراء 420 يورو.|Lkra d 420 euro.|wohnen
+die Nebenkosten|المصاريف الإضافية|ṣṣruf nniḍen|Nebenkosten kommen zur Miete dazu.|المصاريف الإضافية تضاف إلى الكراء.|Ṣṣruf nniḍen rennun ɣer lkra.|wohnen
+die Kaution|الضمان|ḍḍmana|Die Kaution zahlt man am Anfang.|الضمان يدفع في البداية.|Ḍḍmana tettwaxelleṣ deg tazwara.|wohnen
+der Vermieter|المالك|bab n uxxam|Der Vermieter zeigt die Wohnung.|المالك يعرض الدار.|Bab n uxxam isskan axxam.|wohnen
+der Mieter|المكتري|amkiru|Der Mieter zahlt jeden Monat.|المكتري يدفع كل شهر.|Amkiru ixelleṣ kra n wayyur.|wohnen
+der Nachbar|الجار|adjjar|Der Nachbar ist freundlich.|الجار لطيف.|Adjjar d aḥnin.|wohnen
+die Wohngemeinschaft|سكن مشترك|axxam ijjeddun|In der WG teilt man die Küche.|في السكن المشترك المطبخ مشترك.|Deg uxxam ijjeddun takuzint d tujjidt.|wohnen
+umziehen|ينتقل للسكن|rḥel|Ein Umzug braucht Zeit und Hilfe.|الانتقال يحتاج وقتا ومساعدة.|Arḥal ittxessa lweqt d tallelt.|wohnen
+möbliert|مفروش|s iqeccuɛen|Die Wohnung ist möbliert.|الدار مفروشة.|Axxam ɣur-s iqeccuɛen.|wohnen
+unmöbliert|غير مفروش|bla iqeccuɛen|Die Wohnung ist unmöbliert.|الدار غير مفروشة.|Axxam bla iqeccuɛen.|wohnen
+der Aufzug|المصعد|asansu|Der Aufzug ist außer Betrieb.|المصعد معطل.|Asansu ixṣer.|wohnen
+das Erdgeschoss|الطابق الأرضي|tissi n wakal|Die Praxis liegt im Erdgeschoss.|العيادة في الطابق الأرضي.|Tasenṭit tella di tissi n wakal.|wohnen
+der Balkon|الشرفة|tabalkunt|Vom Balkon sieht man den Park.|من الشرفة تظهر الحديقة.|Seg tbalkunt ittwali ubustan.|wohnen
+die Küche|المطبخ|takuzint|Die Küche ist neu.|المطبخ جديد.|Takuzint d tamaynut.|wohnen
+das Bad|الحمام|tazeqqa n waman|Das Bad hat eine Dusche.|الحمام فيه دش.|Tazeqqa n waman ɣur-s ddush.|wohnen
+die Heizung|التدفئة|aseḥmu|Die Heizung funktioniert nicht.|التدفئة لا تعمل.|Aseḥmu ur ixeddem.|wohnen
+der Strom|الكهرباء|trisiti|Die Stromrechnung kommt monatlich.|فاتورة الكهرباء تصل شهريا.|Lfactur n trisiti tettas-d kra n wayyur.|wohnen
+der Müll|القمامة|afraḍ|Den Müll trennt man in Deutschland oft.|في ألمانيا غالبا يتم فرز القمامة.|Deg Lalman aṭas n tikkal afraḍ ittwabḍa.|wohnen
+die Hausordnung|قانون السكن|lqanun n uxxam|In der Hausordnung steht: Nach 22 Uhr Ruhe.|في قانون السكن: الهدوء بعد 22.|Deg lqanun n uxxam: mbaɛd 22 tahdit.|wohnen
+die Besichtigung|المعاينة|aẓer|Die Besichtigung ist am Samstag.|المعاينة يوم السبت.|Aẓer ass n ssebt.|wohnen
+die Anzeige zur Wohnung|إعلان سكن|ilan n uxxam|Die Anzeige nennt Miete und Lage.|الإعلان يذكر الكراء والموقع.|Ilan yeqqar lkra d wadeg.|wohnen
+zentral|في الوسط|di tlemmast|Die Wohnung liegt zentral.|الدار في الوسط.|Axxam di tlemmast.|wohnen
+ruhig|هادئ|ahdidan|Die Straße ist abends ruhig.|الشارع هادئ مساء.|Abrid ahdidan tameddit.|wohnen
+laut|صاخب|s ṣṣḍaɛ|Die Wohnung liegt an einer lauten Straße.|الدار على شارع صاخب.|Axxam ɣef ubrid s ṣṣḍaɛ.|wohnen

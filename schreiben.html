@@ -10,12 +10,27 @@
   <main class="wrap">
     <section class="hero">
       <div class="kicker">Schriftlicher Ausdruck · 45 Punkte · 30 Minuten</div>
-      <h1>Eine E-Mail. Vier Leitpunkte. Alle müssen da sein.</h1>
+      <h1>Eine E-Mail. Vier Leitpunkte. Alle müssen im Text stehen.</h1>
       <div id="intro"></div>
     </section>
 
     <section class="card">
-      <h2>Rezept für 30 Minuten</h2>
+      <h2>Bewertung</h2>
+      <div id="bew"></div>
+      <table>
+        <thead>
+          <tr><th>Kriterium</th><th>Was zählt</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Aufgabenbewältigung</td><td>Alle 4 Leitpunkte sind klar bearbeitet.</td></tr>
+          <tr><td>Kommunikative Gestaltung</td><td>Anrede, Reihenfolge, Verbindungswörter, Gruß.</td></tr>
+          <tr><td>Formale Richtigkeit</td><td>Verb, Wortstellung, der/die/das, Rechtschreibung.</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="card">
+      <h2>Ablauf in 30 Minuten</h2>
       <div id="r1"></div>
       <div id="r2"></div>
       <div id="r3"></div>
@@ -23,93 +38,166 @@
     </section>
 
     <section class="card">
-      <h2>Fertige Sätze</h2>
+      <h2>Informell und halbformell</h2>
+      <div id="reg"></div>
+      <table>
+        <thead>
+          <tr><th></th><th>Informell</th><th>Halbformell</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>An wen</td><td>Freundin, Freund, Familie</td><td>Schule, Kurs, Vermieter, Firma</td></tr>
+          <tr><td>Anrede</td><td>Hallo Sara, / Liebe Sara,</td><td>Sehr geehrte Frau Schneider,</td></tr>
+          <tr><td>Pronomen</td><td>du / ihr</td><td>Sie</td></tr>
+          <tr><td>Gruß</td><td>Viele Grüße</td><td>Mit freundlichen Grüßen</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="card">
+      <h2>Satzmuster</h2>
       <div id="p1"></div>
       <div id="p2"></div>
       <div id="p3"></div>
       <div id="p4"></div>
       <div id="p5"></div>
+      <div id="p6"></div>
+      <div id="p7"></div>
+      <div id="p8"></div>
     </section>
 
     <section class="card">
-      <h2>Übung: Brief an eine Freundin</h2>
+      <h2>Übung 1 · informell</h2>
       <div id="task"></div>
       <div class="model">Hallo Sara,
-ich habe eine neue Wohnung in Nador gefunden und möchte dich einladen.
-Kannst du am Samstag kommen? Wir können zusammen kochen.
+
+danke für deine Nachricht. Ich habe eine neue Wohnung in der Nähe vom Park gefunden und möchte dich einladen.
+
+Kannst du am Samstag kommen? Wir können zusammen kochen und die Wohnung ansehen.
+
 Was soll ich vorbereiten? Hast du Zeit um 18 Uhr?
+
 Bitte antworte mir bis Mittwoch.
+
 Viele Grüße
 Amina</div>
+      <div id="task-tr"></div>
       <label>Leitpunkt 1
-        <textarea id="l1" rows="2" placeholder="Warum schreibst du?"></textarea>
+        <textarea id="l1" rows="2" placeholder="Grund der E-Mail"></textarea>
       </label>
       <label>Leitpunkt 2
         <textarea id="l2" rows="2" placeholder="Einladung / Frage"></textarea>
       </label>
       <label>Leitpunkt 3
-        <textarea id="l3" rows="2" placeholder="Bitte um Hilfe / Vorschlag"></textarea>
+        <textarea id="l3" rows="2" placeholder="Bitte / Vorschlag"></textarea>
       </label>
       <label>Leitpunkt 4
         <textarea id="l4" rows="2" placeholder="Bitte um Antwort"></textarea>
       </label>
-      <p><button class="btn" type="button" id="build">Brief bauen</button></p>
-      <div class="model" id="draft">Dein Brief erscheint hier.</div>
+      <p><button class="btn" type="button" id="build">Text zusammensetzen</button></p>
+      <div class="model" id="draft">Der zusammengesetzte Text erscheint hier.</div>
     </section>
 
     <section class="card">
-      <h2>Halbformell: an eine Schule</h2>
+      <h2>Übung 2 · halbformell</h2>
       <div id="formal"></div>
       <div class="model">Sehr geehrte Frau Schneider,
-ich schreibe Ihnen, weil ich den Deutschkurs im März nicht besuchen kann.
-Ich bin in dieser Zeit in Marokko bei meiner Familie.
+
+ich schreibe Ihnen, weil ich den Deutschkurs im März nicht besuchen kann. In dieser Zeit bin ich in Marokko bei meiner Familie.
+
 Können Sie mir bitte sagen, ob ich den Kurs im April machen kann?
+
 Ich brauche Ihre Antwort, weil ich den Flug buchen muss.
+
 Mit freundlichen Grüßen
 Amina El Amrani</div>
+      <div id="formal-tr"></div>
+    </section>
+
+    <section class="card">
+      <h2>Übung 3 · zweite Aufgabe</h2>
+      <div id="task3"></div>
+      <div class="model">Vier Leitpunkte:
+1. Grund: Die Waschmaschine in der Wohnung ist kaputt.
+2. Bitte um einen Reparaturtermin.
+3. Frage, ob die Reparatur etwas kostet.
+4. Bitte um Antwort bis Freitag.</div>
+      <div id="task3-tr"></div>
     </section>
   </main>
   <script src="js/ui.js"></script>
   <script>
     fillTri("#intro",
-      "Der Brief bringt 45 Punkte. Fehlt ein Leitpunkt, gehen viele Punkte verloren. Etwa 80 bis 120 Wörter schreiben.",
-      "الرسالة فيها 45 نقطة. إلا نقصات نقطة وحدة، كتمشي بزاف ديال النقط. كتب تقريبا من 80 حتى 120 كلمة.",
-      "Tabrat tesɛa 45 n tneqqiḍin. Ma yella yiwet n tneqqiṭ texṣer, aṭas n tneqqiḍin ad ruḥent. Aru qrib 80 ar 120 n wawal."
+      "Schreiben bringt 45 Punkte. Fehlt ein Leitpunkt, fehlen viele Punkte. Ein klarer Text hat oft 80 bis 120 Wörter. Die E-Mail kann informell oder halbformell sein.",
+      "الكتابة فيها 45 نقطة. إذا نقصت نقطة محتوى تنقص نقط كثيرة. النص الواضح غالبا بين 80 و120 كلمة. الرسالة قد تكون غير رسمية أو شبه رسمية.",
+      "Asenfel s tira ɣur-s 45 n tneqqiḍin. Ma yella yiwet n tneqqiṭ texṣer, aṭas n tneqqiḍin ad ruḥent. Aḍris ameɛqul aṭas n tikkal gar 80 d 120 n wawal. Email tezmer ad tili ur tunṣibt neɣ d azgen-unṣib."
+    );
+    fillTri("#bew",
+      "Drei Kriterien zählen: Inhalt der 4 Leitpunkte, Aufbau der E-Mail und sprachliche Richtigkeit. Alle drei Bereiche müssen stimmen.",
+      "ثلاثة معايير: محتوى النقط الأربع، تنظيم الرسالة، وصحة اللغة. المجالات الثلاثة يجب أن تكون سليمة.",
+      "Tlat n yiseɣzaf: agbur n 4 n tneqqiḍin, asettef n email, d tɣda n tutlayt. Tlat n yeḥricen ittxessa ad ṣeḥḥan."
     );
     fillTri("#r1",
-      "Minute 0–3: Die 4 Leitpunkte lesen und unterstreichen.",
-      "الدقيقة 0–3: قرا 4 ديال النقط وسطّر عليهم.",
-      "Tusdidt 0–3: ɣer 4 n tneqqiḍin, rzu fell-asent."
+      "Minute 0–3: Die 4 Leitpunkte lesen und markieren. Register prüfen: du oder Sie.",
+      "الدقيقة 0–3: قراءة النقط الأربع ووضع علامة. فحص المستوى: du أو Sie.",
+      "Tusdidt 0–3: taɣuri n 4 n tneqqiḍin d ucraḍ. Asenqed n uswir: du neɣ Sie."
     );
     fillTri("#r2",
-      "Minute 3–22: Anrede, 4 kurze Absätze und Gruß schreiben.",
-      "الدقيقة 3–22: كتب التحية، 4 فقرات قصيرة، والخاتمة.",
-      "Tusdidt 3–22: aru azul, 4 n tseqqar, d taggara."
+      "Minute 3–22: Anrede, Einleitung, 4 kurze Absätze und Gruß schreiben.",
+      "الدقيقة 3–22: كتابة الافتتاح والمقدمة و4 فقرات قصيرة والختام.",
+      "Tusdidt 3–22: tira n uzul, tazwara, 4 n tseqqar, d taggara."
     );
     fillTri("#r3",
-      "Minute 22–30: Verb, der/die/das und alle 4 Leitpunkte prüfen.",
-      "الدقيقة 22–30: راجع الفعل، der/die/das، والأربع نقط.",
-      "Tusdidt 22–30: senqed amyag, der/die/das, d 4 n tneqqiḍin."
+      "Minute 22–30: Verb, Wortstellung, der/die/das und alle 4 Leitpunkte prüfen.",
+      "الدقيقة 22–30: مراجعة الفعل وترتيب الكلمات وder/die/das والنقط الأربع.",
+      "Tusdidt 22–30: asenqed n umyag, asettef n wawal, der/die/das, d 4 n tneqqiḍin."
     );
     fillTri("#r4",
-      "Informell beginnt mit Hallo / Liebe ... Formell beginnt mit Sehr geehrte ...",
-      "الرسالة للصاحبة كتبدا ب Hallo / Liebe. الرسالة الرسمية كتبدا ب Sehr geehrte.",
-      "Tabrat i tmeddakelt tebdu s Hallo / Liebe. Tabrat tunṣibt tebdu s Sehr geehrte."
+      "Zuerst eine Reihenfolge festlegen. Die Leitpunkte müssen nicht in der Reihenfolge der Aufgabe stehen, aber alle vier müssen klar sein.",
+      "أولا تحديد الترتيب. نقط المحتوى لا يجب أن تكون بنفس ترتيب السؤال، لكن يجب أن تكون الأربع واضحة.",
+      "Amezwaru asettef. Tineqqiḍin ur ttawḍent ara s usettef n useqsi, maca akk ukuẓ ittxessa ad banent."
     );
-    fillTri("#p1", "Danke für deine E-Mail.", "شكرا على الإيميل ديالك.", "Tanemmirt ɣef email inek.");
-    fillTri("#p2", "Ich schreibe dir, weil ...", "كنكتب حيت ...", "Ttaruɣ minzi ...");
-    fillTri("#p3", "Kannst du mir bitte sagen, ...?", "واش تقدر تقول لي ...؟", "Tzemreḍ ad iyi-tinid ...?");
-    fillTri("#p4", "Bitte antworte mir bis Freitag.", "جاوبني قبل الجمعة عافاك.", "Rrar-iyi-d send n ljemɛa, ma ulac aɣilif.");
-    fillTri("#p5", "Ich warte auf deine Antwort.", "كنتسنى الجواب ديالك.", "Trajiɣ tiririt inek.");
+    fillTri("#reg",
+      "Informell benutzt du. Halbformell benutzt Sie. Die Anrede und der Gruß müssen zum Register passen.",
+      "غير الرسمي يستعمل du. شبه الرسمي يستعمل Sie. الافتتاح والختام يجب أن يناسبا المستوى.",
+      "Ur tunṣibt tesseqdac du. Azgen-unṣib isseqdac Sie. Azul n tazwara d uzul n taggara ittxessa ad mṣaḍan d uswir."
+    );
+    fillTri("#p1", "Danke für deine E-Mail. / Danke für Ihre Nachricht.", "شكر على الرسالة السابقة.", "Tanemmirt ɣef tebrat iɛeddan.");
+    fillTri("#p2", "Ich schreibe dir, weil ... / Ich schreibe Ihnen, weil ...", "ذكر سبب الرسالة.", "Tira n ssebba n tebrat.");
+    fillTri("#p3", "Kannst du mir bitte sagen, ...? / Können Sie mir bitte sagen, ...?", "سؤال مهذب عن معلومة.", "Aseqsi s lḥarma ɣef talɣut.");
+    fillTri("#p4", "Bitte antworte mir bis Freitag. / Bitte antworten Sie mir bis Freitag.", "طلب الرد قبل موعد محدد.", "Asuter n tiririt send n lmawɛid.");
+    fillTri("#p5", "Ich warte auf deine Antwort. / Ich warte auf Ihre Antwort.", "انتظار الجواب.", "Araji n tiririt.");
+    fillTri("#p6", "Leider kann ich nicht kommen, weil ...", "اعتذار مع سبب.", "Aḍlab n ssmaḥ s ssebba.");
+    fillTri("#p7", "Ich schlage vor, dass wir ...", "اقتراح.", "Asumer.");
+    fillTri("#p8", "Könnten Sie mir bitte helfen?", "طلب مساعدة بصيغة مهذبة.", "Asuter n tallelt s talɣa n lḥarma.");
     fillTri("#task",
-      "Schreib an Sara. 1) Du hast eine neue Wohnung. 2) Lade sie am Samstag ein. 3) Frage, was du vorbereiten sollst. 4) Bitte um Antwort bis Mittwoch.",
-      "كتب لسارة. 1) لقيتي دار جديدة. 2) عرضها السبت. 3) سولها شنو خاصك توجدي. 4) طلب منها تجاوب قبل الأربعاء.",
-      "Aru i Sara. 1) Tufiḍ axxam amaynut. 2) Ɛreḍ-itt ssebt. 3) Seqsa-tt min ittxessa ad theggiḍ. 4) Suter ad d-terr send n larebɛa."
+      "Aufgabe: Eine E-Mail an Sara. 1) Neue Wohnung. 2) Einladung am Samstag. 3) Frage, was vorbereitet werden soll. 4) Bitte um Antwort bis Mittwoch.",
+      "المهمة: رسالة إلى سارة. 1) سكن جديد. 2) دعوة يوم السبت. 3) سؤال عما يجب تحضيره. 4) طلب الرد قبل الأربعاء.",
+      "Tawuri: email i Sara. 1) Axxam amaynut. 2) Aseɛreḍ ass n ssebt. 3) Aseqsi ɣef wayen ittxessa ad ittwahegga. 4) Asuter n tiririt send n larbɛa."
+    );
+    fillTri("#task-tr",
+      "Das Modell dankt, nennt die neue Wohnung, lädt für Samstag ein, fragt nach der Vorbereitung und bittet um Antwort bis Mittwoch.",
+      "النموذج يشكر، يذكر السكن الجديد، يدعو يوم السبت، يسأل عن التحضير، ويطلب الرد قبل الأربعاء.",
+      "Amud tanemmirt, yebder axxam amaynut, iseɛreḍ i ssebt, isseqsa ɣef uheggi, u isuter tiririt send n larbɛa."
     );
     fillTri("#formal",
-      "Bei Schule, Büro oder Vermieter benutzt man Sie, nicht du.",
-      "للمدرسة ولا المكتب ولا مول الدار استعمل Sie، ماشي du.",
-      "I uɣerbaz, lbiru, neɣ bab n uxxam seqdec Sie, ur seqdac du."
+      "Bei Schule, Kurs, Büro oder Vermieter steht Sie, nicht du. Der Grund steht in der Einleitung. Am Ende steht die Bitte um Antwort.",
+      "للمدرسة أو الكور أو المكتب أو المالك يستعمل Sie وليس du. السبب في المقدمة. في الآخر طلب الرد.",
+      "I uɣerbaz, lkurs, lbiru neɣ bab n uxxam Sie, ur du. Ssebba deg tezwara. Deg taggara asuter n tiririt."
+    );
+    fillTri("#formal-tr",
+      "Das Modell sagt den Kurs im März ab, nennt den Grund, fragt nach April und braucht die Antwort wegen des Fluges.",
+      "النموذج يلغي كور مارس، يذكر السبب، يسأل عن أبريل، ويحتاج الجواب بسبب حجز الرحلة.",
+      "Amud ibeṭṭel aɣerbaz n maghres, yebder ssebba, isseqsa ɣef yebrir, u ittxessa tiririt i uḥettem n usafag."
+    );
+    fillTri("#task3",
+      "Halbformelle E-Mail an den Vermieter. Alle vier Leitpunkte schreiben. Sie-Form. Etwa 80 bis 120 Wörter.",
+      "رسالة شبه رسمية إلى المالك. كتابة النقط الأربع. صيغة Sie. حوالي 80 إلى 120 كلمة.",
+      "Email azgen-unṣib i bab n uxxam. Tira n 4 n tneqqiḍin. Talɣa Sie. Qrib 80 ar 120 n wawal."
+    );
+    fillTri("#task3-tr",
+      "Leitpunkte: kaputte Waschmaschine, Reparaturtermin, Kosten, Antwort bis Freitag.",
+      "نقط المحتوى: غسالة معطلة، موعد الإصلاح، التكلفة، الرد قبل الجمعة.",
+      "Tineqqiḍin: tamacint n tarda ixṣer, lmawɛid n uṣeggem, ssuma, tiririt send n ljemɛa."
     );
 
     document.getElementById("build").addEventListener("click", function () {

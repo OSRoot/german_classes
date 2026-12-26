@@ -1,0 +1,56 @@
+die Gesundheit|الصحة|tudert / ṣṣeḥḥa|Sport ist gut für die Gesundheit.|الرياضة مفيدة للصحة.|Ssport d yelhan i ṣṣeḥḥa.|gesundheit
+der Arzt|الطبيب|aḍbib|Der Arzt hat heute Nachmittag Sprechstunde.|الطبيب يستقبل بعد الظهر اليوم.|Aḍbib ɣur-s asmeslay tameddit-a.|gesundheit
+die Ärztin|الطبيبة|taḍbibt|Die Ärztin untersucht das Kind.|الطبيبة تفحص الطفل.|Taḍbibt tettwali agrud.|gesundheit
+die Praxis|العيادة|tasenṭit|Die Praxis ist im Erdgeschoss.|العيادة في الطابق الأرضي.|Tasenṭit tella di tissi n wakal.|gesundheit
+das Krankenhaus|المستشفى|sbiṭar|Das Krankenhaus ist 24 Stunden offen.|المستشفى مفتوح 24 ساعة.|Sbiṭar yelli 24 n tesragin.|gesundheit
+die Apotheke|الصيدلية|taṣiḍlit|Die Apotheke hat Notdienst.|الصيدلية فيها مناوبة.|Taṣiḍlit ɣur-s axeddim n tazzla.|gesundheit
+das Medikament|الدواء|ddwa|Das Medikament nimmt man nach dem Essen.|الدواء يؤخذ بعد الأكل.|Ddwa ittwasswa mbaɛd učči.|gesundheit
+das Rezept|الوصفة الطبية|tawriqt n ddwa|Ohne Rezept gibt es dieses Medikament nicht.|بدون وصفة لا يصرف هذا الدواء.|Bla tawriqt n ddwa ur ittwafk ddwa-agi.|gesundheit
+die Krankenkasse|التأمين الصحي|lkessa n ṣṣeḥḥa|Die Krankenkasse zahlt einen Teil der Kosten.|التأمين الصحي يدفع جزءا من التكاليف.|Lkessa n ṣṣeḥḥa txelleṣ aḥric n ṣṣruf.|gesundheit
+krank|مريض|uḍin|Wegen Krankheit fällt der Kurs aus.|بسبب المرض يلغى الكور.|S waṭṭan aɣerbaz ibedd.|gesundheit
+die Schmerzen|الآلام|leqraḥ|Bei starken Schmerzen zum Arzt gehen.|عند آلام قوية الذهاب إلى الطبيب.|Ma yella leqraḥ ameqqran, ṛṛuḥ ɣer uḍbib.|gesundheit
+das Fieber|الحمى|tawla|Das Kind hat Fieber.|الطفل عنده حمى.|Agrud ɣur-s tawla.|gesundheit
+der Termin beim Arzt|موعد الطبيب|lmawɛid n uḍbib|Den Termin beim Arzt absagen.|إلغاء موعد الطبيب.|Abṭal n lmawɛid n uḍbib.|gesundheit
+die Sprechstunde|وقت الاستشارة|lweqt n usmeslay|Die Sprechstunde ist von 9 bis 12 Uhr.|وقت الاستشارة من 9 إلى 12.|Lweqt n usmeslay seg 9 ar 12.|gesundheit
+sich erkälten|يصاب بالزكام|ṭṭef asemmiḍ|Im Winter erkälten sich viele.|في الشتاء يصاب كثيرون بالزكام.|Deg tegrest aṭas ṭṭfen asemmiḍ.|gesundheit
+die Erkältung|الزكام|asemmiḍ|Bei einer Erkältung bleibt man zu Hause.|عند الزكام البقاء في البيت.|Ma yella usemmiḍ, aɣimi deg uxxam.|gesundheit
+der Notarzt|طبيب الطوارئ|aḍbib n tazzla|Im Notfall den Notarzt rufen.|في الطوارئ طلب طبيب الطوارئ.|Deg tazzla, asiwel i uḍbib n tazzla.|gesundheit
+die Versicherung|التأمين|ḍḍmana|Ohne Versicherung ist der Arzt teuer.|بدون تأمين الطبيب مكلف.|Bla ḍḍmana aḍbib ɣlay.|gesundheit
+einkaufen|يتسوق|sɣ|Nach Feierabend einkaufen gehen.|التسوق بعد نهاية الدوام.|Asɣi mbaɛd taggara n lxedmet.|einkaufen
+der Laden|المحل|taḥanut|Der Laden öffnet um 9 Uhr.|المحل يفتح الساعة 9.|Taḥanut telli ɣef 9.|einkaufen
+das Geschäft|المتجر|taḥanut tameqqrant|Das Geschäft hat samstags lange offen.|المتجر مفتوح طويلا يوم السبت.|Taḥanut tameqqrant telli aṭas ass n ssebt.|einkaufen
+der Supermarkt|السوبرماركت|ssuq ameqqran|Im Supermarkt gibt es Obst und Brot.|في السوبرماركت فواكه وخبز.|Deg ssuq ameqqran llant lfawakih d weɣrum.|einkaufen
+der Markt|السوق|ssuq|Auf dem Markt gibt es Gemüse aus der Region.|في السوق خضار من المنطقة.|Deg ssuq llan lxuḍar n temnaḍt.|einkaufen
+der Preis|الثمن|ssuma|Der Preis steht auf dem Schild.|الثمن مكتوب على اللافتة.|Ssuma tura ɣef tecriḥt.|einkaufen
+billig|رخيص|rxa|Das Angebot ist diese Woche billig.|العرض رخيص هذا الأسبوع.|Asuter d rxan ssimana-agi.|einkaufen
+teuer|غال|ɣlay|Die Miete in der Innenstadt ist teuer.|الكراء في وسط المدينة غال.|Lkra di tlemmast n temdint ɣlay.|einkaufen
+das Angebot|العرض|asuter|Das Angebot gilt bis Freitag.|العرض صالح حتى الجمعة.|Asuter iṣeḥḥ almi ljemɛa.|einkaufen
+die Ermäßigung|التخفيض|anqas n ssuma|Studenten bekommen eine Ermäßigung.|الطلبة يحصلون على تخفيض.|Inelmaden ttawin anqas n ssuma.|einkaufen
+die Kasse|الصندوق|lkessa|An der Kasse bezahlen.|الدفع عند الصندوق.|Axelleṣ ɣer lkessa.|einkaufen
+bar zahlen|يدفع نقدا|xelleṣ s lflus|Viele Läden nehmen auch Karte, nicht nur bar.|كثير من المحلات تقبل البطاقة أيضا، لا النقد فقط.|Aṭas n tḥuna ttqbalent ula lkarṭ, ur d lflus kan.|einkaufen
+die Quittung|الوصل|lwasl|Die Quittung für die Garantie behalten.|الاحتفاظ بالوصل من أجل الضمان.|Aḥraz n lwasl i ḍḍmana.|einkaufen
+umtauschen|يستبدل|beddel s wayeḍ|Die Jacke kann man umtauschen.|يمكن استبدال السترة.|Tikkurit tezmer ad tettwabeddel.|einkaufen
+zurückgeben|يرجع السلعة|rar|Ohne Quittung kann man die Ware nicht zurückgeben.|بدون وصل لا يمكن إرجاع السلعة.|Bla lwasl ur izmir ad irar ssleɛt.|einkaufen
+die Öffnungszeiten|أوقات الفتح|isragen n lftuḥ|Die Öffnungszeiten stehen an der Tür.|أوقات الفتح مكتوبة على الباب.|Isragen n lftuḥ uran ɣef tebburt.|einkaufen
+geöffnet|مفتوح|yelli|Die Bäckerei ist ab 7 Uhr geöffnet.|المخبزة مفتوحة من الساعة 7.|Taxabbazt telli seg 7.|einkaufen
+geschlossen|مغلق|yeqqen|Montags ist das Museum geschlossen.|يوم الاثنين المتحف مغلق.|Ass n letnayen amatiḥaf yeqqen.|einkaufen
+online bestellen|يطلب عبر الإنترنت|ḍleb s internet|Lebensmittel online bestellen ist praktisch.|طلب المواد الغذائية عبر الإنترنت عملي.|Aḍlab n učči s internet d afessas.|einkaufen
+die Lieferung|التوصيل|asiweḍ|Die Lieferung kommt am Mittwoch.|التوصيل يصل يوم الأربعاء.|Asiweḍ ad yawḍ ass n larbɛa.|einkaufen
+das Paket|الطرد|lkuliya|Das Paket liegt bei der Nachbarin.|الطرد عند الجارة.|Lkuliya tella ɣer teddjart.|einkaufen
+das Essen|الطعام|učči|Das Essen in der Kantine ist günstig.|الطعام في المطعم الداخلي رخيص.|Učči deg tkantin d rxan.|essen
+das Frühstück|الفطور|lqut n ṣṣbeḥ|Das Frühstück ist im Hotel inklusive.|الفطور مشمول في الفندق.|Lqut n ṣṣbeḥ ittwajmaɛ deg usensu.|essen
+das Mittagessen|الغداء|imkeli|Das Mittagessen beginnt um 12 Uhr.|الغداء يبدأ الساعة 12.|Imkeli ad ibdu ɣef 12.|essen
+das Abendessen|العشاء|imensi|Zum Abendessen gibt es Suppe.|في العشاء حساء.|I imensi tella ccubba.|essen
+kochen|يطبخ|sseww|Viele lernen wieder selbst zu kochen.|كثيرون يتعلمون الطبخ من جديد.|Aṭas lemden ad ssewwen ɛawed.|essen
+das Rezept zum Kochen|وصفة الطبخ|tarrayt n usewwi|Das Rezept ist einfach.|وصفة الطبخ سهلة.|Tarrayt n usewwi d tasehlant.|essen
+das Gemüse|الخضار|lxuḍar|Frisches Gemüse kommt vom Markt.|الخضار الطازجة تأتي من السوق.|Lxuḍar azegzaw ittas-d seg ssuq.|essen
+das Obst|الفواكه|lfawakih|Obst aus der Region ist im Angebot.|فواكه المنطقة في العرض.|Lfawakih n temnaḍt deg usuter.|essen
+das Brot|الخبز|aɣrum|Frisches Brot gibt es morgens.|الخبز الطازج يوجد صباحا.|Aɣrum azegzaw illa ṣṣbeḥ.|essen
+das Fleisch|اللحم|aksum|Dieses Gericht gibt es auch ohne Fleisch.|هذا الطبق يوجد أيضا بدون لحم.|Učči-agi illa ula bla aksum.|essen
+vegetarisch|نباتي|bla aksum|Das Restaurant hat vegetarische Gerichte.|المطعم فيه أطباق نباتية.|Restorant ɣur-s učči bla aksum.|essen
+das Restaurant|المطعم|restorant|Das Restaurant ist sonntags geschlossen.|المطعم مغلق يوم الأحد.|Restorant yeqqen ass n lḥed.|essen
+die Speisekarte|قائمة الطعام|taferkit n učči|Auf der Speisekarte stehen die Preise.|في قائمة الطعام الأثمان.|Deg tferkit n učči llant ssumat.|essen
+bestellen|يطلب|ḍleb|Im Restaurant das Essen bestellen.|طلب الطعام في المطعم.|Aḍlab n učči deg restorant.|essen
+die Rechnung|الفاتورة|lfactur|Die Rechnung bitte zusammen.|الفاتورة معا من فضلكم.|Lfactur jmiɛ, ma ulac aɣilif.|essen
+das Trinkgeld|البقشيش|tabeqqict|Das Trinkgeld ist freiwillig.|البقشيش اختياري.|Tabeqqict ur tettwaxas.|essen
+die Kantine|المطعم الداخلي|lkantin|In der Kantine isst man mittags.|في المطعم الداخلي الأكل ظهرا.|Deg lkantin učči deg uzal.|essen

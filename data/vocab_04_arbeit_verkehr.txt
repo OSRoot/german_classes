@@ -1,0 +1,55 @@
+die Arbeit|العمل|lxedmet|Die Arbeit beginnt um 8 Uhr.|العمل يبدأ الساعة 8.|Lxedmet tebdu ɣef 8.|arbeit
+der Beruf|المهنة|tawuri|Lokführerin ist ein seltener Beruf.|سائقة القطار مهنة نادرة.|Tanehheart n tmacint d tawuri idrusen.|arbeit
+die Stelle|المنصب|amkan n lxedmet|Die Stelle ist noch frei.|المنصب ما زال شاغرا.|Amkan n lxedmet mazal d ilem.|arbeit
+die Bewerbung|طلب العمل|asuter n lxedmet|Zur Bewerbung gehört ein Lebenslauf.|طلب العمل يتضمن سيرة ذاتية.|Asuter n lxedmet ɣur-s aselkim n tudert.|arbeit
+der Lebenslauf|السيرة الذاتية|aselkim n tudert|Im Lebenslauf stehen Schule und Arbeit.|في السيرة الذاتية الدراسة والعمل.|Deg uselkim n tudert aɣerbaz d lxedmet.|arbeit
+das Praktikum|التدريب|stage|Das Praktikum dauert vier Wochen.|التدريب يدوم أربعة أسابيع.|Stage ittdum rebɛa n ssimanat.|arbeit
+der Chef|المدير|bab n lxedmet|Der Chef erklärt die Aufgaben.|المدير يشرح المهام.|Bab n lxedmet issegza tiwuriwin.|arbeit
+die Chefin|المديرة|lalla n lxedmet|Die Chefin leitet das Team.|المديرة تقود الفريق.|Lalla n lxedmet tettawi tarbaɛt.|arbeit
+der Kollege|الزميل|akeddaw|Kollegen helfen bei Fragen.|الزملاء يساعدون في الأسئلة.|Ikeddawen tteawanen deg iseqsiyen.|arbeit
+die Kollegin|الزميلة|takeddawt|Die Kollegin arbeitet im Homeoffice.|الزميلة تعمل من البيت.|Takeddawt txeddem deg uxxam.|arbeit
+die Besprechung|الاجتماع|anejmuɛ|Vor der Besprechung Dokumente kopieren.|قبل الاجتماع نسخ الوثائق.|Send anejmuɛ, nɣel isemliyen.|arbeit
+die Ausbildung|التكوين المهني|aseɣlaf|Nach der Schule beginnt oft die Ausbildung.|بعد المدرسة غالبا يبدأ التكوين المهني.|Mbaɛd aɣerbaz aṭas n tikkal ad ibdu useɣlaf.|arbeit
+der Feierabend|نهاية الدوام|taggara n lxedmet|Nach Feierabend sind viele Geschäfte noch offen.|بعد الدوام كثير من المحلات ما زالت مفتوحة.|Mbaɛd taggara n lxedmet aṭas n tḥuna mazal llint.|arbeit
+kündigen|يفسخ العقد|fsex|Eine Wohnung kündigen braucht eine Frist.|فسخ عقد الكراء يحتاج مهلة.|Afsex n lkra ittxessa tawala.|arbeit
+die Kündigung|فسخ العقد|afsex|Die Kündigung muss schriftlich sein.|فسخ العقد يجب أن يكون مكتوبا.|Afsex ittxessa ad yili s tira.|arbeit
+das Gehalt|الراتب|rrayeb|Das Gehalt kommt am Monatsende.|الراتب يصل في آخر الشهر.|Rrayeb ittas-d ɣer taggara n wayyur.|arbeit
+der Lohn|الأجر|lxelṣ|Der Lohn hängt von den Stunden ab.|الأجر يتوقف على عدد الساعات.|Lxelṣ iqqen ɣer tesragin.|arbeit
+die Schicht|الوردية|nnuba|Die Nachtschicht beginnt um 22 Uhr.|وردية الليل تبدأ الساعة 22.|Nnuba n yiḍ tebdu ɣef 22.|arbeit
+Überstunden|ساعات إضافية|tisragin n zzyada|Heute gibt es Überstunden.|اليوم هناك ساعات إضافية.|Assa llant tesragin n zzyada.|arbeit
+das Homeoffice|العمل من البيت|lxedmet deg uxxam|Im Homeoffice arbeitet man zu Hause.|في العمل من البيت يكون العمل في الدار.|Deg lxedmet deg uxxam axeddim deg uxxam.|arbeit
+die Stelle suchen|يبحث عن عمل|nadi ɣef lxedmet|Viele suchen eine Stelle in der Stadt.|كثيرون يبحثون عن عمل في المدينة.|Aṭas ttnaḍin ɣef lxedmet deg temdint.|arbeit
+die Erfahrung|الخبرة|tarmit|Für die Stelle braucht man Erfahrung.|للمنصب تلزم الخبرة.|I umkan n lxedmet ittxessa tarmit.|arbeit
+die Kenntnisse|المهارات / المعارف|tussniwin|Deutschkenntnisse stehen in der Anzeige.|مهارات الألمانية مذكورة في الإعلان.|Tussniwin n Talmanit urant deg yilan.|arbeit
+die Firma|الشركة|takampanit|Die Firma stellt Werbematerial her.|الشركة تصنع مواد إعلانية.|Takampanit tettg iɣalan n usuter.|arbeit
+der Betrieb|المؤسسة|asebdad|Im Betrieb arbeiten 40 Personen.|في المؤسسة يعمل 40 شخصا.|Deg usebdad xeddmen 40 n yemdanen.|arbeit
+die Stelleanzeige|إعلان وظيفة|ilan n lxedmet|Die Stellenanzeige nennt die Arbeitszeit.|إعلان الوظيفة يذكر وقت العمل.|Ilan n lxedmet yeqqar lweqt n lxedmet.|arbeit
+sich vorstellen|يقدّم نفسه في مقابلة|sissen iman|Beim Vorstellungsgespräch Fragen stellen.|في مقابلة العمل طرح الأسئلة.|Deg umeslay n usuter aseqsi n yisteqsiyen.|arbeit
+der Vertrag|العقد|leɛqed|Der Vertrag beginnt am 1. März.|العقد يبدأ في 1 مارس.|Leɛqed ad ibdu ass 1 n maghres.|arbeit
+die Pause am Arbeitsplatz|استراحة العمل|astirahat n lxedmet|In der Pause trinken Kollegen Kaffee.|في الاستراحة يشرب الزملاء القهوة.|Deg astirahat ikeddawen sswan lqahwa.|arbeit
+der Bus|الحافلة|abus|Der Bus fährt alle 10 Minuten.|الحافلة تمر كل 10 دقائق.|Abus itteddu kra n 10 n dqayeq.|verkehr
+die Bahn|القطار|tamacint|Mit der Bahn ist die Fahrt schneller.|بالقطار الرحلة أسرع.|S tmacint abrid d arurad.|verkehr
+die Haltestelle|المحطة|taneɣraft|An der nächsten Haltestelle aussteigen.|النزول في المحطة التالية.|Aḍar ɣer tneɣraft i d-iteddun.|verkehr
+umsteigen|يغيّر المواصلات|beddel|In Köln muss man umsteigen.|في كولونيا يجب تغيير المواصلات.|Di Köln ittxessa ubeddel.|verkehr
+der Fahrplan|جدول المواعيد|lwqt n ṛṛuḥ|Der Fahrplan hängt an der Haltestelle.|جدول المواعيد معلّق في المحطة.|Lwqt n ṛṛuḥ yuli ɣer tneɣraft.|verkehr
+die Fahrkarte|تذكرة السفر|tikki n umnid|Ohne Fahrkarte darf man nicht fahren.|بدون تذكرة لا يجوز السفر.|Bla tikki ur ilaq ad yinig.|verkehr
+die Monatskarte|اشتراك شهري|tikki n wayyur|Die Monatskarte gilt für Bus und Bahn.|الاشتراك الشهري صالح للحافلة والقطار.|Tikki n wayyur tṣeḥḥ i ubus d tmacint.|verkehr
+der Bahnhof|محطة القطار|taneɣraft n tmacint|Der Bahnhof liegt im Zentrum.|محطة القطار في الوسط.|Taneɣraft n tmacint tella di tlemmast.|verkehr
+der Flughafen|المطار|aẓeṛẓuṛ|Der Bus fährt zum Flughafen.|الحافلة تذهب إلى المطار.|Abus itteddu ɣer uẓeṛẓuṛ.|verkehr
+das Auto|السيارة|ṭṭumubil|Das Auto steht im Stau.|السيارة واقفة في الزحام.|Ṭṭumubil tbedd deg ṛṛyaḥ n iberdan.|verkehr
+das Fahrrad|الدراجة|vbilo|Mit dem Fahrrad ist der Weg kürzer.|بالدراجة الطريق أقصر.|S vbilo abrid d awezzlan.|verkehr
+zu Fuß|مشيا|ɣef iḍarren|Der Weg zur Schule geht zu Fuß 10 Minuten.|الطريق إلى المدرسة مشيا 10 دقائق.|Abrid ɣer uɣerbaz ɣef iḍarren 10 n dqayeq.|verkehr
+der Stau|الزحام|ṛṛyaḥ n iberdan|Wegen des Staus kommt der Bus später.|بسبب الزحام تصل الحافلة متأخرة.|S ṛṛyaḥ n iberdan abus ad yawḍ ɣer deffir.|verkehr
+die Umleitung|التحويلة|abrid n ubeddel|Wegen Bauarbeiten gibt es eine Umleitung.|بسبب الأشغال هناك تحويلة.|S ixeddamen n ubrid illa ubrid n ubeddel.|verkehr
+die Baustelle|موقع الأشغال|amḍiq n lxedmet n ubrid|Die Baustelle sperrt die Straße.|موقع الأشغال يغلق الشارع.|Amḍiq n lxedmet n ubrid iqqen abrid.|verkehr
+einsteigen|يركب|ali|An der Haltestelle einsteigen.|الركوب في المحطة.|Ali ɣer tneɣraft.|verkehr
+aussteigen|ينزل|ḍar|An der Endhaltestelle aussteigen.|النزول في المحطة الأخيرة.|Aḍar ɣer tneɣraft taneggarut.|verkehr
+die Endhaltestelle|المحطة الأخيرة|taneɣraft taneggarut|Die Endhaltestelle heißt Marktplatz.|المحطة الأخيرة اسمها ساحة السوق.|Taneɣraft taneggarut isem-is Marktplatz.|verkehr
+der Fahrer|السائق|anehhar|Der Fahrer öffnet die Tür.|السائق يفتح الباب.|Anehhar yelli tabburt.|verkehr
+die Durchsage|الإعلان الصوتي|alan s ssut|In der Durchsage steht die neue Uhrzeit.|في الإعلان الصوتي الوقت الجديد.|Deg ulan s ssut tella ssaɛa tamaynut.|verkehr
+der Anschluss|المواصلة التالية|amnid i d-iteddun|Der Anschluss nach Berlin fährt in 8 Minuten.|المواصلة إلى برلين تنطلق بعد 8 دقائق.|Amnid ɣer Berlin ad iruḥ deg 8 n dqayeq.|verkehr
+gültig|صالح|iṣeḥḥan|Die Fahrkarte ist nur heute gültig.|التذكرة صالحة اليوم فقط.|Tikki tṣeḥḥ kan assa.|verkehr
+entwerten|يختم التذكرة|creḍ tikki|Die Fahrkarte vor der Fahrt entwerten.|ختم التذكرة قبل السفر.|Acreḍ n tikki send umnid.|verkehr
+die Richtung|الاتجاه|tanila|Der Zug fährt in Richtung Hamburg.|القطار يسير باتجاه هامبورغ.|Tamacint tetteddu ɣer tanila n Hamburg.|verkehr
+abfahren|ينطلق|ruḥ|Der Zug fährt um 7.12 Uhr ab.|القطار ينطلق الساعة 7.12.|Tamacint ad truḥ ɣef 7.12.|verkehr
+ankommen|يصل|aweḍ|Der Zug kommt um 9.40 Uhr an.|القطار يصل الساعة 9.40.|Tamacint ad tawḍ ɣef 9.40.|verkehr

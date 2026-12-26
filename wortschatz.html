@@ -9,66 +9,23 @@
 <body data-page="wortschatz">
   <main class="wrap">
     <section class="hero">
-      <div class="kicker">Prüfungswörter</div>
-      <h1>Kleine Wörter, große Punkte</h1>
+      <div class="kicker">Prüfungswörter · Bedeutung · Beispiel</div>
+      <h1>Wortschatz für Lesen, Hören, Bausteine und Schreiben</h1>
       <div id="intro"></div>
     </section>
     <section class="card">
-      <table>
-        <thead>
-          <tr><th>Deutsch</th><th>Darija</th><th>Tmaziɣt</th></tr>
-        </thead>
-        <tbody id="rows"></tbody>
-      </table>
+      <div id="vocab"></div>
     </section>
   </main>
+  <script src="js/vocab-data.js"></script>
   <script src="js/ui.js"></script>
   <script>
     fillTri("#intro",
-      "Jeden Tag 10 Wörter lernen. Mit den Knöpfen oben eine Sprache ausblenden und sich selbst prüfen.",
-      "حفظ 10 كلمات فالنهار. خبّي لغة بالأزرار الفوق وجرّب راسك.",
-      "Ḥfeḍ 10 n wawal ku ass. Ffer yiwet n tutlayt s tqeffalin n ufella, ḥedded iman-ik."
+      "Jedes Wort hat eine Bedeutung auf Darija und Tmaziɣt und einen Beispielsatz. Die Suche findet deutsche, arabische und Tmaziɣt-Formen. Mit den Knöpfen oben lässt sich eine Sprache ausblenden.",
+      "كل كلمة فيها المعنى بالدارجة وتمازيغت وجملة مثال. البحث كيلقى الصيغ الألمانية والعربية وتمازيغت. بالأزرار الفوق يمكن إخفاء لغة.",
+      "Kra n wawal ɣur-s lmeɛna s Ddarija d Tmaziɣt d tefyirt n umedya. Anadi yettnaf talɣiwin s Talmanit, Taɛrabt d Tmaziɣt. S tqeffalin n ufella tezmer ad tettwafer tutlayt."
     );
-    const words = [
-      ["die Prüfung", "الامتحان", "imtiḥan"],
-      ["bestehen", "ينجح", "ernu / ɛeddi"],
-      ["die Aufgabe", "السؤال / التمرين", "aseqsi / tawuri"],
-      ["richtig", "صحيح", "ṣṣaḥ"],
-      ["falsch", "خطأ", "lexḍa"],
-      ["die Überschrift", "العنوان", "azenwel"],
-      ["die Anzeige", "الإعلان", "ilan"],
-      ["weil", "حيت", "minzi"],
-      ["obwohl", "واخا", "ɣas"],
-      ["deshalb", "داكشي علاش", "s uyenni"],
-      ["zuerst", "اللول", "d amezwaru"],
-      ["danach", "من بعد", "ssyen"],
-      ["früher", "قبل / بكري", "zik / send"],
-      ["jetzt", "دابا", "ruxu"],
-      ["vielleicht", "يمكن", "waqila / ahat"],
-      ["nie", "عمري / أبدا", "ur ǧǧin"],
-      ["nur", "غير", "kan"],
-      ["schon", "من قبل / راه", "yakan"],
-      ["noch", "مازال", "mazal / ɛad"],
-      ["pünktlich", "فالوقت", "di lweqt"],
-      ["die Verspätung", "التأخير", "amettel"],
-      ["der Termin", "الموعد", "lmawɛid"],
-      ["die Einladung", "الدعوة", "aseɛreḍ"],
-      ["die Wohnung", "الدار", "axxam"],
-      ["die Miete", "الكراء", "lkra"],
-      ["der Vermieter", "مول الدار", "bab n uxxam"],
-      ["die Bewerbung", "طلب الخدمة", "asuter n lxedmet"],
-      ["das Praktikum", "التدريب", "stage / aselmed n lxedmet"],
-      ["die Haltestelle", "محطة الطوبيس", "taneɣraft n ubus"],
-      ["umsteigen", "يبدل الطوبيس", "beddel abus"],
-      ["die Durchsage", "الإعلان فالميكرو", "alan s ssut"],
-      ["Bescheid geben", "يخبر", "ini / xebber"],
-      ["sich beschweren", "يتشكى", "cetka"],
-      ["sich bedanken", "يشكر", "qader / ini tanemmirt"],
-      ["die Lösung", "الحل", "tifrat"]
-    ];
-    document.getElementById("rows").innerHTML = words.map(function (w) {
-      return "<tr><td>" + w[0] + "</td><td dir='rtl'>" + w[1] + "</td><td>" + w[2] + "</td></tr>";
-    }).join("");
+    mountVocab("#vocab", window.TELC_VOCAB || []);
   </script>
 </body>
 </html>

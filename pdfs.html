@@ -9,8 +9,8 @@
 <body data-page="pdfs">
   <main class="wrap">
     <section class="hero">
-      <div class="kicker">Einfache PDFs</div>
-      <h1>Zum Lernen ohne Internet, mit beiden Sprachen</h1>
+      <div class="kicker">PDFs zum Lernen ohne Internet</div>
+      <h1>Dieselben Inhalte, beide Hilfssprachen, auf Papier</h1>
       <div id="intro"></div>
     </section>
     <section class="grid" id="list"></section>
@@ -18,17 +18,17 @@
   <script src="js/ui.js"></script>
   <script>
     fillTri("#intro",
-      "Jedes PDF zeigt Deutsch, Darija aus Nador und Tmaziɣt aus Nador zusammen auf der Seite.",
-      "كل PDF كيجمع الألمانية ودارجة الناظور وتمازيغت الناظور ف نفس الصفحة.",
-      "Kra n PDF ijmeɛ Talmanit, Ddarija n Naḍor, d Tmaziɣt n Naḍor deg yiwet n tesna."
+      "Jedes PDF zeigt Deutsch, Darija aus Nador und Tmaziɣt aus Nador auf derselben Seite.",
+      "كل PDF فيه الألمانية ودارجة الناظور وتمازيغت الناظور في نفس الصفحة.",
+      "Kra n PDF deg-s Talmanit, Ddarija n Naḍor d Tmaziɣt n Naḍor deg yiwet n tesna."
     );
     const files = [
-      ["pdfs/01-start.pdf", "01 Start", "Prüfungsplan und 14 Tage", "خريطة الامتحان وخطة 14 يوم", "Takariḍa n imtiḥan d usenfar n 14 n wussan"],
-      ["pdfs/02-lesen.pdf", "02 Lesen", "Lesestrategie und Übung", "استراتيجية القراءة والتمرين", "Tarrayt n tɣuri d uselmed"],
-      ["pdfs/03-bausteine.pdf", "03 Bausteine", "Grammatik-Lücken aus den Schulnotizen", "فراغات القواعد من مذكرة المدرسة", "Tilemma n tjerrumt seg tira n uɣerbaz"],
-      ["pdfs/04-hoeren.pdf", "04 Hören", "Hörfallen und Antwortbogen", "فخاخ الاستماع وورقة الأجوبة", "Tixidas n usmeḥses d tferkit n tiririt"],
-      ["pdfs/05-schreiben.pdf", "05 Schreiben", "Brief-Rezept und Modell-E-Mails", "طريقة الرسالة ونماذج", "Tarrayt n tebrat d yimodelen"],
-      ["pdfs/06-wortschatz.pdf", "06 Wörter", "Prüfungswortschatz", "كلمات الامتحان", "Awalen n imtiḥan"]
+      ["pdfs/01-start.pdf", "01 Start", "Prüfungsaufbau, Punkte, Prüfungstag", "هيكل الامتحان والنقط ويوم الامتحان", "Ameskar n imtiḥan, tineqqiḍin, ass n imtiḥan"],
+      ["pdfs/02-lesen.pdf", "02 Lesen", "Teil 1–3 mit Übungen und Lösungen", "الأجزاء 1–3 مع تمارين وحلول", "Teil 1–3 s iḥeddid d tifrat"],
+      ["pdfs/03-bausteine.pdf", "03 Bausteine", "Grammatik, Wortliste, Lösungen", "القواعد وقائمة الكلمات والحلول", "Tajerrumt, tabdart n wawal, tifrat"],
+      ["pdfs/04-hoeren.pdf", "04 Hören", "Ablauf, Fallen, Antwortbogen", "السير، الفخاخ، ورقة الأجوبة", "Abrid, tixidas, tiferkit n tiririt"],
+      ["pdfs/05-schreiben.pdf", "05 Schreiben", "4 Leitpunkte und Modell-E-Mails", "4 نقط محتوى ونماذج رسائل", "4 n tneqqiḍin d yimodelen n email"],
+      ["pdfs/06-wortschatz.pdf", "06 Wörter", "Wortschatz mit Bedeutung und Beispiel", "المفردات مع المعنى والمثال", "Awalen s lmeɛna d umedya"]
     ];
     document.getElementById("list").innerHTML = files.map(function (f) {
       return '<article class="card pdf-card"><h2>' + f[1] + "</h2>" +
