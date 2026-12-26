@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Schreiben · TELC B1</title>
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body data-page="schreiben">
+  <main class="wrap">
+    <section class="hero">
+      <div class="kicker">Schriftlicher Ausdruck · 45 Punkte · 30 Minuten</div>
+      <h1>Eine E-Mail. Vier Leitpunkte. Alle müssen da sein.</h1>
+      <div id="intro"></div>
+    </section>
+
+    <section class="card">
+      <h2>Rezept für 30 Minuten</h2>
+      <div id="r1"></div>
+      <div id="r2"></div>
+      <div id="r3"></div>
+      <div id="r4"></div>
+    </section>
+
+    <section class="card">
+      <h2>Fertige Sätze</h2>
+      <div id="p1"></div>
+      <div id="p2"></div>
+      <div id="p3"></div>
+      <div id="p4"></div>
+      <div id="p5"></div>
+    </section>
+
+    <section class="card">
+      <h2>Übung: Brief an eine Freundin</h2>
+      <div id="task"></div>
+      <div class="model">Hallo Sara,
+ich habe eine neue Wohnung in Nador gefunden und möchte dich einladen.
+Kannst du am Samstag kommen? Wir können zusammen kochen.
+Was soll ich vorbereiten? Hast du Zeit um 18 Uhr?
+Bitte antworte mir bis Mittwoch.
+Viele Grüße
+Amina</div>
+      <label>Leitpunkt 1
+        <textarea id="l1" rows="2" placeholder="Warum schreibst du?"></textarea>
+      </label>
+      <label>Leitpunkt 2
+        <textarea id="l2" rows="2" placeholder="Einladung / Frage"></textarea>
+      </label>
+      <label>Leitpunkt 3
+        <textarea id="l3" rows="2" placeholder="Bitte um Hilfe / Vorschlag"></textarea>
+      </label>
+      <label>Leitpunkt 4
+        <textarea id="l4" rows="2" placeholder="Bitte um Antwort"></textarea>
+      </label>
+      <p><button class="btn" type="button" id="build">Brief bauen</button></p>
+      <div class="model" id="draft">Dein Brief erscheint hier.</div>
+    </section>
+
+    <section class="card">
+      <h2>Halbformell: an eine Schule</h2>
+      <div id="formal"></div>
+      <div class="model">Sehr geehrte Frau Schneider,
+ich schreibe Ihnen, weil ich den Deutschkurs im März nicht besuchen kann.
+Ich bin in dieser Zeit in Marokko bei meiner Familie.
+Können Sie mir bitte sagen, ob ich den Kurs im April machen kann?
+Ich brauche Ihre Antwort, weil ich den Flug buchen muss.
+Mit freundlichen Grüßen
+Amina El Amrani</div>
+    </section>
+  </main>
+  <script src="js/ui.js"></script>
+  <script>
+    fillTri("#intro",
+      "Der Brief bringt 45 Punkte. Fehlt ein Leitpunkt, gehen viele Punkte verloren. Etwa 80 bis 120 Wörter schreiben.",
+      "الرسالة فيها 45 نقطة. إلا نقصات نقطة وحدة، كتمشي بزاف ديال النقط. كتب تقريبا من 80 حتى 120 كلمة.",
+      "Tabrat tesɛa 45 n tneqqiḍin. Ma yella yiwet n tneqqiṭ texṣer, aṭas n tneqqiḍin ad ruḥent. Aru qrib 80 ar 120 n wawal."
+    );
+    fillTri("#r1",
+      "Minute 0–3: Die 4 Leitpunkte lesen und unterstreichen.",
+      "الدقيقة 0–3: قرا 4 ديال النقط وسطّر عليهم.",
+      "Tusdidt 0–3: ɣer 4 n tneqqiḍin, rzu fell-asent."
+    );
+    fillTri("#r2",
+      "Minute 3–22: Anrede, 4 kurze Absätze und Gruß schreiben.",
+      "الدقيقة 3–22: كتب التحية، 4 فقرات قصيرة، والخاتمة.",
+      "Tusdidt 3–22: aru azul, 4 n tseqqar, d taggara."
+    );
+    fillTri("#r3",
+      "Minute 22–30: Verb, der/die/das und alle 4 Leitpunkte prüfen.",
+      "الدقيقة 22–30: راجع الفعل، der/die/das، والأربع نقط.",
+      "Tusdidt 22–30: senqed amyag, der/die/das, d 4 n tneqqiḍin."
+    );
+    fillTri("#r4",
+      "Informell beginnt mit Hallo / Liebe ... Formell beginnt mit Sehr geehrte ...",
+      "الرسالة للصاحبة كتبدا ب Hallo / Liebe. الرسالة الرسمية كتبدا ب Sehr geehrte.",
+      "Tabrat i tmeddakelt tebdu s Hallo / Liebe. Tabrat tunṣibt tebdu s Sehr geehrte."
+    );
+    fillTri("#p1", "Danke für deine E-Mail.", "شكرا على الإيميل ديالك.", "Tanemmirt ɣef email inek.");
+    fillTri("#p2", "Ich schreibe dir, weil ...", "كنكتب حيت ...", "Ttaruɣ minzi ...");
+    fillTri("#p3", "Kannst du mir bitte sagen, ...?", "واش تقدر تقول لي ...؟", "Tzemreḍ ad iyi-tinid ...?");
+    fillTri("#p4", "Bitte antworte mir bis Freitag.", "جاوبني قبل الجمعة عافاك.", "Rrar-iyi-d send n ljemɛa, ma ulac aɣilif.");
+    fillTri("#p5", "Ich warte auf deine Antwort.", "كنتسنى الجواب ديالك.", "Trajiɣ tiririt inek.");
+    fillTri("#task",
+      "Schreib an Sara. 1) Du hast eine neue Wohnung. 2) Lade sie am Samstag ein. 3) Frage, was du vorbereiten sollst. 4) Bitte um Antwort bis Mittwoch.",
+      "كتب لسارة. 1) لقيتي دار جديدة. 2) عرضها السبت. 3) سولها شنو خاصك توجدي. 4) طلب منها تجاوب قبل الأربعاء.",
+      "Aru i Sara. 1) Tufiḍ axxam amaynut. 2) Ɛreḍ-itt ssebt. 3) Seqsa-tt min ittxessa ad theggiḍ. 4) Suter ad d-terr send n larebɛa."
+    );
+    fillTri("#formal",
+      "Bei Schule, Büro oder Vermieter benutzt man Sie, nicht du.",
+      "للمدرسة ولا المكتب ولا مول الدار استعمل Sie، ماشي du.",
+      "I uɣerbaz, lbiru, neɣ bab n uxxam seqdec Sie, ur seqdac du."
+    );
+
+    document.getElementById("build").addEventListener("click", function () {
+      const parts = [1,2,3,4].map(function (n) {
+        return document.getElementById("l" + n).value.trim();
+      });
+      document.getElementById("draft").textContent =
+        "Hallo Sara,\n\n" + parts.filter(Boolean).join("\n\n") + "\n\nViele Grüße\nAmina";
+    });
+  </script>
+</body>
+</html>

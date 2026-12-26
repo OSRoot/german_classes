@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lesen · TELC B1</title>
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body data-page="lesen">
+  <main class="wrap">
+    <section class="hero">
+      <div class="kicker">Leseverstehen · 75 Punkte</div>
+      <h1>Lesen: 3 Teile, 90 Minuten zusammen mit Bausteinen</h1>
+      <div id="intro"></div>
+    </section>
+
+    <section class="card">
+      <h2>Teil 1 · Überschriften</h2>
+      <div id="t1"></div>
+      <p><b>Texte</b></p>
+      <div class="model">A) Immer mehr Menschen kaufen Lebensmittel online. Der Supermarkt liefert bis an die Wohnungstür.
+B) Viele Jugendliche kochen nicht mehr. Sie essen Fast Food oder bestellen Pizza.
+C) In unserer Stadt gibt es jetzt einen Markt nur mit Obst und Gemüse aus der Region.
+D) Wer wenig Zeit hat, kann fertige Salate im Kühlregal kaufen. Das ist teuer, aber schnell.
+E) Ein Kochkurs am Abend hilft Berufstätigen, wieder selbst zu kochen.</div>
+      <p>Welche Überschrift passt? Fünf Überschriften bleiben übrig.</p>
+      <div class="model">1 Essen ohne Stress
+2 Regionale Produkte auf dem Markt
+3 Jugendliche und Fast Food
+4 Online-Einkauf von Lebensmitteln
+5 Wieder kochen lernen
+6 Billige Restaurants in der Stadt
+7 Sport und gesundes Essen
+8 Urlaub auf dem Bauernhof
+9 Kinder und Süßigkeiten
+10 Neue Cafés im Zentrum</div>
+      <div id="t1-ans"></div>
+    </section>
+
+    <section class="card">
+      <h2>Teil 2 · Detailfragen</h2>
+      <div id="t2"></div>
+      <div class="model">Liebe Andrea,
+ich mache ein Praktikum als Bürokauffrau. Die Firma stellt Werbematerialien her. Zehn Personen arbeiten hier. Eine Mitarbeiterin arbeitet nur von 8.00 bis 12.30 Uhr.
+Meine wichtigste Aufgabe ist die Post. Ich hole die Post, schreibe Briefe und Pakete in ein Buch und verteile sie. Manchmal mache ich Statistiken mit einer Bürosoftware. Vor einem Arbeitstreffen kopiere ich Dokumente und besorge Getränke.
+Am besten gefällt mir das Kaffeekochen. In den Pausen trinken wir Kaffee und sprechen miteinander. Ich arbeite von 8.00 bis 14.00 Uhr. Zweimal hat mich unsere Klassenlehrerin besucht.
+Viele Grüße
+Petra</div>
+      <div id="quiz-lesen"></div>
+    </section>
+
+    <section class="card">
+      <h2>Teil 3 · Anzeigen</h2>
+      <div id="t3"></div>
+      <div class="model">Situation 1: Maria sucht am Samstag einen Deutschkurs am Abend.
+Anzeige A: Deutschkurs Mo–Fr 18–20 Uhr
+Anzeige B: Deutsch am Samstag 10–12 Uhr
+Anzeige C: Abendkurs Deutsch, Samstag 19 Uhr
+Lösung: C. Wenn nichts passt, schreibt man X.</div>
+      <div id="t3-tip"></div>
+    </section>
+  </main>
+  <script src="js/ui.js"></script>
+  <script>
+    fillTri("#intro",
+      "In der echten Prüfung ist Lesen Teil 2 Multiple Choice. Hier üben wir auch kurze Antworten aus den Oxford-Schulnotizen, weil sie beim Verstehen helfen.",
+      "فالامتحان الحقيقي الجزء 2 ديال القراءة اختيار متعدد. هنا كندربو حتى الأجوبة القصيرة من مذكرة أوكسفورد، حيت كيعاونو على الفهم.",
+      "Deg imtiḥan n tidet, Lesen Teil 2 d multiple choice. Da nettḥeddad ula tiririt s tira n Oxford, acku tɛawnen i lfahm."
+    );
+    fillTri("#t1",
+      "Zuerst die Überschrift lesen, dann den kurzen Text. Die Hauptidee suchen, nicht nur ein ähnliches Wort.",
+      "قرا العنوان اللول، من بعد النص القصير. قلب على الفكرة الرئيسية، ماشي غير كلمة مشابهة.",
+      "Ɣer azenwel d amezwaru, ssyen aḍris ameẓyan. Nadi ɣef tɣimit tagejdant, ur nadi awal iṭṭfen kan."
+    );
+    fillTri("#t1-ans",
+      "Lösungen: A4, B3, C2, D1, E5. Tipp: Ein Text über Pizza handelt nicht von Restaurants in der Stadt.",
+      "الأجوبة: A4، B3، C2، D1، E5. نصيحة: نص على البيتزا ماشي هو مطاعم المدينة.",
+      "Tiririt: A4, B3, C2, D1, E5. Awal: aḍris ɣef pizza ur yelli d restorant n temdint."
+    );
+    fillTri("#t2",
+      "Dieser Schultext handelt von Petras Praktikum. Die Frage lesen, die Stelle finden, mit kurzen Worten antworten.",
+      "هاد النص ديال المدرسة على التدريب ديال بيترا. قرا السؤال، لقا السطر، جاوب بكلمات قصيرة.",
+      "Aḍris-a n uɣerbaz ɣef stage n Petra. Ɣer aseqsi, af izirig, rrar s wawal imecṭuḥ."
+    );
+    fillTri("#t3",
+      "Teil 3 ist Zuordnung. Zuerst die 10 Situationen lesen, dann die 12 Anzeigen überfliegen. X ist erlaubt.",
+      "الجزء 3 مطابقة. قرا 10 ديال الحالات اللول، من بعد قلب ف 12 إعلان. تقدر تكتب X.",
+      "Teil 3 d asemyetti. Ɣer 10 n tɣimitin d amezwaru, ssyen nadi deg 12 n yilan. Tzemreḍ ad taruḍ X."
+    );
+    fillTri("#t3-tip",
+      "Auf den Tag, die Uhrzeit, den Preis und Wörter wie nur, nicht, ab 18 Jahren achten.",
+      "ركز على النهار، الوقت، الثمن، وكلمات بحال فقط، ماشي، من 18 عام.",
+      "Rrez ɣef wass, lweqt, ssuma, d wawal am kan, ur, seg 18 n yiseggasen."
+    );
+
+    mountQuiz("#quiz-lesen", [
+      {
+        de: "Welchen Job probiert Petra aus?",
+        da: "شنو الخدمة اللي كتجرب بيترا؟",
+        tf: "Anwa lxedmet i tettḥeddad Petra?",
+        choices: [
+          { de: "Köchin", da: "طباخة", tf: "Tabexxaxt" },
+          { de: "Bürokauffrau", da: "موظفة مكتب", tf: "Taxeddatt n lbiru" },
+          { de: "Lehrerin", da: "أستاذة", tf: "Taselmadt" }
+        ],
+        answer: 1,
+        whyDe: "Im Text steht: Praktikum als Bürokauffrau.",
+        whyDa: "فالنص مكتوب: تدريب كموظفة مكتب.",
+        whyTf: "Deg uḍris: stage am txeddatt n lbiru."
+      },
+      {
+        de: "Was produziert die Firma?",
+        da: "شنو كتصاوب الشركة؟",
+        tf: "Min i tettg company?",
+        choices: [
+          { de: "Werbematerialien", da: "مواد إعلانية", tf: "Iɣalan n usuter / publicité" },
+          { de: "Lebensmittel", da: "مواد غذائية", tf: "Učči" },
+          { de: "Computer", da: "حواسب", tf: "Ikamyuteren" }
+        ],
+        answer: 0,
+        whyDe: "Die Firma stellt Werbematerialien her.",
+        whyDa: "الشركة كتصاوب مواد إعلانية.",
+        whyTf: "Company tettg iɣalan n usuter."
+      },
+      {
+        de: "Was ist Petras wichtigste Aufgabe?",
+        da: "شنو أهم مهمة عند بيترا؟",
+        tf: "Anwa tawuri tagejdant n Petra?",
+        choices: [
+          { de: "Statistiken", da: "إحصائيات", tf: "Tidaddanin" },
+          { de: "Kaffee kochen", da: "طيبان القهوة", tf: "Asewwi n lqahwa" },
+          { de: "die Post bearbeiten", da: "معالجة البريد", tf: "Axeddim n tebrat" }
+        ],
+        answer: 2,
+        whyDe: "Ihre wichtigste Aufgabe ist die Post.",
+        whyDa: "أهم مهمة ديالها هي البريد.",
+        whyTf: "Tawuri tagejdant ines d tabrat."
+      },
+      {
+        de: "Wer hat Petra im Büro besucht?",
+        da: "شكون زار بيترا فالمكتب؟",
+        tf: "Mani i d-yusan ɣer Petra deg lbiru?",
+        choices: [
+          { de: "Andrea", da: "أندريا", tf: "Andrea" },
+          { de: "die Klassenlehrerin", da: "أستاذة القسم", tf: "Taselmadt n tneqqiṭ" },
+          { de: "der Chef", da: "المدير", tf: "Bab n lxedmet" }
+        ],
+        answer: 1,
+        whyDe: "Zweimal hat die Klassenlehrerin sie besucht.",
+        whyDa: "أستاذة القسم زارتها جوج مرات.",
+        whyTf: "Taselmadt n tneqqiṭ tusa-d ɣer-s snat n tikal."
+      }
+    ], "lesen");
+  </script>
+</body>
+</html>

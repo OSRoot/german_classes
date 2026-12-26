@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sprachbausteine · TELC B1</title>
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body data-page="bausteine">
+  <main class="wrap">
+    <section class="hero">
+      <div class="kicker">Sprachbausteine · 30 Punkte</div>
+      <h1>Lücken füllen: Grammatik und Wortschatz</h1>
+      <div id="intro"></div>
+    </section>
+
+    <section class="card">
+      <h2>Teil 1 · a / b / c</h2>
+      <div id="t1"></div>
+      <div id="quiz-sb1"></div>
+    </section>
+
+    <section class="card">
+      <h2>Teil 2 · Wörter aus der Liste</h2>
+      <div id="t2"></div>
+      <div class="model">Heute nutzen viele Menschen .....1..... jeden Tag.
+Hier kann man Nachrichten schreiben, Fotos teilen .....2..... .
+Es gibt Apps, wo man Freunde mit .....3..... findet.
+Beziehungen, die ohne Internet .....4..... .
+Ein Videoanruf: Man sieht das Gesicht und kann .....5..... .
+Es gibt Fake-Profile .....6..... .
+Das Internet ist schnell, günstig und .....7..... .
+Man kann zusammen lachen und mehr .....8..... .
+Aber .....9..... brauchen auch Zeit im echten Leben.
+Man sollte .....10....., aber auch Freunde persönlich treffen.
+
+A echte Beziehungen
+B online Kontakt halten
+D das Internet
+E Gefühle zeigen
+F nicht möglich wären
+G immer verfügbar
+H oder anrufen
+J denselben Interessen
+L und Betrug
+M direkt reagieren</div>
+      <div id="ans2"></div>
+    </section>
+
+    <section class="card">
+      <h2>Kleine Grammatik-Hilfe</h2>
+      <div id="g1"></div>
+      <div id="g2"></div>
+      <div id="g3"></div>
+      <div id="g4"></div>
+    </section>
+  </main>
+  <script src="js/ui.js"></script>
+  <script>
+    fillTri("#intro",
+      "Diese Lücken gehören zu denselben 90 Minuten wie Lesen. Zuerst den ganzen Satz lesen, dann wählen.",
+      "هاد الفراغات ف نفس الـ 90 دقيقة مع القراءة. قرا الجملة كاملة اللول، من بعد اختار.",
+      "Tilemma-agi deg 90 n dqayeq akked Lesen. Ɣer tafyirt akk d amezwaru, ssyen fren."
+    );
+    fillTri("#t1",
+      "Teil 1 prüft Grammatik: Verbform, Präposition, Verbindungswort, Pronomen.",
+      "الجزء 1 كيختبر القواعد: تصريف الفعل، حرف الجر، الرابط، الضمير.",
+      "Teil 1 ittziri tajerrumt: asefti n umyag, tanzeɣt, amassay, ameqqim."
+    );
+    fillTri("#t2",
+      "Diese Übung kommt aus den Oxford-Schulnotizen: Kontakte und Beziehungen online. Jedes Wort passt nur einmal.",
+      "هاد التمرين من مذكرة أوكسفورد: العلاقات عبر الإنترنت. كل كلمة كتستعمل مرة وحدة.",
+      "Aselmed-agi yusa-d seg tira n Oxford: Kontakte online. Kra n wawal ittwaseqdac yiwet n tikkelt."
+    );
+    fillTri("#ans2",
+      "Lösungen: 1D 2H 3J 4F 5M 6L 7G 8E 9A 10B.",
+      "الأجوبة: 1D 2H 3J 4F 5M 6L 7G 8E 9A 10B.",
+      "Tiririt: 1D 2H 3J 4F 5M 6L 7G 8E 9A 10B."
+    );
+    fillTri("#g1",
+      "weil = Grund. Das Verb steht am Ende. Ich bleibe zu Hause, weil ich krank bin.",
+      "weil = حيت. الفعل كيمشي لآخر الجملة. كنبقى فالدار حيت أنا مريض.",
+      "weil = minzi. Amyag ittru ɣer taggara. Ttɣimiɣ deg uxxam, minzi uḍneɣ."
+    );
+    fillTri("#g2",
+      "obwohl = Gegensatz. Es ist kalt, obwohl die Sonne scheint.",
+      "obwohl = واخا. الجو بارد، واخا الشمس باينة.",
+      "obwohl = ɣas. Semmid, ɣas tafukt tban."
+    );
+    fillTri("#g3",
+      "deshalb = Folge. Ich bin müde, deshalb schlafe ich.",
+      "deshalb = داكشي علاش. أنا عيان، داكشي علاش كننعس.",
+      "deshalb = s uyenni. Ɛegguɣ, s uyenni tteṭṭseɣ."
+    );
+    fillTri("#g4",
+      "warten auf + Akkusativ. Ich warte auf den Bus.",
+      "warten auf = تسنى. كنتسنى الطوبيس.",
+      "warten auf = raji. Trajiɣ ɣef ubus."
+    );
+
+    mountQuiz("#quiz-sb1", [
+      {
+        de: "Ich lerne Deutsch, _____ ich in Deutschland arbeiten möchte.",
+        da: "كنتعلم الألمانية، _____ بغيت نخدم ف ألمانيا.",
+        tf: "Ttḥeddadaɣ Talmanit, _____ xseɣ ad xedmeɣ deg Lalman.",
+        choices: [
+          { de: "weil", da: "حيت", tf: "minzi" },
+          { de: "obwohl", da: "واخا", tf: "ɣas" },
+          { de: "deshalb", da: "داكشي علاش", tf: "s uyenni" }
+        ],
+        answer: 0,
+        whyDe: "weil gibt den Grund. Das Verb steht am Ende: weil ich arbeiten möchte.",
+        whyDa: "weil كتعطي السبب. الفعل فالآخر.",
+        whyTf: "weil tettak ssebba. Amyag ɣer taggara."
+      },
+      {
+        de: "_____ es regnet, gehe ich spazieren.",
+        da: "_____ كطيح الشتا، كنخرج نتمشى.",
+        tf: "_____ tettwet lehwa, ttffɣeɣ ad ḥewwseɣ.",
+        choices: [
+          { de: "Weil", da: "حيت", tf: "Minzi" },
+          { de: "Obwohl", da: "واخا", tf: "Ɣas" },
+          { de: "Deshalb", da: "داكشي علاش", tf: "S uyenni" }
+        ],
+        answer: 1,
+        whyDe: "Obwohl zeigt einen Gegensatz: Regen, aber trotzdem spazieren.",
+        whyDa: "obwohl كتبين العكس: شتا، ولكن مع ذلك تمشية.",
+        whyTf: "obwohl teskan-d anemgal: lehwa, maca ad ḥewwseɣ."
+      },
+      {
+        de: "Ich warte _____ den Zug.",
+        da: "كنتسنى _____ القطار.",
+        tf: "Trajiɣ _____ ɣef tmacint.",
+        choices: [
+          { de: "für", da: "ل", tf: "i" },
+          { de: "auf", da: "على", tf: "ɣef" },
+          { de: "mit", da: "مع", tf: "akked" }
+        ],
+        answer: 1,
+        whyDe: "Man sagt: warten auf + Akkusativ.",
+        whyDa: "كنقولو: warten auf.",
+        whyTf: "Neqqar: warten auf."
+      },
+      {
+        de: "Gestern _____ ich keine Zeit.",
+        da: "البارح _____ ما كانش عندي الوقت.",
+        tf: "Iḍelli _____ ur ɣuri lweqt.",
+        choices: [
+          { de: "habe", da: "عندي دابا", tf: "ɣuri ruxu" },
+          { de: "hatte", da: "كان عندي", tf: "illa ɣuri" },
+          { de: "haben", da: "عندنا", tf: "ɣerneɣ" }
+        ],
+        answer: 1,
+        whyDe: "Gestern braucht Vergangenheit: ich hatte.",
+        whyDa: "البارح خاص الماضي: ich hatte.",
+        whyTf: "Iḍelli ittxessa izri: ich hatte."
+      }
+    ], "bausteine");
+  </script>
+</body>
+</html>

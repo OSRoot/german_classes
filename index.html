@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TELC B1 Schriftlich · Nador</title>
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body data-page="home">
+  <main class="wrap">
+    <section class="hero">
+      <div class="kicker">Nur schriftliche Prüfung</div>
+      <h1>Sprechen ist geschafft. Jetzt kommt der schriftliche Teil.</h1>
+      <div id="hero-tri"></div>
+      <p>
+        <a class="btn" href="lesen.html">Lesen starten</a>
+        <a class="btn secondary" href="pdfs.html">PDFs öffnen</a>
+      </p>
+    </section>
+
+    <section class="points">
+      <div class="point"><b>75</b>Lesen</div>
+      <div class="point"><b>30</b>Sprachbausteine</div>
+      <div class="point"><b>75</b>Hören</div>
+      <div class="point"><b>45</b>Schreiben</div>
+    </section>
+    <div id="pass-tri"></div>
+
+    <section class="grid">
+      <article class="card">
+        <h2>1. Lesen + Bausteine</h2>
+        <div id="c1"></div>
+        <a class="btn" href="lesen.html">Lesen</a>
+        <a class="btn secondary" href="bausteine.html">Bausteine</a>
+      </article>
+      <article class="card">
+        <h2>2. Hören</h2>
+        <div id="c2"></div>
+        <a class="btn" href="hoeren.html">Hören üben</a>
+      </article>
+      <article class="card">
+        <h2>3. Schreiben</h2>
+        <div id="c3"></div>
+        <a class="btn" href="schreiben.html">Brief üben</a>
+      </article>
+      <article class="card">
+        <h2>4. Wörter + PDFs</h2>
+        <div id="c4"></div>
+        <a class="btn" href="wortschatz.html">Wortschatz</a>
+        <a class="btn secondary" href="pdfs.html">PDFs</a>
+      </article>
+    </section>
+
+    <section class="card section">
+      <h2>Plan für 14 Tage</h2>
+      <div id="plan"></div>
+      <table>
+        <thead>
+          <tr><th>Tag</th><th>Deutsch</th><th>Ziel</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>1–2</td><td>Lesen Teil 1–3 + Strategie</td><td>Texte schneller verstehen</td></tr>
+          <tr><td>3–4</td><td>Sprachbausteine</td><td>weil, obwohl, Präpositionen</td></tr>
+          <tr><td>5–8</td><td>Hören Playlist #1–#8</td><td>richtig / falsch Fallen</td></tr>
+          <tr><td>9–11</td><td>Schreiben: 4 Leitpunkte</td><td>1 Brief in 30 Minuten</td></tr>
+          <tr><td>12–14</td><td>Ganzer schriftlicher Test</td><td>135 Punkte erreichen</td></tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+  <script src="js/ui.js"></script>
+  <script>
+    fillTri("#hero-tri",
+      "Sprechen ist schon bestanden. Die nächste Prüfung ist nur schriftlich: Lesen, Sprachbausteine, Hören, Schreiben. Man braucht 135 von 225 Punkten.",
+      "هي دازات الشفوي. دابا الامتحان غير كتابي: قراءة، قواعد، استماع، كتابة. خاصها 135 نقطة من 225.",
+      "Nettat terna Sprechen. Ruxu imtiḥan ala tira: Lesen, Sprachbausteine, Hören, Schreiben. Itxessa-as 135 n 225."
+    );
+    fillTri("#pass-tri",
+      "Die schriftliche Prüfung dauert etwa 150 Minuten ohne Pause. Das Ergebnis von Sprechen gilt meist 12 Monate. Den Ergebnisbogen von Sprechen mitbringen.",
+      "الكتابي تقريبا 150 دقيقة بلا راحة. نتيجة الشفوي عادة كتبقى صالحة 12 شهر. خاصها تجيب ورقة النتيجة ديال الشفوي.",
+      "Imtiḥan n tira ittdum 150 n dqayeq bla astirahat. Natija n Sprechen tettɣima 12 n wayyuren. Itxessa ad tawi Ergebnisbogen n Sprechen."
+    );
+    fillTri("#c1",
+      "90 Minuten. Zuerst den Text verstehen, dann die Grammatik-Lücken füllen.",
+      "90 دقيقة. اللول فهم النص، من بعد عمر الفراغات ديال القواعد.",
+      "90 n dqayeq. Amezwaru fhem aḍris, ssyen ččur tilemma n tjerrumt."
+    );
+    fillTri("#c2",
+      "Etwa 30 Minuten. Drei Teile, jede Antwort ist richtig oder falsch.",
+      "تقريبا 30 دقيقة. ثلاثة ديال الأجزاء، الجواب يا صحيح يا خطأ.",
+      "Qrib 30 n dqayeq. Tlat n yeḥricen, tiririt richtig neɣ falsch."
+    );
+    fillTri("#c3",
+      "30 Minuten. Eine E-Mail mit 4 Leitpunkten. Alle 4 Punkte müssen im Text stehen.",
+      "30 دقيقة. إيميل واحد فيه 4 نقط. خاص الأربعة يبانو فالرسالة.",
+      "30 n dqayeq. Yiwen n email s 4 n tneqqiḍin. Itxessa ad banent akk."
+    );
+    fillTri("#c4",
+      "Jeden Tag Prüfungswörter lernen. Die einfachen PDFs aufs Handy laden.",
+      "حفظ كلمات الامتحان كل نهار. حمّل البي دي إف الساهلين فالتيليفون.",
+      "Ḥfeḍ awalen n imtiḥan ku ass. Sider PDFs isehlen i tilifun."
+    );
+    fillTri("#plan",
+      "Kurze tägliche Übungen sind besser als ein langer, müder Abend.",
+      "الحصص القصيرة كل نهار حسن من سهرة طويلة وهي عيانة.",
+      "Tɣimit timecṭaḥ ku ass ḥsen n yiwet n tmeddit ɣezzifen s ɛeggu."
+    );
+  </script>
+</body>
+</html>

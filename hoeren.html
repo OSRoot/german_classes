@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hören · TELC B1</title>
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body data-page="hoeren">
+  <main class="wrap">
+    <section class="hero">
+      <div class="kicker">Hörverstehen · 75 Punkte · ca. 30 Minuten</div>
+      <h1>Hören: 3 Teile, immer richtig oder falsch</h1>
+      <div id="intro"></div>
+      <p><a class="btn" href="https://www.youtube.com/playlist?list=PLfFAuCcpV83pUqKXLq5A7ShIkw9gOkoP6" target="_blank" rel="noopener">Playlist öffnen</a></p>
+    </section>
+
+    <section class="card">
+      <h2>Die 3 Teile</h2>
+      <div id="h1"></div>
+      <div id="h2"></div>
+      <div id="h3"></div>
+    </section>
+
+    <section class="card">
+      <h2>Fallen, die oft Punkte kosten</h2>
+      <div id="f1"></div>
+      <div id="f2"></div>
+      <div id="f3"></div>
+      <div id="f4"></div>
+      <div id="quiz-horen"></div>
+    </section>
+
+    <section class="section">
+      <h2>24 Hörtests mit Lösungen</h2>
+      <div id="pl"></div>
+      <div id="videos"></div>
+    </section>
+  </main>
+  <script src="js/ui.js"></script>
+  <script>
+    fillTri("#intro",
+      "Zuerst hören wie in der Prüfung. Danach den deutschen Satz noch einmal mit Darija und Tmaziɣt lesen. Die Lösungen stehen am Ende jedes YouTube-Videos.",
+      "سمع اللول بحال فالامتحان. من بعد عاود قرا الجملة بالألمانية مع الدارجة وتمازيغت. الحلول كاينين داخل كل فيديو.",
+      "Smeḥses d amezwaru am deg imtiḥan. Ssyen ɣer tikkelt nniḍen tafyirt s Talmanit akked Ddarija d Tmaziɣt. Tiririt tella deg kra n video."
+    );
+    fillTri("#h1",
+      "Teil 1: 5 kurze Texte, nur einmal hören. Aufgaben 41–45. Je 5 Punkte.",
+      "الجزء 1: 5 نصوص قصيرة، مرة وحدة. الأسئلة 41–45. كل وحدة 5 نقط.",
+      "Teil 1: 5 n yeḍrisen imecṭaḥ, yiwet n tikkelt. Iseqsiyen 41–45. 5 n tneqqiḍin i yal yiwen."
+    );
+    fillTri("#h2",
+      "Teil 2: ein längeres Gespräch, zweimal hören. Aufgaben 46–55. Je 2,5 Punkte.",
+      "الجزء 2: حوار طويل، جوج مرات. الأسئلة 46–55. كل وحدة 2.5 نقطة.",
+      "Teil 2: yiwet n tdiwennit ɣezzifen, snat n tikal. Iseqsiyen 46–55. 2.5 n tneqqiḍin."
+    );
+    fillTri("#h3",
+      "Teil 3: 5 Durchsagen, zweimal hören. Aufgaben 56–60. Zahlen, Uhrzeiten und Orte sind wichtig.",
+      "الجزء 3: 5 إعلانات، جوج مرات. الأسئلة 56–60. الأرقام والوقت والبلاصة مهمين.",
+      "Teil 3: 5 n yilan, snat n tikal. Iseqsiyen 56–60. Uṭṭunen, lweqt, d wadeg muhimen."
+    );
+    fillTri("#f1",
+      "nicht, kein, nie, niemand machen den Satz negativ. Ein kleines Wort kann richtig zu falsch machen.",
+      "nicht، kein، nie، niemand كيقلبو الجملة للنفي. كلمة صغيرة تقدر تبدل صحيح لخطأ.",
+      "nicht, kein, nie, niemand ttarrant tafyirt d tibawt. Awal amecṭuḥ izmer ad ibeddel richtig ɣer falsch."
+    );
+    fillTri("#f2",
+      "schon, erst, noch, früher, jetzt ändern die Zeit. Auf die echte Zeit hören.",
+      "schon، erst، noch، früher، jetzt كيبدلو الوقت. سمع الوقت الحقيقي.",
+      "schon, erst, noch, früher, jetzt ttbeddilen lweqt. Smeḥses i lweqt n tidet."
+    );
+    fillTri("#f3",
+      "Wenn der Hörtext vielleicht oder ich glaube sagt, ist der Aufgabensatz oft zu sicher. Dann ist die Lösung falsch.",
+      "إلا الصوت قال vielleicht ولا ich glaube، جملة السؤال غالبا متأكدة بزاف. إذن خطأ.",
+      "Ma yella ssut yenna vielleicht neɣ ich glaube, tafyirt n useqsi tella d tmettant aṭas. Dɣa falsch."
+    );
+    fillTri("#f4",
+      "Dasselbe Wort kann vorkommen, aber die Bedeutung ist anders. Beispiel: Man hört Auto, aber die Person fährt Bus.",
+      "نفس الكلمة تقدر تبان، ولكن المعنى مختلف. مثال: كيهضرو على الطوموبيل، ولكن الشخص كيركب الطوبيس.",
+      "Yiwen wawal izmer ad iban, maca lmeɛna texḍa. Amedya: ttmeslayen ɣef ṭṭumubil, maca netta yuli abus."
+    );
+    fillTri("#pl",
+      "In dieser Reihenfolge arbeiten: Aufgaben lesen, hören, Antworten markieren, dann die Lösung ansehen. Mit Video 1 beginnen.",
+      "خدم بهاد الترتيب: قرا الأسئلة، سمع، علّم الأجوبة، من بعد شوف الحل. بدا بالفيديو 1.",
+      "Xdem s usettef-agi: ɣer iseqsiyen, smeḥses, creḍ tiririt, ssyen wali tifrat. Bdu s video 1."
+    );
+
+    mountQuiz("#quiz-horen", [
+      {
+        de: "Audio: Ich fahre jeden Tag mit dem Auto. Bus? Darüber habe ich noch nie nachgedacht. Aufgabe: Die Person fährt oft mit dem Bus.",
+        da: "الصوت: كنسوق الطوموبيل كل نهار. الطوبيس؟ عمري فكرت فيه. السؤال: الشخص كيركب الطوبيس بزاف.",
+        tf: "Ssut: Ttṣewwaqeɣ ṭṭumubil ku ass. Abus? Ur ǧǧin xemmmeɣ fell-as. Aseqsi: bnadem yuli abus aṭas.",
+        choices: [
+          { de: "richtig", da: "صحيح", tf: "richtig / ṣṣaḥ" },
+          { de: "falsch", da: "خطأ", tf: "falsch / lexḍa" }
+        ],
+        answer: 1,
+        whyDe: "Die Person fährt Auto und denkt nicht an den Bus. Die Aufgabe ist falsch.",
+        whyDa: "الشخص كيسوق الطوموبيل وما كيفكرش فالطوبيس. السؤال خطأ.",
+        whyTf: "Bnadem iṣewwaq ṭṭumubil, ur ixemmem ɣef ubus. Aseqsi d lexḍa."
+      },
+      {
+        de: "Audio: Die Lieferung kommt nicht am Dienstag, sondern am Mittwoch. Aufgabe: Die Lieferung kommt am Dienstag.",
+        da: "الصوت: التوصيل ماشي الثلاثاء، راه الأربعاء. السؤال: التوصيل نهار الثلاثاء.",
+        tf: "Ssut: Asiweḍ ur d-yettili tlata, maca larbɛa. Aseqsi: asiweḍ ass n tlata.",
+        choices: [
+          { de: "richtig", da: "صحيح", tf: "richtig / ṣṣaḥ" },
+          { de: "falsch", da: "خطأ", tf: "falsch / lexḍa" }
+        ],
+        answer: 1,
+        whyDe: "Nicht am Dienstag, sondern am Mittwoch. Deshalb falsch.",
+        whyDa: "ماشي الثلاثاء، الأربعاء. إذن خطأ.",
+        whyTf: "Ur yelli tlata, maca larbɛa. Dɣa lexḍa."
+      },
+      {
+        de: "Audio: Der Film beginnt um 20 Uhr. Kommen Sie 15 Minuten früher. Aufgabe: Man soll um 19.45 Uhr da sein.",
+        da: "الصوت: الفيلم كيبدا مع 20:00. جي 15 دقيقة قبل. السؤال: خاص تكون مع 19:45.",
+        tf: "Ssut: Film ad ibdu ɣef 20:00. As-d 15 n dqayeq send. Aseqsi: ittxessa ad tiliḍ ɣef 19:45.",
+        choices: [
+          { de: "richtig", da: "صحيح", tf: "richtig / ṣṣaḥ" },
+          { de: "falsch", da: "خطأ", tf: "falsch / lexḍa" }
+        ],
+        answer: 0,
+        whyDe: "20 Uhr minus 15 Minuten ist 19.45 Uhr. Richtig.",
+        whyDa: "20:00 ناقص 15 دقيقة هي 19:45. صحيح.",
+        whyTf: "20:00 minus 15 n dqayeq d 19:45. Ṣṣaḥ."
+      }
+    ], "hoeren");
+
+    const videos = [
+      ["rCg-T8dt2wQ", "1 · Arbeitsweg · Frau Reiter"],
+      ["YB6k0ibd3Bc", "2 · Computer im Alltag · Herr Bachinger"],
+      ["Q2Thzefyku8", "3 · Interview · Verein UKI"],
+      ["D-Sz2hyzqEs", "4 · Eltern und Familie · Frau Schäfer"],
+      ["0GpsswgsuPw", "5 · Eltern und Kinder · Spielpark"],
+      ["AXWrJfpfD3I", "6 · Eltern im Berufsleben · Computer"],
+      ["Dm8JKKbY_qM", "7 · Urlaub · Taxifahrer"],
+      ["Fhox5on_hYo", "8 · Radwege · Verein"],
+      ["M0e-erwQEDc", "9 · Kultur · Klassenfahrt"],
+      ["MPcvoti5yGc", "10 · Radwege · Herr Bachinger"],
+      ["V5KYcYCZ-XU", "11 · Online-Einkauf · Feuerwehr"],
+      ["iDS38XNAPwk", "12 · Handys · Filmbühne"],
+      ["r5waH1nQltw", "13 · Fremdsprachen · Lieferung"],
+      ["w3tlJRvRnMQ", "14 · Auto · Torgau · Schloss"],
+      ["xmgAVAKYHX0", "15 · Familie · Freizeitpark"],
+      ["yKBSOummUOo", "16 · Jennifer und Anne"],
+      ["ys3wEzxP4Ko", "17 · Eva"],
+      ["uiqvsn8U0qk", "18 · Moritz"],
+      ["AboFtVSsFQU", "19 · Andreas"],
+      ["wp6pwPGRSZ8", "20 · Caroline und Nora"],
+      ["LgL0isAVmpQ", "21 · Rita"],
+      ["NOqyXI70RMc", "22 · Laura"],
+      ["wwi5Et7zaOM", "23 · Nadia"],
+      ["_XyBeEyGZmo", "24 · Annika"]
+    ];
+    document.getElementById("videos").innerHTML = videos.map(function (v) {
+      return '<article class="video-card"><h3>' + v[1] + "</h3>" +
+        tri("Den Test hören, richtig oder falsch markieren, danach die Lösung am Ende des Videos prüfen.",
+            "شوف التمرين، علّم صحيح أو خطأ، من بعد راجع الحل فآخر الفيديو.",
+            "Wali aselmed, creḍ richtig neɣ falsch, ssyen senqed tifrat ɣer taggara n video.") +
+        '<iframe src="https://www.youtube.com/embed/' + v[0] + '" title="' + v[1] + '" allowfullscreen loading="lazy"></iframe></article>';
+    }).join("");
+  </script>
+</body>
+</html>
